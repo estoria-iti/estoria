@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Account | Estoria</title>
+    <link rel="stylesheet" href="../styles/tailwind-output.css" />
+  </head>
+  <body class="bg-surface text-outline">
+    <!-- header -->
+
+    <main
+      class="mx-auto flex w-full max-w-[1440px] flex-col gap-8 px-4 py-8 md:px-10"
+    >
+      <!--  notification banner -->
+      <aside
+        class="flex items-center justify-between gap-4 border border-primary bg-surface-container-low px-6 py-4"
+      >
+        <p role="status" class="flex items-center gap-2 text-sm/[22px]">
+          <img src="../assets/check-circle.svg" alt="" />
+          Welcome back — 2 items from your guest bag were merged into your
+          account cart.
+        </p>
+        <button
+          type="button"
+          aria-label="Dismiss notification"
+          class="grid size-6 shrink-0 cursor-pointer place-items-center"
+        >
+          <img src="../assets/close.svg" alt="" />
+        </button>
+      </aside>
+      <div class="grid gap-8 pb-16 lg:grid-cols-12">
+        <!--  account sidebar -->
+        <aside
+          class="flex flex-col gap-8 self-start border-outline lg:col-span-3 lg:border-r lg:pr-8"
+        >
+          <header class="flex flex-col gap-1 border-b border-outline pb-6">
+            <h1 class="text-[40px]/[44px] font-medium tracking-[-0.6px]">
+              Hello, Elena
+            </h1>
+            <p class="text-xs/[18px] tracking-[0.2px] break-all text-muted">
+              elena.vance@atelier.com
+            </p>
+          </header>
+          <nav
+            aria-label="Account sections"
+            class="flex flex-col gap-4 text-xs/4 font-medium tracking-[1px] text-muted uppercase"
+          >
+            <a class="pl-4 hover:text-outline" href="#order-history"
+              >Order history</a
+            >
+            <a class="pl-4 hover:text-outline" href="#saved-addresses"
+              >Saved addresses</a
+            >
+            <a class="pl-4 hover:text-outline" href="#profile-details"
+              >Profile details</a
+            >
+            <button
+              type="button"
+              class="cursor-pointer border-t border-outline pt-4 pl-4 text-left tracking-[1px] text-secondary uppercase"
+            >
+              Log out
+            </button>
+          </nav>
+        </aside>
+
+        <div class="flex min-w-0 flex-col gap-16 lg:col-span-9">
+          <!-- sections 3 to 5 go here -->
+        </div>
+      </div>
+    </main>
+
+    <!-- footer -->
+  </body>
+</html>
