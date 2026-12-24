@@ -15,6 +15,7 @@
   --color-outline: #1f1f1f;
   --color-outline-variant: #8c857b;
   --color-botanical-olive-hover: #2b331e;
+  --color-paragraph: #5f5e5a;
 }
 
 @layer base {

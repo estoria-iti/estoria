@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estoria - shop</title>
+    <link rel="stylesheet" href="../styles/general.css" />
+    <link rel="stylesheet" href="../styles/tailwind-output.css" />
+    <script src="../scripts/scripts.js" defer></script>
+  </head>
+  <body class="bg-surface">
+    <main>
+      <section id="search" class="py-6 px-10">
+        <div class="max-w-7xl m-auto p-6 border-2 border-outline">
+          <form
+            action="#"
+            class="flex items-center justify-between gap-4 pb-2 border-b-2 border-outline"
+          >
+            <label for="search-input"
+              ><svg
+                width="15"
+                height="15"
+                viewBox="0 0 15 15"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M13.8333 15L8.58333 9.75C8.16667 10.0833 7.6875 10.3472 7.14583 10.5417C6.60417 10.7361 6.02778 10.8333 5.41667 10.8333C3.90278 10.8333 2.62153 10.309 1.57292 9.26042C0.524305 8.21181 0 6.93056 0 5.41667C0 3.90278 0.524305 2.62153 1.57292 1.57292C2.62153 0.524305 3.90278 0 5.41667 0C6.93056 0 8.21181 0.524305 9.26042 1.57292C10.309 2.62153 10.8333 3.90278 10.8333 5.41667C10.8333 6.02778 10.7361 6.60417 10.5417 7.14583C10.3472 7.6875 10.0833 8.16667 9.75 8.58333L15 13.8333L13.8333 15ZM5.41667 9.16667C6.45833 9.16667 7.34375 8.80208 8.07292 8.07292C8.80208 7.34375 9.16667 6.45833 9.16667 5.41667C9.16667 4.375 8.80208 3.48958 8.07292 2.76042C7.34375 2.03125 6.45833 1.66667 5.41667 1.66667C4.375 1.66667 3.48958 2.03125 2.76042 2.76042C2.03125 3.48958 1.66667 4.375 1.66667 5.41667C1.66667 6.45833 2.03125 7.34375 2.76042 8.07292C3.48958 8.80208 4.375 9.16667 5.41667 9.16667Z"
+                  fill="#1F1F1F"
+                />
+              </svg>
+            </label>
+            <input
+              type="text"
+              name="search-input"
+              id="search-input"
+              placeholder="search for perfume"
+              class="block w-full py-2 px-4 outline-0 focus:inset-ring-7 focus:inset-ring-primary/50"
+            />
+            <button class="text-outline/50 cursor-pointer">close</button>
+          </form>
+
+          <section class="pt-6 flex gap-8">
+            <div id="recent-searches" class="w-full">
+              <div class="flex justify-between items-center mb-4">
+                <p class="text-xs text-paragraph font-medium">
+                  RECENT SEARCHES
+                </p>
+                <button class="text-outline underline text-xs font-medium">
+                  CLEAR
+                </button>
+              </div>
+              <ul class="flex items-center gap-2">
+                <li
+                  class="border-2 border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
+                >
+                  <button class="py-1 px-4 cursor-pointer">OUD</button>
+                </li>
+                <li
+                  class="border-2 border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
+                >
+                  <button class="py-1 px-4 cursor-pointer">BERGAMOT</button>
+                </li>
+                <li
+                  class="border-2 border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
+                >
+                  <button class="py-1 px-4 cursor-pointer">50ML</button>
+                </li>
+              </ul>
+            </div>
+
+            <div id="search-results" class="w-full">
+              <p class="text-xs font-medium text-paragraph mb-2">
+                MATCHING COMPOSITIONS (3)
+              </p>
+              <ul class="border-t-2 border-r-2 border-l-2 border-outline">
+                <li class="border-b-2 border-outline">
+                  <article>
+                    <a
+                      href="#"
+                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
+                    >
+                      <div class="flex items-center gap-3">
+                        <figure>
+                          <img
+                            src="../assets/oud-image.png"
+                            alt="perfume image"
+                          />
+                        </figure>
+                        <div>
+                          <p class="text-xs font-medium text-outline mb-1">
+                            OUD VELOURS NOIR
+                          </p>
+                          <p class="text-xs text-paragraph">
+                            50ml • Extrait de Parfum
+                          </p>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-outline">$200</p>
+                      </div>
+                    </a>
+                  </article>
+                </li>
+                <li class="border-b-2 border-outline">
+                  <article>
+                    <a
+                      href="#"
+                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
+                    >
+                      <div class="flex items-center gap-3">
+                        <figure>
+                          <img
+                            src="../assets/cedre-image.png"
+                            alt="perfume image"
+                          />
+                        </figure>
+                        <div>
+                          <p class="text-xs font-medium text-outline mb-1">
+                            CÈDRE NOIR RESERVE
+                          </p>
+                          <p class="text-xs text-paragraph">
+                            50ml • Eau de Parfum
+                          </p>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-outline">$220</p>
+                      </div>
+                    </a>
+                  </article>
+                </li>
+                <li class="border-b-2 border-outline">
+                  <article>
+                    <a
+                      href="#"
+                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
+                    >
+                      <div class="flex items-center gap-3">
+                        <figure>
+                          <img
+                            src="../assets/sylva-image.png"
+                            alt="perfume image"
+                          />
+                        </figure>
+                        <div>
+                          <p class="text-xs font-medium text-outline mb-1">
+                            SYLVA MOSS EXTRAIT
+                          </p>
+                          <p class="text-xs text-paragraph">
+                            50ml • Extrait de Parfum
+                          </p>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-outline">$210</p>
+                      </div>
+                    </a>
+                  </article>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
