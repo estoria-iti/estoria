@@ -2,6 +2,9 @@
 @import 'tailwindcss';
 
 @theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+
   --color-primary: #38402a;
   --color-primary-container: #dde6c7;
   --color-secondary: #9e4a36;
