@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estoria - shop</title>
+    <link rel="stylesheet" href="../styles/tailwind-output.css" />
+    <link rel="stylesheet" href="../styles/general.css" />
+    <script src="../scripts/scripts.js" defer></script>
+  </head>
+  <body class="bg-surface">
+    <main>
+      <section id="search" class="py-6 px-10">
+        <div class="max-w-7xl m-auto p-6 border border-outline">
+          <form
+            action="#"
+            class="flex items-center justify-between gap-4 pb-2 border-b border-outline"
+          >
+            <label for="search-input"
+              ><svg
+                width="15"
+                height="15"
+                viewBox="0 0 15 15"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M13.8333 15L8.58333 9.75C8.16667 10.0833 7.6875 10.3472 7.14583 10.5417C6.60417 10.7361 6.02778 10.8333 5.41667 10.8333C3.90278 10.8333 2.62153 10.309 1.57292 9.26042C0.524305 8.21181 0 6.93056 0 5.41667C0 3.90278 0.524305 2.62153 1.57292 1.57292C2.62153 0.524305 3.90278 0 5.41667 0C6.93056 0 8.21181 0.524305 9.26042 1.57292C10.309 2.62153 10.8333 3.90278 10.8333 5.41667C10.8333 6.02778 10.7361 6.60417 10.5417 7.14583C10.3472 7.6875 10.0833 8.16667 9.75 8.58333L15 13.8333L13.8333 15ZM5.41667 9.16667C6.45833 9.16667 7.34375 8.80208 8.07292 8.07292C8.80208 7.34375 9.16667 6.45833 9.16667 5.41667C9.16667 4.375 8.80208 3.48958 8.07292 2.76042C7.34375 2.03125 6.45833 1.66667 5.41667 1.66667C4.375 1.66667 3.48958 2.03125 2.76042 2.76042C2.03125 3.48958 1.66667 4.375 1.66667 5.41667C1.66667 6.45833 2.03125 7.34375 2.76042 8.07292C3.48958 8.80208 4.375 9.16667 5.41667 9.16667Z"
+                  fill="#1F1F1F"
+                />
+              </svg>
+            </label>
+            <input
+              type="text"
+              name="search-input"
+              id="search-input"
+              placeholder="search for perfume"
+              class="block w-full py-2 px-4 outline-0 focus:inset-ring-7 focus:inset-ring-primary/50"
+            />
+            <button class="text-outline/50 cursor-pointer">close</button>
+          </form>
+
+          <section class="pt-6 flex gap-8">
+            <div id="recent-searches" class="w-full">
+              <div class="flex justify-between items-center mb-4">
+                <p class="text-xs text-paragraph font-medium">
+                  RECENT SEARCHES
+                </p>
+                <button class="text-outline underline text-xs font-medium">
+                  CLEAR
+                </button>
+              </div>
+              <ul class="flex items-center gap-2">
+                <li
+                  class="border border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
+                >
+                  <button class="py-1 px-4 cursor-pointer">OUD</button>
+                </li>
+                <li
+                  class="border border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
+                >
+                  <button class="py-1 px-4 cursor-pointer">BERGAMOT</button>
+                </li>
+                <li
+                  class="border border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
+                >
+                  <button class="py-1 px-4 cursor-pointer">50ML</button>
+                </li>
+              </ul>
+            </div>
+
+            <div id="search-results" class="w-full">
+              <p class="text-xs font-medium text-paragraph mb-2">
+                MATCHING COMPOSITIONS (3)
+              </p>
+              <ul class="border-t border-r border-l border-outline">
+                <li class="border-b border-outline">
+                  <article>
+                    <a
+                      href="#"
+                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
+                    >
+                      <div class="flex items-center gap-3">
+                        <figure>
+                          <img
+                            src="../assets/oud-image.png"
+                            alt="perfume image"
+                          />
+                        </figure>
+                        <div>
+                          <p class="text-xs font-medium text-outline mb-1">
+                            OUD VELOURS NOIR
+                          </p>
+                          <p class="text-xs text-paragraph">
+                            50ml • Extrait de Parfum
+                          </p>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-outline">$200</p>
+                      </div>
+                    </a>
+                  </article>
+                </li>
+                <li class="border-b border-outline">
+                  <article>
+                    <a
+                      href="#"
+                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
+                    >
+                      <div class="flex items-center gap-3">
+                        <figure>
+                          <img
+                            src="../assets/cedre-image.png"
+                            alt="perfume image"
+                          />
+                        </figure>
+                        <div>
+                          <p class="text-xs font-medium text-outline mb-1">
+                            CÈDRE NOIR RESERVE
+                          </p>
+                          <p class="text-xs text-paragraph">
+                            50ml • Eau de Parfum
+                          </p>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-outline">$220</p>
+                      </div>
+                    </a>
+                  </article>
+                </li>
+                <li class="border-b border-outline">
+                  <article>
+                    <a
+                      href="#"
+                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
+                    >
+                      <div class="flex items-center gap-3">
+                        <figure>
+                          <img
+                            src="../assets/sylva-image.png"
+                            alt="perfume image"
+                          />
+                        </figure>
+                        <div>
+                          <p class="text-xs font-medium text-outline mb-1">
+                            SYLVA MOSS EXTRAIT
+                          </p>
+                          <p class="text-xs text-paragraph">
+                            50ml • Extrait de Parfum
+                          </p>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-outline">$210</p>
+                      </div>
+                    </a>
+                  </article>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="catalog" class="py-6">
+        <div class="max-w-7xl m-auto">
+          <header class="pb-6 border-b px-10">
+            <h2 class="text-6xl mb-6">CATALOG</h2>
+            <div class="flex justify-between items-center mb-6">
+              <nav>
+                <ul class="flex gap-4">
+                  <li>
+                    <a
+                      href="#"
+                      class="text-xs font-medium text-outline border-b border-outline"
+                      >ALL</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
+                      >EAU DE PARFUM</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
+                      >EXTRAIT</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
+                      >BODY MIST</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
+                      >DISCOVERY SETS</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+
+              <div>
+                <span class="inline-block text-xs font-medium text-paragraph"
+                  >SORT BY:
+                </span>
+                <select
+                  class="text-xs text-outline font-medium py-1 px-4 border cursor-pointer"
+                  name="options"
+                  id="options"
+                >
+                  <option value="best-selling" selected>BEST SELLING</option>
+                  <option value="highest-rated">HIGHEST RATED</option>
+                  <option value="biggest-discount">BIGGEST DISCOUNT</option>
+                  <option value="newest-arrival">NEWEST ARRIVAL</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <p class="text-xs font-medium text-paragraph">ACTIVE FILTERS:</p>
+              <ul class="flex gap-2">
+                <li>
+                  <button
+                    class="py-1 px-2 border border-outline cursor-pointer text-xs text-outline hover:bg-outline hover:text-surface-container-low transition-all"
+                  >
+                    <span>50ML</span>
+                    &ThickSpace;&ThickSpace;
+                    <span>x</span>
+                  </button>
+                </li>
+                <li>
+                  <button
+                    class="py-1 px-2 border border-outline cursor-pointer text-xs text-outline hover:bg-outline hover:text-surface-container-low transition-all"
+                  >
+                    <span>EVENING</span>
+                    &ThickSpace;&ThickSpace;
+                    <span>x</span>
+                  </button>
+                </li>
+              </ul>
+              <button
+                class="text-xs font-medium text-outline underline cursor-pointer"
+              >
+                CLEAR ALL
+              </button>
+            </div>
+          </header>
+
+          <div class="px-10 py-8 grid shop-container gap-9 items-start">
+            <aside class="border">
+              <section class="p-6 border-b border-outline">
+                <p class="text-xs font-medium text-outline mb-4">CATEGORY</p>
+                <ul>
+                  <li class="flex justify-between items-center mb-2">
+                    <div class="flex gap-2 items-center">
+                      <input
+                        type="checkbox"
+                        name="eau-de-parfum"
+                        id="eau-de-parfum"
+                        value="eau-de-parfum"
+                        class="size-4 accent-botanical-olive cursor-pointer"
+                      />
+                      <label
+                        for="eau-de-parfum"
+                        class="text-xs text-outline cursor-pointer"
+                        >Eau de Parfum</label
+                      >
+                    </div>
+
+                    <p class="text-xs text-paragraph">14</p>
+                  </li>
+
+                  <li class="flex justify-between items-center mb-2">
+                    <div class="flex gap-2 items-center">
+                      <input
+                        type="checkbox"
+                        name="extrait-de-parfum"
+                        id="extrait-de-parfum"
+                        value="extrait-de-parfum"
+                        class="size-4 accent-botanical-olive cursor-pointer"
+                      />
+                      <label
+                        for="extrait-de-parfum"
+                        class="text-xs text-outline cursor-pointer"
+                        >Extrait de Parfum</label
+                      >
+                    </div>
+
+                    <p class="text-xs text-paragraph">8</p>
+                  </li>
+
+                  <li class="flex justify-between items-center mb-2">
+                    <div class="flex gap-2 items-center">
+                      <input
+                        type="checkbox"
+                        name="body-mist"
+                        id="body-mist"
+                        value="body-mist"
+                        class="size-4 accent-botanical-olive cursor-pointer"
+                      />
+                      <label
+                        for="body-mist"
+                        class="text-xs text-outline cursor-pointer"
+                        >Body Mist</label
+                      >
+                    </div>
+
+                    <p class="text-xs text-paragraph">5</p>
+                  </li>
+
+                  <li class="flex justify-between items-center mb-2">
+                    <div class="flex gap-2 items-center">
+                      <input
+                        type="checkbox"
+                        name="discovery-sets"
+                        id="discovery-sets"
+                        value="discovery-sets"
+                        class="size-4 accent-botanical-olive cursor-pointer"
+                      />
+                      <label
+                        for="discovery-sets"
+                        class="text-xs text-outline cursor-pointer"
+                        >Discovery Sets</label
+                      >
+                    </div>
+
+                    <p class="text-xs text-paragraph">4</p>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="p-6 border-b border-outline">
+                <p
+                  class="text-xs font-medium tracking-[0.15em] text-outline uppercase mb-5"
+                >
+                  PRICE RANGE
+                </p>
+
+                <div class="relative h-6 flex items-center">
+                  <div class="absolute inset-x-0 h-px bg-outline-variant"></div>
+                  <div id="range-fill" class="absolute h-0.75 bg-primary"></div>
+
+                  <input
+                    id="min-range"
+                    type="range"
+                    min="0"
+                    max="300"
+                    value="40"
+                    step="5"
+                    aria-label="Minimum price"
+                    class="dual-range absolute inset-0 w-full h-full appearance-none bg-transparent pointer-events-none z-20"
+                  />
+                  <input
+                    id="max-range"
+                    type="range"
+                    min="0"
+                    max="300"
+                    value="260"
+                    step="5"
+                    aria-label="Maximum price"
+                    class="dual-range absolute inset-0 w-full h-full appearance-none bg-transparent pointer-events-none z-20"
+                  />
+                </div>
+
+                <div class="grid grid-cols-2 gap-5 mt-5">
+                  <div>
+                    <label
+                      for="min-price-input"
+                      class="block text-xs tracking-widest text-paragraph uppercase mb-1.5"
+                    >
+                      MIN
+                    </label>
+                    <div
+                      class="flex items-center border-b border-outline pb-1.5 text-sm text-outline"
+                    >
+                      <span>$</span>
+                      <input
+                        id="min-price-input"
+                        type="number"
+                        min="0"
+                        max="300"
+                        value="40"
+                        class="no-spinner w-full bg-transparent outline-none"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label
+                      for="max-price-input"
+                      class="block text-xs tracking-widest text-paragraph uppercase mb-1.5"
+                    >
+                      MAX
+                    </label>
+                    <div
+                      class="flex items-center border-b border-outline pb-1.5 text-sm text-outline"
+                    >
+                      <span>$</span>
+                      <input
+                        id="max-price-input"
+                        type="number"
+                        min="0"
+                        max="300"
+                        value="260"
+                        class="no-spinner w-full bg-transparent outline-none"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="p-6 border-b border-outline">
+                <p class="text-xs font-medium text-outline mb-4">
+                  SIZE / VOLUME
+                </p>
+
+                <ul class="flex gap-2 flex-wrap">
+                  <li class="w-fit">
+                    <button
+                      class="py-1 px-9 text-xs font-medium text-outline border border-outline hover:bg-primary hover:text-surface-container-low transition-all cursor-pointer"
+                    >
+                      10ML
+                    </button>
+                  </li>
+
+                  <li class="w-fit">
+                    <button
+                      class="py-1 px-9 text-xs font-medium text-outline border border-outline hover:bg-primary hover:text-surface-container-low transition-all cursor-pointer"
+                    >
+                      30ML
+                    </button>
+                  </li>
+
+                  <li class="w-fit">
+                    <button
+                      class="py-1 px-9 text-xs font-medium text-surface-container-low border border-outline bg-primary cursor-pointer"
+                    >
+                      50ML
+                    </button>
+                  </li>
+
+                  <li class="w-fit">
+                    <button
+                      class="py-1 px-9 text-xs font-medium text-outline border border-outline hover:bg-primary hover:text-surface-container-low transition-all cursor-pointer"
+                    >
+                      100ML
+                    </button>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="p-6 border-b border-outline">
+                <p class="text-xs font-medium text-outline mb-4">CATEGORY</p>
+                <ul>
+                  <li class="flex items-center mb-2 gap-2">
+                    <input
+                      type="checkbox"
+                      name="casual"
+                      id="casual"
+                      value="casual"
+                      class="size-4 accent-botanical-olive cursor-pointer"
+                    />
+                    <label
+                      for="casual"
+                      class="text-xs text-outline cursor-pointer"
+                      >Casual</label
+                    >
+                  </li>
+
+                  <li class="flex items-center mb-2 gap-2">
+                    <input
+                      type="checkbox"
+                      name="formal"
+                      id="formal"
+                      value="formal"
+                      class="size-4 accent-botanical-olive cursor-pointer"
+                    />
+                    <label
+                      for="formal"
+                      class="text-xs text-outline cursor-pointer"
+                      >Formal</label
+                    >
+                  </li>
+
+                  <li class="flex items-center mb-2 gap-2">
+                    <input
+                      type="checkbox"
+                      name="evening"
+                      id="evening"
+                      value="evening"
+                      class="size-4 accent-botanical-olive cursor-pointer"
+                    />
+                    <label
+                      for="evening"
+                      class="text-xs text-outline cursor-pointer"
+                      >Evening</label
+                    >
+                  </li>
+
+                  <li class="flex items-center mb-2 gap-2">
+                    <input
+                      type="checkbox"
+                      name="office"
+                      id="office"
+                      value="office"
+                      class="size-4 accent-botanical-olive cursor-pointer"
+                    />
+                    <label
+                      for="office"
+                      class="text-xs text-outline cursor-pointer"
+                      >Office</label
+                    >
+                  </li>
+
+                  <li class="flex items-center mb-2 gap-2">
+                    <input
+                      type="checkbox"
+                      name="party"
+                      id="party"
+                      value="party"
+                      class="size-4 accent-botanical-olive cursor-pointer"
+                    />
+                    <label
+                      for="party"
+                      class="text-xs text-outline cursor-pointer"
+                      >Party</label
+                    >
+                  </li>
+                </ul>
+              </section>
+            </aside>
+            <section>
+              <ul class="grid grid-cols-3 gap-6 mb-6">
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+
+                <li>
+                  <article class="border relative">
+                    <span
+                      class="text-xs font-medium text-surface py-1 px-2 bg-primary absolute top-0 left-0 -translate-1/2 -rotate-20"
+                      >BESTSELLER</span
+                    >
+                    <figure class="p-4">
+                      <img
+                        src="../assets/nebuleuse-image.png"
+                        alt="product image"
+                        class="block w-full mb-4.5"
+                      />
+                      <figcaption
+                        class="text-xs font-medium text-outline text-center"
+                      >
+                        NÉBULEUSE BOTANICAL EDP
+                      </figcaption>
+                    </figure>
+                    <h3
+                      class="font-sans text-md font-semibold text-outline text-center pb-1"
+                    >
+                      $185
+                    </h3>
+
+                    <div class="mt-6 flex items-center border-t">
+                      <button
+                        class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        ADD TO CART
+                      </button>
+                      <button
+                        class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
+                      >
+                        →
+                      </button>
+                    </div>
+                  </article>
+                </li>
+              </ul>
+
+              <ul class="flex gap-6 items-center justify-center">
+                <li>
+                  <button class="text-sm font-semibold text-outline underline">
+                    1
+                  </button>
+                </li>
+
+                <li>
+                  <button class="text-sm text-paragraph">2</button>
+                </li>
+                <li>
+                  <button class="text-sm text-paragraph">3</button>
+                </li>
+                <li>
+                  <button class="text-sm text-paragraph">4</button>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

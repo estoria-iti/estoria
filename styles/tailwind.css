@@ -2,6 +2,9 @@
 @import 'tailwindcss';
 
 @theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+
   --color-primary: #38402a;
   --color-primary-container: #dde6c7;
   --color-secondary: #9e4a36;
@@ -12,6 +15,7 @@
   --color-outline: #1f1f1f;
   --color-outline-variant: #8c857b;
   --color-botanical-olive-hover: #2b331e;
+  --color-paragraph: #5f5e5a;
 }
 
 @layer base {
@@ -23,4 +27,57 @@
   h6 {
     font-family: var(--font-serif);
   }
+}
+
+.dual-range:focus {
+  outline: none;
+}
+
+.dual-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-surface);
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.dual-range::-webkit-slider-thumb:hover {
+  background-color: var(--color-botanical-olive-hover);
+  transform: scale(1.1);
+}
+
+.dual-range::-moz-range-thumb {
+  pointer-events: auto;
+  width: 14px;
+  height: 14px;
+  border: none;
+  border-radius: 9999px;
+  background-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-surface);
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.dual-range::-moz-range-thumb:hover {
+  background-color: var(--color-botanical-olive-hover);
+  transform: scale(1.1);
+}
+
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.no-spinner {
+  -moz-appearance: textfield;
 }
