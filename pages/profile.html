@@ -5,19 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Account | Estoria</title>
     <link rel="stylesheet" href="../styles/tailwind-output.css" />
-    <link rel="stylesheet" href="../styles/general.css" />
   </head>
   <body class="bg-surface text-outline">
     <!-- header -->
 
     <main
-      class="mx-auto flex w-full page-width flex-col gap-8 px-4 py-8 md:px-10"
+      class="mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 py-8 md:px-10"
     >
       <!--  notification banner -->
       <aside
         class="flex items-center justify-between gap-4 border border-primary bg-surface-container-low px-6 py-4"
       >
-        <p role="status" class="flex items-center gap-2 text-sm banner-text">
+        <p role="status" class="flex items-center gap-2 text-sm">
           <img src="../assets/check-circle.svg" alt="" />
           Welcome back — 2 items from your guest bag were merged into your
           account cart.
@@ -36,14 +35,16 @@
           class="flex flex-col gap-8 self-start border-outline lg:col-span-3 lg:border-r lg:pr-8"
         >
           <header class="flex flex-col gap-1 border-b border-outline pb-6">
-            <h1 class="heading-text font-medium">Hello, Elena</h1>
-            <p class="text-xs break-all text-paragraph small-text">
+            <h1 class="text-3xl md:text-4xl tracking-tight font-medium">
+              Hello, Elena
+            </h1>
+            <p class="text-xs break-all text-paragraph">
               elena.vance@atelier.com
             </p>
           </header>
           <nav
             aria-label="Account sections"
-            class="flex flex-col gap-4 text-xs font-medium label-text text-paragraph uppercase"
+            class="flex flex-col gap-4 text-xs font-medium tracking-wider text-paragraph uppercase"
           >
             <a class="pl-4 hover:text-outline" href="#order-history"
               >Order history</a
@@ -56,7 +57,7 @@
             >
             <button
               type="button"
-              class="cursor-pointer border-t border-outline pt-4 pl-4 text-left label-text text-secondary uppercase"
+              class="cursor-pointer border-t border-outline pt-4 pl-4 text-left tracking-wider text-secondary uppercase"
             >
               Log out
             </button>
@@ -75,20 +76,22 @@
             >
               <h2
                 id="order-history-title"
-                class="heading-text font-medium uppercase"
+                class="text-3xl md:text-4xl tracking-tight font-medium uppercase"
               >
                 Order history
               </h2>
-              <p class="text-xs font-medium caps-text text-paragraph uppercase">
+              <p
+                class="text-xs font-medium tracking-wider text-paragraph uppercase"
+              >
                 3 orders
               </p>
             </div>
             <div
               class="overflow-x-auto border border-outline bg-surface-container-low"
             >
-              <table class="w-full text-xs small-text">
+              <table class="w-full text-xs">
                 <thead class="border-b border-outline bg-surface">
-                  <tr class="font-medium caps-text uppercase">
+                  <tr class="font-medium tracking-wider uppercase">
                     <th scope="col" class="p-4 text-left">Order ID</th>
                     <th scope="col" class="p-4 text-left">Date</th>
                     <th scope="col" class="p-4 text-left">Status</th>
@@ -101,7 +104,7 @@
                   <tr>
                     <th
                       scope="row"
-                      class="p-4 text-left font-medium label-text whitespace-nowrap uppercase"
+                      class="p-4 text-left font-medium tracking-wider whitespace-nowrap uppercase"
                     >
                       #EST-2026-8492
                     </th>
@@ -110,7 +113,7 @@
                     </td>
                     <td class="p-4">
                       <span
-                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase caps-text border-outline bg-surface"
+                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase tracking-wider border-outline bg-surface"
                         >Processing</span
                       >
                     </td>
@@ -120,7 +123,7 @@
                     </td>
                     <td class="p-4">
                       <div
-                        class="flex flex-wrap justify-end gap-2 font-medium caps-text uppercase"
+                        class="flex flex-wrap justify-end gap-2 font-medium tracking-wider uppercase"
                       >
                         <a class="underline" href="#">Download invoice</a>
                         <a class="text-primary underline" href="#"
@@ -132,7 +135,7 @@
                   <tr>
                     <th
                       scope="row"
-                      class="p-4 text-left font-medium label-text whitespace-nowrap uppercase"
+                      class="p-4 text-left font-medium tracking-wider whitespace-nowrap uppercase"
                     >
                       #EST-2026-7914
                     </th>
@@ -141,7 +144,7 @@
                     </td>
                     <td class="p-4">
                       <span
-                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase caps-text border-primary bg-primary text-surface"
+                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase tracking-wider border-primary bg-primary text-surface"
                         >Delivered</span
                       >
                     </td>
@@ -151,7 +154,7 @@
                     </td>
                     <td class="p-4">
                       <div
-                        class="flex flex-wrap justify-end gap-2 font-medium caps-text uppercase"
+                        class="flex flex-wrap justify-end gap-2 font-medium tracking-wider uppercase"
                       >
                         <a class="underline" href="#">Download invoice</a>
                         <a class="text-primary underline" href="#"
@@ -163,7 +166,7 @@
                   <tr>
                     <th
                       scope="row"
-                      class="p-4 text-left font-medium label-text whitespace-nowrap uppercase"
+                      class="p-4 text-left font-medium tracking-wider whitespace-nowrap uppercase"
                     >
                       #EST-2026-7105
                     </th>
@@ -172,7 +175,7 @@
                     </td>
                     <td class="p-4">
                       <span
-                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase caps-text border-primary bg-primary text-surface"
+                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase tracking-wider border-primary bg-primary text-surface"
                         >Delivered</span
                       >
                     </td>
@@ -182,7 +185,7 @@
                     </td>
                     <td class="p-4">
                       <div
-                        class="flex flex-wrap justify-end gap-2 font-medium caps-text uppercase"
+                        class="flex flex-wrap justify-end gap-2 font-medium tracking-wider uppercase"
                       >
                         <a class="underline" href="#">Download invoice</a>
                         <a class="text-primary underline" href="#"
@@ -195,6 +198,112 @@
               </table>
             </div>
           </section>
+
+          <!-- saved addresses -->
+          <section
+            id="saved-addresses"
+            aria-labelledby="saved-addresses-title"
+            class="flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-wrap items-center justify-between gap-2 border-b border-outline pb-2"
+            >
+              <h2
+                id="saved-addresses-title"
+                class="text-3xl md:text-4xl tracking-tight font-medium uppercase"
+              >
+                Saved addresses
+              </h2>
+              <button
+                type="button"
+                class="cursor-pointer border border-outline px-4 py-2 text-xs font-medium tracking-wider uppercase"
+              >
+                + Add new address
+              </button>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2">
+              <article
+                class="flex flex-col gap-6 border border-outline bg-surface-container-low p-6"
+              >
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3
+                      class="font-sans text-xs font-medium tracking-wider uppercase"
+                    >
+                      Home residence
+                    </h3>
+                    <span
+                      class="bg-primary px-2 py-1 text-xs font-medium tracking-wider text-surface uppercase"
+                      >Default</span
+                    >
+                  </div>
+                  <address class="text-sm not-italic">
+                    Elena Vance<br />
+                    418 Mercer Street, Apt 4B<br />
+                    New York, NY 10013<br />
+                    United States
+                  </address>
+                </div>
+                <div
+                  class="mt-auto flex gap-6 border-t border-outline pt-4 text-xs font-medium tracking-wider"
+                >
+                  <button
+                    type="button"
+                    class="cursor-pointer uppercase underline"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    class="cursor-pointer text-paragraph uppercase underline"
+                  >
+                    Delete
+                  </button>
+                </div>
+              </article>
+              <article
+                class="flex flex-col gap-6 border border-outline bg-surface p-6"
+              >
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3
+                      class="font-sans text-xs font-medium tracking-wider uppercase"
+                    >
+                      Atelier office
+                    </h3>
+                    <span
+                      class="text-xs font-medium tracking-wider text-paragraph uppercase"
+                      >Secondary</span
+                    >
+                  </div>
+                  <address class="text-sm not-italic">
+                    Elena Vance<br />
+                    120 Crosby Street, Suite 600<br />
+                    New York, NY 10012<br />
+                    United States
+                  </address>
+                </div>
+                <div
+                  class="mt-auto flex gap-6 border-t border-outline pt-4 text-xs font-medium tracking-wider"
+                >
+                  <button
+                    type="button"
+                    class="cursor-pointer uppercase underline"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    class="cursor-pointer text-paragraph uppercase underline"
+                  >
+                    Delete
+                  </button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- sections 4 and 5 go here -->
         </div>
       </div>
     </main>
