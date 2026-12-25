@@ -25,7 +25,9 @@
         </a>
       </header>
 
-      <section class="max-w-304 m-auto pt-8 px-4 grid cart-container gap-8">
+      <section
+        class="max-w-304 m-auto pt-8 px-4 grid cart-container gap-8 items-start"
+      >
         <section class="border-t border-x border-outline">
           <ul>
             <li class="border-b border-outline p-6">
@@ -164,7 +166,77 @@
             </li>
           </ul>
         </section>
-        <aside></aside>
+        <aside class="p-6 border">
+          <h2 class="text-3xl font-medium text-outline mb-4">ORDER SUMMARY</h2>
+          <hr class="border-outline mb-4" />
+          <section>
+            <ul>
+              <li class="flex items-center justify-between mb-2">
+                <p class="text-sm text-paragraph">Subtotal</p>
+                <data value="$495.00" class="text-sm text-outline"
+                  >$495.00</data
+                >
+              </li>
+
+              <li class="flex items-center justify-between mb-2">
+                <p class="text-sm text-primary">
+                  Promo Discount (SCENT15 -15%)
+                </p>
+                <data value="-$74.25" class="text-sm text-primary"
+                  >-$74.25</data
+                >
+              </li>
+
+              <li class="flex items-center justify-between mb-4">
+                <p class="text-sm text-paragraph">Shipping</p>
+                <data value="free" class="text-xs font-medium text-primary"
+                  >FREE</data
+                >
+              </li>
+
+              <li
+                class="py-6 border-y border-outline flex justify-between items-center"
+              >
+                <p class="text-xs font-medium text-outline">ESTIMATED TOTAL</p>
+                <data
+                  value="$420.75"
+                  class="font-serif text-3xl text-outline font-medium"
+                  >$420.75</data
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section class="py-6 border-b border-outline">
+            <p class="text-xs font-medium text-outline mb-4">PROMO CODE</p>
+            <div class="flex items-center gap-2 mb-4">
+              <input
+                type="text"
+                name="promo"
+                id="promo"
+                class="outline-0 text-xs text-paragraph p-1.5 border-b border-outline w-full"
+                placeholder="Enter code (e.g. SAVE25)"
+              />
+              <button
+                class="border py-1.5 px-4 text-xs font-medium text-outline cursor-pointer"
+              >
+                APPLY
+              </button>
+            </div>
+
+            <button
+              class="text-xs font-medium text-surface bg-primary py-1 px-2 cursor-pointer flex gap-3 mb-4"
+            >
+              <span>SCENT15 (15% OFF)</span>
+              <span>x</span>
+            </button>
+
+            <p class="text-xs text-paragraph">
+              Spend $20 more on full-size flacons to unlock code FREESHIP or
+              SAVE25.
+            </p>
+          </section>
+        </aside>
       </section>
     </main>
   </body>
