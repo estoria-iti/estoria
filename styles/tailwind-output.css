@@ -28,6 +28,7 @@
     --color-primary: #38402a;
     --color-secondary: #9e4a36;
     --color-surface: #f1eee8;
+    --color-surface-container: #e5e2dc;
     --color-surface-container-low: #fefcf9;
     --color-outline: #1f1f1f;
     --color-outline-variant: #8c857b;
@@ -587,17 +588,26 @@
     outline-style: none;
   }
   @media (hover: hover) {
+    .hover\:bg-botanical-olive-hover:hover {
+      background-color: var(--color-botanical-olive-hover);
+    }
     .hover\:bg-outline:hover {
       background-color: var(--color-outline);
     }
     .hover\:bg-primary:hover {
       background-color: var(--color-primary);
     }
+    .hover\:bg-surface-container:hover {
+      background-color: var(--color-surface-container);
+    }
     .hover\:bg-surface-container-low:hover {
       background-color: var(--color-surface-container-low);
     }
     .hover\:text-outline:hover {
       color: var(--color-outline);
+    }
+    .hover\:text-surface:hover {
+      color: var(--color-surface);
     }
     .hover\:text-surface-container-low:hover {
       color: var(--color-surface-container-low);
