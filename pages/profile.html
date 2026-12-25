@@ -303,6 +303,66 @@
             </div>
           </section>
 
+          <!-- profile details -->
+          <section
+            id="profile-details"
+            aria-labelledby="profile-details-title"
+            class="flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-wrap items-center justify-between gap-2 border-b border-outline pb-2"
+            >
+              <h2
+                id="profile-details-title"
+                class="text-3xl md:text-4xl tracking-tight font-medium uppercase"
+              >
+                Profile details
+              </h2>
+              <a
+                href="#"
+                class="text-xs font-medium tracking-wider uppercase underline"
+                >Change password</a
+              >
+            </div>
+            <form
+              action="#"
+              class="grid items-end gap-6 border border-outline bg-surface-container-low p-6 md:grid-cols-12"
+            >
+              <label class="flex flex-col gap-1 md:col-span-4">
+                <span class="text-xs font-medium tracking-wider uppercase"
+                  >Full name</span
+                >
+                <input
+                  type="text"
+                  name="full-name"
+                  autocomplete="name"
+                  value="Elena Vance"
+                  required
+                  class="w-full border-b border-outline py-2 text-sm"
+                />
+              </label>
+              <label class="flex flex-col gap-1 md:col-span-5">
+                <span class="text-xs font-medium tracking-wider uppercase"
+                  >Email address</span
+                >
+                <input
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  value="elena.vance@atelier.com"
+                  required
+                  class="w-full border-b border-outline py-2 text-sm"
+                />
+              </label>
+              <button
+                type="submit"
+                class="cursor-pointer border border-outline bg-surface px-4 py-2 text-xs font-medium tracking-wider uppercase md:col-span-3"
+              >
+                Save profile
+              </button>
+            </form>
+          </section>
+
           <!-- sections 4 and 5 go here -->
         </div>
       </div>
