@@ -204,6 +204,9 @@
   .grid {
     display: grid;
   }
+  .inline-block {
+    display: inline-block;
+  }
   .size-6 {
     width: calc(var(--spacing) * 6);
     height: calc(var(--spacing) * 6);
@@ -229,14 +232,23 @@
   .flex-col {
     flex-direction: column;
   }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
   .place-items-center {
     place-items: center;
+  }
+  .items-baseline {
+    align-items: baseline;
   }
   .items-center {
     align-items: center;
   }
   .justify-between {
     justify-content: space-between;
+  }
+  .justify-end {
+    justify-content: flex-end;
   }
   .gap-1 {
     gap: var(--spacing);
@@ -250,14 +262,33 @@
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
   .gap-8 {
     gap: calc(var(--spacing) * 8);
   }
   .gap-16 {
     gap: calc(var(--spacing) * 16);
   }
+  :where(.divide-y > :not(:last-child)) {
+    --tw-divide-y-reverse: 0;
+    border-bottom-style: var(--tw-border-style);
+    border-top-style: var(--tw-border-style);
+    border-top-width: calc(1px * var(--tw-divide-y-reverse));
+    border-bottom-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  }
+  :where(.divide-outline > :not(:last-child)) {
+    border-color: var(--color-outline);
+  }
   .self-start {
     align-self: flex-start;
+  }
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
   }
   .border {
     border-style: var(--tw-border-style);
@@ -297,6 +328,9 @@
   .border-primary {
     border-color: var(--color-primary);
   }
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
   .bg-surface {
     background-color: var(--color-surface);
   }
@@ -305,6 +339,9 @@
   }
   .p-2 {
     padding: calc(var(--spacing) * 2);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
   }
   .p-6 {
     padding: calc(var(--spacing) * 6);
@@ -317,6 +354,9 @@
   }
   .px-10 {
     padding-inline: calc(var(--spacing) * 10);
+  }
+  .px-\[9px\] {
+    padding-inline: 9px;
   }
   .py-1 {
     padding-block: var(--spacing);
@@ -354,6 +394,13 @@
   .text-left {
     text-align: left;
   }
+  .text-right {
+    text-align: right;
+  }
+  .text-\[15px\]\/\[22px\] {
+    font-size: 15px;
+    line-height: 22px;
+  }
   .text-\[40px\]\/\[44px\] {
     font-size: 40px;
     line-height: 44px;
@@ -373,6 +420,10 @@
   .text-xs\/4 {
     font-size: var(--text-xs);
     line-height: calc(var(--spacing) * 4);
+  }
+  .text-xs\/\[14px\] {
+    font-size: var(--text-xs);
+    line-height: 14px;
   }
   .text-xs\/\[18px\] {
     font-size: var(--text-xs);
@@ -394,12 +445,23 @@
     --tw-tracking: 0.2px;
     letter-spacing: 0.2px;
   }
+  .tracking-\[0\.4px\] {
+    --tw-tracking: 0.4px;
+    letter-spacing: 0.4px;
+  }
+  .tracking-\[0\.9px\] {
+    --tw-tracking: 0.9px;
+    letter-spacing: 0.9px;
+  }
   .tracking-\[1px\] {
     --tw-tracking: 1px;
     letter-spacing: 1px;
   }
   .break-all {
     word-break: break-all;
+  }
+  .whitespace-nowrap {
+    white-space: nowrap;
   }
   .text-outline {
     color: var(--color-outline);
@@ -413,8 +475,14 @@
   .text-paragraph {
     color: var(--color-paragraph);
   }
+  .text-primary {
+    color: var(--color-primary);
+  }
   .text-secondary {
     color: var(--color-secondary);
+  }
+  .text-surface {
+    color: var(--color-surface);
   }
   .uppercase {
     text-transform: uppercase;
@@ -483,6 +551,11 @@
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-serif);
   }
+}
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
 }
 @property --tw-border-style {
   syntax: "*";
@@ -570,6 +643,7 @@
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
+      --tw-divide-y-reverse: 0;
       --tw-border-style: solid;
       --tw-font-weight: initial;
       --tw-tracking: initial;

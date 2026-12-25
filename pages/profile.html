@@ -5,18 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Account | Estoria</title>
     <link rel="stylesheet" href="../styles/tailwind-output.css" />
+    <link rel="stylesheet" href="../styles/general.css" />
   </head>
   <body class="bg-surface text-outline">
     <!-- header -->
 
     <main
-      class="mx-auto flex w-full max-w-[1440px] flex-col gap-8 px-4 py-8 md:px-10"
+      class="mx-auto flex w-full page-width flex-col gap-8 px-4 py-8 md:px-10"
     >
       <!--  notification banner -->
       <aside
         class="flex items-center justify-between gap-4 border border-primary bg-surface-container-low px-6 py-4"
       >
-        <p role="status" class="flex items-center gap-2 text-sm/[22px]">
+        <p role="status" class="flex items-center gap-2 text-sm banner-text">
           <img src="../assets/check-circle.svg" alt="" />
           Welcome back — 2 items from your guest bag were merged into your
           account cart.
@@ -35,16 +36,14 @@
           class="flex flex-col gap-8 self-start border-outline lg:col-span-3 lg:border-r lg:pr-8"
         >
           <header class="flex flex-col gap-1 border-b border-outline pb-6">
-            <h1 class="text-[40px]/[44px] font-medium tracking-[-0.6px]">
-              Hello, Elena
-            </h1>
-            <p class="text-xs/[18px] tracking-[0.2px] break-all text-muted">
+            <h1 class="heading-text font-medium">Hello, Elena</h1>
+            <p class="text-xs break-all text-paragraph small-text">
               elena.vance@atelier.com
             </p>
           </header>
           <nav
             aria-label="Account sections"
-            class="flex flex-col gap-4 text-xs/4 font-medium tracking-[1px] text-muted uppercase"
+            class="flex flex-col gap-4 text-xs font-medium label-text text-paragraph uppercase"
           >
             <a class="pl-4 hover:text-outline" href="#order-history"
               >Order history</a
@@ -57,7 +56,7 @@
             >
             <button
               type="button"
-              class="cursor-pointer border-t border-outline pt-4 pl-4 text-left tracking-[1px] text-secondary uppercase"
+              class="cursor-pointer border-t border-outline pt-4 pl-4 text-left label-text text-secondary uppercase"
             >
               Log out
             </button>
@@ -65,7 +64,137 @@
         </aside>
 
         <div class="flex min-w-0 flex-col gap-16 lg:col-span-9">
-          <!-- sections 3 to 5 go here -->
+          <!-- order history -->
+          <section
+            id="order-history"
+            aria-labelledby="order-history-title"
+            class="flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-wrap items-baseline justify-between gap-2 border-b border-outline pb-2"
+            >
+              <h2
+                id="order-history-title"
+                class="heading-text font-medium uppercase"
+              >
+                Order history
+              </h2>
+              <p class="text-xs font-medium caps-text text-paragraph uppercase">
+                3 orders
+              </p>
+            </div>
+            <div
+              class="overflow-x-auto border border-outline bg-surface-container-low"
+            >
+              <table class="w-full text-xs small-text">
+                <thead class="border-b border-outline bg-surface">
+                  <tr class="font-medium caps-text uppercase">
+                    <th scope="col" class="p-4 text-left">Order ID</th>
+                    <th scope="col" class="p-4 text-left">Date</th>
+                    <th scope="col" class="p-4 text-left">Status</th>
+                    <th scope="col" class="p-4 text-left">Items</th>
+                    <th scope="col" class="p-4 text-right">Total</th>
+                    <th scope="col" class="p-4 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-outline">
+                  <tr>
+                    <th
+                      scope="row"
+                      class="p-4 text-left font-medium label-text whitespace-nowrap uppercase"
+                    >
+                      #EST-2026-8492
+                    </th>
+                    <td class="p-4 whitespace-nowrap text-paragraph">
+                      Dec 22, 2026
+                    </td>
+                    <td class="p-4">
+                      <span
+                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase caps-text border-outline bg-surface"
+                        >Processing</span
+                      >
+                    </td>
+                    <td class="p-4 whitespace-nowrap">3 Items</td>
+                    <td class="p-4 text-right text-sm font-semibold">
+                      $440.64
+                    </td>
+                    <td class="p-4">
+                      <div
+                        class="flex flex-wrap justify-end gap-2 font-medium caps-text uppercase"
+                      >
+                        <a class="underline" href="#">Download invoice</a>
+                        <a class="text-primary underline" href="#"
+                          >Write verified review</a
+                        >
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th
+                      scope="row"
+                      class="p-4 text-left font-medium label-text whitespace-nowrap uppercase"
+                    >
+                      #EST-2026-7914
+                    </th>
+                    <td class="p-4 whitespace-nowrap text-paragraph">
+                      Nov 14, 2026
+                    </td>
+                    <td class="p-4">
+                      <span
+                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase caps-text border-primary bg-primary text-surface"
+                        >Delivered</span
+                      >
+                    </td>
+                    <td class="p-4 whitespace-nowrap">2 Items</td>
+                    <td class="p-4 text-right text-sm font-semibold">
+                      $290.00
+                    </td>
+                    <td class="p-4">
+                      <div
+                        class="flex flex-wrap justify-end gap-2 font-medium caps-text uppercase"
+                      >
+                        <a class="underline" href="#">Download invoice</a>
+                        <a class="text-primary underline" href="#"
+                          >Write verified review</a
+                        >
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th
+                      scope="row"
+                      class="p-4 text-left font-medium label-text whitespace-nowrap uppercase"
+                    >
+                      #EST-2026-7105
+                    </th>
+                    <td class="p-4 whitespace-nowrap text-paragraph">
+                      Oct 03, 2026
+                    </td>
+                    <td class="p-4">
+                      <span
+                        class="inline-block rounded-full border px-2 py-1 text-xs font-medium uppercase caps-text border-primary bg-primary text-surface"
+                        >Delivered</span
+                      >
+                    </td>
+                    <td class="p-4 whitespace-nowrap">1 Item</td>
+                    <td class="p-4 text-right text-sm font-semibold">
+                      $145.00
+                    </td>
+                    <td class="p-4">
+                      <div
+                        class="flex flex-wrap justify-end gap-2 font-medium caps-text uppercase"
+                      >
+                        <a class="underline" href="#">Download invoice</a>
+                        <a class="text-primary underline" href="#"
+                          >Write verified review</a
+                        >
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
         </div>
       </div>
     </main>
