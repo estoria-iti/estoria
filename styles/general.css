@@ -4,6 +4,8 @@
   }
 }
 
-.cart-container {
-  grid-template-columns: 2fr 1fr;
+@media (min-width: 768px) {
+  .cart-container {
+    grid-template-columns: 2fr 1fr;
+  }
 }
