@@ -1,5 +1,7 @@
-.shop-container {
-  grid-template-columns: 1fr 3fr;
+@media (min-width: 1024px) {
+  .shop-container {
+    grid-template-columns: 1fr 3fr;
+  }
 }
 
 .cart-container {
