@@ -3,76 +3,111 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Estoria</title>
+        <title>Estoria | Botanical Perfumes</title>
         <link rel="stylesheet" href="styles/tailwind-output.css" />
         <link rel="stylesheet" href="styles/general.css" />
         <script src="scripts/scripts.js" defer></script>
     </head>
-    <body class="bg-surface">
-        <header class="border-b items-center">
+    <body class="home-page bg-surface font-sans text-outline">
+        <a
+            href="#main-content"
+            class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-surface"
+            >Skip to main content</a
+        >
+
+        <header class="border-b">
             <div
-                class="py-2 px-10 bg-primary border-b border-outline grid grid-cols-[1fr_auto_1fr] text-surface font-sans font-medium text-xs/[14px]"
+                class="grid grid-cols-[1fr_auto_1fr] items-center bg-primary border-b border-outline px-10 py-2 text-surface font-sans font-medium text-xs/[14px] max-md:px-6 max-sm:flex max-sm:justify-between max-sm:gap-3 max-sm:px-4"
             >
-                <p class="col-start-2 text-center">
+                <p class="col-start-2 min-w-0 text-center max-sm:text-left">
                     COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15 FOR 15%
                     OFF
                 </p>
                 <button
                     type="button"
-                    class="px-4 hover:cursor-pointer col-start-3 justify-self-end"
+                    aria-label="Dismiss announcement"
+                    class="col-start-3 grid size-8 -my-2 place-items-center justify-self-end hover:cursor-pointer hover:bg-surface/10 max-sm:my-0 max-sm:size-11"
                 >
-                    ✕
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M6 6l12 12M18 6 6 18" />
+                    </svg>
                 </button>
             </div>
-            <div id="main-nav" class="flex px-10 justify-between py-4">
-                <h1>
-                    <a
-                        href="/index.html"
-                        class="font-medium text-3xl/[34px] font-serif"
-                        >Estoria</a
+
+            <div
+                id="main-nav"
+                class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-10 py-4 max-lg:px-8 max-md:px-6 max-sm:px-4"
+            >
+                <a
+                    href="./index.html"
+                    class="font-medium text-3xl/[34px] font-serif"
+                    >Estoria</a
+                >
+
+                <nav
+                    aria-label="Primary"
+                    class="max-lg:order-3 max-lg:w-full max-lg:border-t max-lg:border-outline-variant/40 max-lg:pt-1"
+                >
+                    <ul
+                        class="flex items-center gap-6 max-lg:flex-wrap max-lg:justify-center max-lg:gap-x-4"
                     >
-                </h1>
-                <nav>
-                    <ul class="flex gap-6">
                         <li>
                             <a
                                 href="./index.html"
-                                class="font-medium text-xs/[16px] font-sans text-outline border-b-2"
-                                >HOME</a
+                                aria-current="page"
+                                class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-outline hover:text-primary min-[400px]:max-lg:min-h-11 max-lg:px-1"
+                                ><span class="border-b-2 border-outline"
+                                    >HOME</span
+                                ></a
                             >
                         </li>
                         <li>
                             <a
                                 href="./pages/shop.html"
-                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >SHOP</a
                             >
                         </li>
                         <li>
                             <a
-                                href="./pages//collections"
-                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                href="#"
+                                class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >COLLECTIONS</a
                             >
                         </li>
                         <li>
                             <a
-                                href="./pages/about"
-                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                href="#"
+                                class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >ABOUT</a
                             >
                         </li>
                         <li>
                             <a
-                                href="./pages/contact"
-                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                href="#"
+                                class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >CONTACT</a
                             >
                         </li>
                     </ul>
                 </nav>
-                <div class="flex gap-6 items-center">
-                    <button type="button" class="hover:cursor-pointer">
+
+                <div class="flex items-center gap-1">
+                    <button
+                        type="button"
+                        aria-label="Search"
+                        class="inline-flex size-11 -my-2.5 items-center justify-center hover:cursor-pointer hover:text-primary"
+                    >
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             width="24"
@@ -89,8 +124,12 @@
                             <path d="m21 21-4.35-4.35" />
                         </svg>
                     </button>
-                    <a href="./pages/profile.html"
-                        ><svg
+                    <a
+                        href="./pages/profile.html"
+                        aria-label="Account"
+                        class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
+                    >
+                        <svg
                             xmlns="http://www.w3.org/2000/svg"
                             width="24"
                             height="24"
@@ -106,8 +145,12 @@
                             <path d="M20 21a8 8 0 0 0-16 0" />
                         </svg>
                     </a>
-                    <a href="./pages/cart.html"
-                        ><svg
+                    <a
+                        href="./pages/cart.html"
+                        aria-label="Shopping cart"
+                        class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
+                    >
+                        <svg
                             xmlns="http://www.w3.org/2000/svg"
                             width="24"
                             height="24"
@@ -129,183 +172,246 @@
                 </div>
             </div>
         </header>
-        <main>
-            <section id="hero-section" class="px-10 py-8 max-w-7xl mx-auto">
+
+        <main id="main-content" tabindex="-1">
+            <section
+                id="hero-section"
+                aria-labelledby="hero-title"
+                class="px-10 py-8 max-w-7xl mx-auto max-lg:px-8 max-lg:py-6 max-md:px-6 max-md:py-5 max-sm:px-4 max-sm:py-4"
+            >
                 <div
-                    class="bg-[url('../assets/hero.png')] w-full px-8 pt-8 pb-16 border rounded-3xl bg-no-repeat bg-cover border-outline-variant"
+                    class="relative overflow-hidden rounded-3xl border border-outline-variant"
                 >
-                    <div class="flex justify-between text-xs">
-                        <span
-                            class="border px-2 py-1 border-outline-variant text-outline"
-                            >BOTANICAL EXTRAIT ARCHIVE</span
-                        >
-                        <span class="px-2 py-1 bg-surface text-outline"
-                            >GRASSE • SMALL BATCH</span
-                        >
-                    </div>
-                    <div class="pt-62 flex gap-4 justify-between items-end">
+                    <img
+                        src="./assets/hero.png"
+                        alt=""
+                        width="1198"
+                        height="671"
+                        fetchpriority="high"
+                        decoding="async"
+                        class="absolute inset-0 h-full w-full object-cover object-left-top max-lg:object-center"
+                    />
+                    <div
+                        class="relative px-8 pt-8 pb-16 max-lg:px-6 max-lg:pt-6 max-lg:pb-8 max-sm:px-4 max-sm:pt-4 max-sm:pb-5"
+                    >
                         <div
-                            class="max-w-138.75 p-6 flex flex-col bg-surface gap-4 rounded-2xl border border-outline-variant/60"
+                            class="flex flex-wrap justify-between gap-3 text-xs"
                         >
-                            <h2
-                                class="text-4xl font-serif text-outline text-[56px] leading-15 font-medium"
+                            <span
+                                class="border border-outline-variant px-2 py-1 text-outline"
+                                >BOTANICAL EXTRAIT ARCHIVE</span
                             >
-                                The Essence of Nature. The Art of Perfume.
-                            </h2>
-                            <p
-                                class="text-paragraph text-sm/[22px] font-normal"
-                            >
-                                Rare botanical absolutes, cold-pressed resins,
-                                and wild-harvested flora composed in small
-                                apothecary batches.
-                            </p>
-                            <a
-                                href="#"
-                                class="bg-primary max-w-60 px-8 py-4 font-medium text-xs/4 text-surface rounded-full"
-                                >DISCOVER COLLECTION →</a
+                            <span class="bg-surface px-2 py-1 text-outline"
+                                >GRASSE • SMALL BATCH</span
                             >
                         </div>
-                        <div class="flex gap-4 flex-col items-end max-w-138.75">
-                            <div class="p-6 rounded-2xl bg-primary">
-                                <div
-                                    class="flex justify-between items-center w-60 border-b border-b-surface/25 min-h-10.75"
-                                >
-                                    <span
-                                        class="font-serif text-surface font-medium text-[28px]/[34px]"
-                                        >25+</span
-                                    >
-                                    <span
-                                        class="font-sans font-normal text-xs/4.5 text-surface/85"
-                                        >Exclusive Compositions
-                                    </span>
-                                </div>
-                                <div
-                                    class="flex justify-between items-center w-60 border-b border-b-surface/25 min-h-[43px]"
-                                >
-                                    <span
-                                        class="font-serif text-surface font-medium text-[28px]/[34px]"
-                                        >50K+</span
-                                    >
-                                    <span
-                                        class="font-sans font-normal text-xs/4.5 text-surface/85"
-                                        >Bottles Sold
-                                    </span>
-                                </div>
-                                <div
-                                    class="flex justify-between items-center w-60 min-h-[43px]"
-                                >
-                                    <span
-                                        class="font-serif text-surface font-medium text-[28px]/[34px]"
-                                        >4.9★</span
-                                    >
-                                    <span
-                                        class="font-sans font-normal text-xs/4.5 text-surface/85"
-                                        >Verified Rating
-                                    </span>
-                                </div>
-                            </div>
-                            <p
-                                class="rounded-lg py-1 px-4 bg-surface font-medium text-[56px]/15 font-serif text-primary"
+
+                        <div
+                            class="flex items-end justify-between gap-4 pt-62 max-lg:flex-col max-lg:items-stretch max-lg:gap-6 max-lg:pt-40 max-md:pt-28 max-sm:gap-4 max-sm:pt-20"
+                        >
+                            <div
+                                class="flex max-w-138.75 flex-col gap-4 rounded-2xl border border-outline-variant/60 bg-surface p-6 max-lg:max-w-none max-sm:gap-3 max-sm:p-4"
                             >
-                                Estoria
-                            </p>
+                                <h1
+                                    id="hero-title"
+                                    class="font-serif font-medium text-outline text-[56px]/15 max-lg:text-[48px]/[56px] max-md:text-[40px]/[44px] max-sm:text-[36px]/[40px]"
+                                >
+                                    The Essence of Nature. The Art of Perfume.
+                                </h1>
+                                <p
+                                    class="font-normal text-paragraph text-sm/[22px]"
+                                >
+                                    Rare botanical absolutes, cold-pressed
+                                    resins, and wild-harvested flora composed in
+                                    small apothecary batches.
+                                </p>
+                                <a
+                                    href="#collections-section"
+                                    class="inline-flex max-w-60 items-center justify-center gap-2 rounded-full bg-primary px-8 py-4 font-medium text-xs/4 text-surface hover:bg-botanical-olive-hover max-sm:w-full max-sm:max-w-none"
+                                    >DISCOVER COLLECTION
+                                    <span aria-hidden="true">→</span></a
+                                >
+                            </div>
+
+                            <div
+                                class="flex max-w-138.75 flex-col items-end gap-4 max-lg:max-w-none max-lg:items-stretch"
+                            >
+                                <div
+                                    class="rounded-2xl bg-primary p-6 max-lg:p-4"
+                                >
+                                    <div
+                                        class="flex min-h-10.75 w-60 items-center justify-between gap-4 border-b border-b-surface/25 max-lg:w-full"
+                                    >
+                                        <span
+                                            class="font-serif text-[28px]/[34px] font-medium text-surface"
+                                            >25+</span
+                                        >
+                                        <span
+                                            class="font-sans font-normal text-xs/4.5 text-surface/85"
+                                            >Exclusive Compositions</span
+                                        >
+                                    </div>
+                                    <div
+                                        class="flex min-h-[43px] w-60 items-center justify-between gap-4 border-b border-b-surface/25 max-lg:w-full"
+                                    >
+                                        <span
+                                            class="font-serif text-[28px]/[34px] font-medium text-surface"
+                                            >50K+</span
+                                        >
+                                        <span
+                                            class="font-sans font-normal text-xs/4.5 text-surface/85"
+                                            >Bottles Sold</span
+                                        >
+                                    </div>
+                                    <div
+                                        class="flex min-h-[43px] w-60 items-center justify-between gap-4 max-lg:w-full"
+                                    >
+                                        <span
+                                            class="font-serif text-[28px]/[34px] font-medium text-surface"
+                                            >4.9<span aria-hidden="true">★</span
+                                            ><span class="sr-only">
+                                                out of 5 stars</span
+                                            ></span
+                                        >
+                                        <span
+                                            class="font-sans font-normal text-xs/4.5 text-surface/85"
+                                            >Verified Rating</span
+                                        >
+                                    </div>
+                                </div>
+                                <p
+                                    aria-hidden="true"
+                                    class="self-end rounded-lg bg-surface px-4 py-1 font-serif font-medium text-[56px]/15 text-primary max-lg:self-start max-lg:text-[48px]/[56px] max-sm:text-[36px]/[40px]"
+                                >
+                                    Estoria
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </section>
-            <section id="press-section" class="px-10 max-w-7xl mx-auto">
-                <ul class="w-full grid grid-cols-6 border mx-auto">
+
+            <section
+                id="press-section"
+                aria-labelledby="press-heading"
+                class="px-10 max-w-7xl mx-auto max-lg:px-8 max-md:px-6 max-sm:px-4"
+            >
+                <h2 id="press-heading" class="sr-only">
+                    Featured publications
+                </h2>
+                <ul
+                    class="grid w-full grid-cols-6 gap-px border border-outline bg-outline max-lg:grid-cols-3 max-sm:grid-cols-2"
+                >
                     <li
-                        class="font-semibold font-serif text-[22px]/[28px] text-outline px-4 py-6 border-r text-center"
+                        class="bg-surface px-4 py-6 text-center font-serif font-semibold text-[22px]/[28px] text-outline max-sm:px-2 max-sm:py-4"
                     >
                         VOGUE
                     </li>
                     <li
-                        class="flex items-center justify-center font-medium font-sans text-xs/[16px] text-paragraph px-4 py-6 border-r text-center"
+                        class="flex items-center justify-center bg-surface px-4 py-6 text-center font-sans text-xs/[16px] font-medium text-paragraph max-sm:px-2 max-sm:py-4"
                     >
                         WALLPAPER*
                     </li>
                     <li
-                        class="font-semibold font-serif text-[22px]/[28px] text-outline px-4 py-6 border-r text-center"
+                        class="bg-surface px-4 py-6 text-center font-serif font-semibold text-[22px]/[28px] text-outline max-sm:px-2 max-sm:py-4"
                     >
                         MONOCLE
                     </li>
                     <li
-                        class="flex items-center justify-center font-medium font-sans text-xs/[16px] text-paragraph px-4 py-6 border-r text-center"
+                        class="flex items-center justify-center bg-surface px-4 py-6 text-center font-sans text-xs/[16px] font-medium text-paragraph max-sm:px-2 max-sm:py-4"
                     >
                         MAISON BOTANICA
                     </li>
                     <li
-                        class="font-semibold font-serif text-[22px]/[28px] text-outline px-4 py-6 border-r text-center"
+                        class="bg-surface px-4 py-6 text-center font-serif font-semibold text-[22px]/[28px] text-outline max-sm:px-2 max-sm:py-4"
                     >
                         BAZAAR
                     </li>
                     <li
-                        class="flex items-center justify-center font-medium font-sans text-xs/[16px] text-paragraph px-4 py-6 text-center"
+                        class="flex items-center justify-center bg-surface px-4 py-6 text-center font-sans text-xs/[16px] font-medium text-paragraph max-sm:px-2 max-sm:py-4"
                     >
                         ATELIER GRASSE
                     </li>
                 </ul>
             </section>
+
             <section
                 id="bestsellers-section"
-                class="max-w-7xl px-10 pt-16 mx-auto"
+                aria-labelledby="bestsellers-heading"
+                class="max-w-7xl px-10 pt-16 mx-auto max-lg:px-8 max-lg:pt-12 max-md:px-6 max-md:pt-10 max-sm:px-4 max-sm:pt-8"
             >
                 <div class="flex flex-col gap-8">
-                    <header class="pb-6 border-b">
+                    <header class="border-b pb-6">
                         <h2
-                            class="font-medium text-outline font-serif text-[40px]/[44px]"
+                            id="bestsellers-heading"
+                            class="font-serif font-medium text-outline text-[40px]/[44px] max-md:text-[36px]/[40px] max-sm:text-[32px]/[36px]"
                         >
                             BESTSELLERS
                         </h2>
-                        <div class="flex justify-between">
-                            <span
+                        <div
+                            class="flex justify-between gap-6 max-md:flex-col max-md:items-start max-md:gap-3"
+                        >
+                            <p
                                 class="font-sans text-sm/[22px] font-normal text-paragraph"
-                                >Signature botanical extraits crafted for
-                                enduring skin sillage.</span
                             >
+                                Signature botanical extraits crafted for
+                                enduring skin sillage.
+                            </p>
                             <a
-                                href=""
-                                class="font-sans text-xs/[16px] font-medium text-outline"
-                                >VIEW ALL BESTSELLERS →</a
+                                href="./pages/shop.html"
+                                class="inline-flex shrink-0 items-center gap-2 font-sans text-xs/[16px] font-medium text-outline hover:underline"
+                                >VIEW ALL BESTSELLERS
+                                <span aria-hidden="true">→</span></a
                             >
                         </div>
                     </header>
-                    <ul class="flex gap-6">
+
+                    <ul
+                        class="grid grid-cols-3 gap-6 max-lg:grid-cols-2 max-md:grid-cols-1 max-md:gap-5"
+                    >
                         <li>
-                            <article class="border">
+                            <article class="flex h-full flex-col border">
                                 <div class="p-4">
                                     <span
-                                        class="bg-primary font-sans text-xs/[14px] px-2 py-1 text-surface font-medium"
+                                        class="bg-primary px-2 py-1 font-sans text-xs/[14px] font-medium text-surface"
                                         >BESTSELLER</span
                                     >
                                 </div>
-                                <div class="px-6 pb-6 flex gap-4.5 flex-col">
-                                    <div class="w-full flex justify-center">
+                                <div
+                                    class="flex flex-1 flex-col gap-4.5 px-6 pb-6"
+                                >
+                                    <div class="flex w-full justify-center">
                                         <img
                                             src="./assets/Nébuleuse Botanical Eau de Parfum bottle.png"
-                                            alt="Nébuleuse Botanical Eau de Parfum bottle"
+                                            alt=""
+                                            width="220"
+                                            height="294"
+                                            loading="lazy"
+                                            decoding="async"
+                                            class="h-auto max-w-full"
                                         />
                                     </div>
                                     <div
-                                        class="flex flex-col items-center justify-between gap-4"
+                                        class="flex flex-1 flex-col items-center justify-between gap-4"
                                     >
                                         <h3
-                                            class="font-sans font-medium text-xs/[16px] text-outline"
+                                            class="text-center font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             NÉBULEUSE BOTANICAL EDP
                                         </h3>
                                         <div
-                                            class="flex w-full relative justify-center"
+                                            class="relative flex w-full items-center justify-center"
                                         >
                                             <p
-                                                class="font-sans font-semibold text-[15px]/[22px]"
+                                                class="font-sans text-[15px]/[22px] font-semibold"
                                             >
                                                 $185
                                             </p>
                                             <button
                                                 type="button"
-                                                class="absolute right-0 hover:cursor-pointer"
+                                                aria-label="Add Nébuleuse Botanical EDP to wishlist"
+                                                aria-pressed="false"
+                                                class="absolute -right-3.5 inline-flex size-11 items-center justify-center hover:cursor-pointer hover:text-secondary"
                                             >
                                                 <svg
                                                     xmlns="http://www.w3.org/2000/svg"
@@ -328,51 +434,68 @@
                                     </div>
                                 </div>
                                 <div
-                                    class="border-t grid grid-cols-[3fr_1fr] items-center w-full"
+                                    class="grid w-full grid-cols-[3fr_1fr] items-center border-t"
                                 >
                                     <button
-                                        class="border-r py-4 px-22 hover:cursor-pointer"
+                                        type="button"
+                                        aria-label="Add Nébuleuse Botanical EDP to cart"
+                                        class="min-h-11 border-r px-4 py-4 hover:cursor-pointer hover:bg-surface-container max-sm:px-2"
                                     >
                                         ADD TO CART
                                     </button>
-                                    <a href="#" class="py-4 text-center">→</a>
+                                    <a
+                                        href="#"
+                                        aria-label="View Nébuleuse Botanical EDP details"
+                                        class="inline-flex min-h-11 items-center justify-center py-4 text-center hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
+                                    >
                                 </div>
                             </article>
                         </li>
+
                         <li>
-                            <article class="border">
+                            <article class="flex h-full flex-col border">
                                 <div class="p-4">
                                     <span
-                                        class="bg-secondary font-sans text-xs/[14px] px-2 py-1 text-surface font-medium"
+                                        class="bg-secondary px-2 py-1 font-sans text-xs/[14px] font-medium text-surface"
                                         >LOW STOCK</span
                                     >
                                 </div>
-                                <div class="px-6 pb-6 flex gap-4.5 flex-col">
-                                    <div class="w-full flex justify-center">
+                                <div
+                                    class="flex flex-1 flex-col gap-4.5 px-6 pb-6"
+                                >
+                                    <div class="flex w-full justify-center">
                                         <img
                                             src="./assets/Sylva Moss Extrait de Parfum bottle.png"
-                                            alt="Sylva Moss Extrait de Parfum bottle"
+                                            alt=""
+                                            width="220"
+                                            height="294"
+                                            loading="lazy"
+                                            decoding="async"
+                                            class="h-auto max-w-full"
                                         />
                                     </div>
                                     <div
-                                        class="flex flex-col items-center justify-between gap-4"
+                                        class="flex flex-1 flex-col items-center justify-between gap-4"
                                     >
                                         <h3
-                                            class="font-sans font-medium text-xs/[16px] text-outline"
+                                            class="text-center font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             SYLVA MOSS EXTRAIT
                                         </h3>
                                         <div
-                                            class="flex w-full relative justify-center"
+                                            class="relative flex w-full items-center justify-center"
                                         >
                                             <p
-                                                class="font-sans font-semibold text-[15px]/[22px]"
+                                                class="font-sans text-[15px]/[22px] font-semibold"
                                             >
                                                 $210
                                             </p>
                                             <button
                                                 type="button"
-                                                class="absolute right-0 hover:cursor-pointer"
+                                                aria-label="Add Sylva Moss Extrait to wishlist"
+                                                aria-pressed="false"
+                                                class="absolute -right-3.5 inline-flex size-11 items-center justify-center hover:cursor-pointer hover:text-secondary"
                                             >
                                                 <svg
                                                     xmlns="http://www.w3.org/2000/svg"
@@ -395,51 +518,68 @@
                                     </div>
                                 </div>
                                 <div
-                                    class="border-t grid grid-cols-[3fr_1fr] items-center w-full"
+                                    class="grid w-full grid-cols-[3fr_1fr] items-center border-t"
                                 >
                                     <button
-                                        class="border-r py-4 px-22 hover:cursor-pointer"
+                                        type="button"
+                                        aria-label="Add Sylva Moss Extrait to cart"
+                                        class="min-h-11 border-r px-4 py-4 hover:cursor-pointer hover:bg-surface-container max-sm:px-2"
                                     >
                                         ADD TO CART
                                     </button>
-                                    <a href="#" class="py-4 text-center">→</a>
+                                    <a
+                                        href="#"
+                                        aria-label="View Sylva Moss Extrait details"
+                                        class="inline-flex min-h-11 items-center justify-center py-4 text-center hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
+                                    >
                                 </div>
                             </article>
                         </li>
+
                         <li>
-                            <article class="border">
+                            <article class="flex h-full flex-col border">
                                 <div class="p-4">
                                     <span
-                                        class="bg-surface border border-outline font-sans text-xs/[14px] px-2 py-1 text-outline font-medium"
+                                        class="border border-outline bg-surface px-2 py-1 font-sans text-xs/[14px] font-medium text-outline"
                                         >SAVE 20%</span
                                     >
                                 </div>
-                                <div class="px-6 pb-6 flex gap-4.5 flex-col">
-                                    <div class="w-full flex justify-center">
+                                <div
+                                    class="flex flex-1 flex-col gap-4.5 px-6 pb-6"
+                                >
+                                    <div class="flex w-full justify-center">
                                         <img
-                                            src="./assets/Nébuleuse Botanical Eau de Parfum bottle.png"
-                                            alt="Nébuleuse Botanical Eau de Parfum bottle"
+                                            src="./assets/Fleur de Blush Eau de Parfum bottle.png"
+                                            alt=""
+                                            width="220"
+                                            height="294"
+                                            loading="lazy"
+                                            decoding="async"
+                                            class="h-auto max-w-full"
                                         />
                                     </div>
                                     <div
-                                        class="flex flex-col items-center justify-between gap-4"
+                                        class="flex flex-1 flex-col items-center justify-between gap-4"
                                     >
                                         <h3
-                                            class="font-sans font-medium text-xs/[16px] text-outline"
+                                            class="text-center font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             FLEUR DE BLUSH EAU
                                         </h3>
                                         <div
-                                            class="flex w-full relative justify-center"
+                                            class="relative flex w-full items-center justify-center"
                                         >
                                             <p
-                                                class="font-sans font-semibold text-[15px]/[22px]"
+                                                class="font-sans text-[15px]/[22px] font-semibold"
                                             >
                                                 $165
                                             </p>
                                             <button
                                                 type="button"
-                                                class="absolute right-0 hover:cursor-pointer"
+                                                aria-label="Add Fleur de Blush Eau to wishlist"
+                                                aria-pressed="false"
+                                                class="absolute -right-3.5 inline-flex size-11 items-center justify-center hover:cursor-pointer hover:text-secondary"
                                             >
                                                 <svg
                                                     xmlns="http://www.w3.org/2000/svg"
@@ -462,79 +602,105 @@
                                     </div>
                                 </div>
                                 <div
-                                    class="border-t grid grid-cols-[3fr_1fr] items-center w-full"
+                                    class="grid w-full grid-cols-[3fr_1fr] items-center border-t"
                                 >
                                     <button
-                                        class="border-r py-4 px-22 hover:cursor-pointer"
+                                        type="button"
+                                        aria-label="Add Fleur de Blush Eau to cart"
+                                        class="min-h-11 border-r px-4 py-4 hover:cursor-pointer hover:bg-surface-container max-sm:px-2"
                                     >
                                         ADD TO CART
                                     </button>
-                                    <a href="#" class="py-4 text-center">→</a>
+                                    <a
+                                        href="#"
+                                        aria-label="View Fleur de Blush Eau details"
+                                        class="inline-flex min-h-11 items-center justify-center py-4 text-center hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
+                                    >
                                 </div>
                             </article>
                         </li>
                     </ul>
                 </div>
             </section>
+
             <section
                 id="new-arrivals-section"
-                class="max-w-7xl px-10 pt-16 mx-auto"
+                aria-labelledby="new-arrivals-heading"
+                class="max-w-7xl px-10 pt-16 mx-auto max-lg:px-8 max-lg:pt-12 max-md:px-6 max-md:pt-10 max-sm:px-4 max-sm:pt-8"
             >
                 <div class="flex flex-col gap-8">
-                    <header class="pb-6 border-b">
+                    <header class="border-b pb-6">
                         <h2
-                            class="font-medium text-outline font-serif text-[40px]/[44px]"
+                            id="new-arrivals-heading"
+                            class="font-serif font-medium text-outline text-[40px]/[44px] max-md:text-[36px]/[40px] max-sm:text-[32px]/[36px]"
                         >
                             NEW ARRIVALS
                         </h2>
-                        <div class="flex justify-between">
-                            <span
+                        <div
+                            class="flex justify-between gap-6 max-md:flex-col max-md:items-start max-md:gap-3"
+                        >
+                            <p
                                 class="font-sans text-sm/[22px] font-normal text-paragraph"
-                                >Winter harvest macerations bottled in numbered
-                                editions.</span
                             >
+                                Winter harvest macerations bottled in numbered
+                                editions.
+                            </p>
                             <a
-                                href=""
-                                class="font-sans text-xs/[16px] font-medium text-outline"
-                                >EXPLORE NEW RELEASES →</a
+                                href="./pages/shop.html"
+                                class="inline-flex shrink-0 items-center gap-2 font-sans text-xs/[16px] font-medium text-outline hover:underline"
+                                >EXPLORE NEW RELEASES
+                                <span aria-hidden="true">→</span></a
                             >
                         </div>
                     </header>
-                    <ul class="flex gap-6">
+
+                    <ul
+                        class="grid grid-cols-3 gap-6 max-lg:grid-cols-2 max-md:grid-cols-1 max-md:gap-5"
+                    >
                         <li>
-                            <article class="border">
+                            <article class="flex h-full flex-col border">
                                 <div class="p-4">
                                     <span
-                                        class="bg-primary font-sans text-xs/[14px] px-2 py-1 text-surface font-medium"
+                                        class="bg-primary px-2 py-1 font-sans text-xs/[14px] font-medium text-surface"
                                         >NEW</span
                                     >
                                 </div>
-                                <div class="px-6 pb-6 flex gap-4.5 flex-col">
-                                    <div class="w-full flex justify-center">
+                                <div
+                                    class="flex flex-1 flex-col gap-4.5 px-6 pb-6"
+                                >
+                                    <div class="flex w-full justify-center">
                                         <img
                                             src="./assets/Iris Minéral Eau de Parfum bottle.png"
-                                            alt="Nébuleuse Botanical Eau de Parfum bottle"
+                                            alt=""
+                                            width="220"
+                                            height="294"
+                                            loading="lazy"
+                                            decoding="async"
+                                            class="h-auto max-w-full"
                                         />
                                     </div>
                                     <div
-                                        class="flex flex-col items-center justify-between gap-4"
+                                        class="flex flex-1 flex-col items-center justify-between gap-4"
                                     >
                                         <h3
-                                            class="font-sans font-medium text-xs/[16px] text-outline"
+                                            class="text-center font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             IRIS MINÉRAL EDP
                                         </h3>
                                         <div
-                                            class="flex w-full relative justify-center"
+                                            class="relative flex w-full items-center justify-center"
                                         >
                                             <p
-                                                class="font-sans font-semibold text-[15px]/[22px]"
+                                                class="font-sans text-[15px]/[22px] font-semibold"
                                             >
                                                 $220
                                             </p>
                                             <button
                                                 type="button"
-                                                class="absolute right-0 hover:cursor-pointer"
+                                                aria-label="Add Iris Minéral EDP to wishlist"
+                                                aria-pressed="false"
+                                                class="absolute -right-3.5 inline-flex size-11 items-center justify-center hover:cursor-pointer hover:text-secondary"
                                             >
                                                 <svg
                                                     xmlns="http://www.w3.org/2000/svg"
@@ -557,51 +723,68 @@
                                     </div>
                                 </div>
                                 <div
-                                    class="border-t grid grid-cols-[3fr_1fr] items-center w-full"
+                                    class="grid w-full grid-cols-[3fr_1fr] items-center border-t"
                                 >
                                     <button
-                                        class="border-r py-4 px-22 hover:cursor-pointer"
+                                        type="button"
+                                        aria-label="Add Iris Minéral EDP to cart"
+                                        class="min-h-11 border-r px-4 py-4 hover:cursor-pointer hover:bg-surface-container max-sm:px-2"
                                     >
                                         ADD TO CART
                                     </button>
-                                    <a href="#" class="py-4 text-center">→</a>
+                                    <a
+                                        href="#"
+                                        aria-label="View Iris Minéral EDP details"
+                                        class="inline-flex min-h-11 items-center justify-center py-4 text-center hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
+                                    >
                                 </div>
                             </article>
                         </li>
+
                         <li>
-                            <article class="border">
+                            <article class="flex h-full flex-col border">
                                 <div class="p-4">
                                     <span
-                                        class="bg-primary font-sans text-xs/[14px] px-2 py-1 text-surface font-medium"
+                                        class="bg-primary px-2 py-1 font-sans text-xs/[14px] font-medium text-surface"
                                         >NEW</span
                                     >
                                 </div>
-                                <div class="px-6 pb-6 flex gap-4.5 flex-col">
-                                    <div class="w-full flex justify-center">
+                                <div
+                                    class="flex flex-1 flex-col gap-4.5 px-6 pb-6"
+                                >
+                                    <div class="flex w-full justify-center">
                                         <img
                                             src="./assets/Cèdre Noir Reserve bottle.png"
-                                            alt="CÈDRE NOIR RESERVE"
+                                            alt=""
+                                            width="220"
+                                            height="294"
+                                            loading="lazy"
+                                            decoding="async"
+                                            class="h-auto max-w-full"
                                         />
                                     </div>
                                     <div
-                                        class="flex flex-col items-center justify-between gap-4"
+                                        class="flex flex-1 flex-col items-center justify-between gap-4"
                                     >
                                         <h3
-                                            class="font-sans font-medium text-xs/[16px] text-outline"
+                                            class="text-center font-sans text-xs/[16px] font-medium text-outline"
                                         >
-                                            SYLVA MOSS EXTRAIT
+                                            CÈDRE NOIR RESERVE
                                         </h3>
                                         <div
-                                            class="flex w-full relative justify-center"
+                                            class="relative flex w-full items-center justify-center"
                                         >
                                             <p
-                                                class="font-sans font-semibold text-[15px]/[22px]"
+                                                class="font-sans text-[15px]/[22px] font-semibold"
                                             >
                                                 $195
                                             </p>
                                             <button
                                                 type="button"
-                                                class="hover:cursor-pointer absolute right-0"
+                                                aria-label="Add Cèdre Noir Reserve to wishlist"
+                                                aria-pressed="false"
+                                                class="absolute -right-3.5 inline-flex size-11 items-center justify-center hover:cursor-pointer hover:text-secondary"
                                             >
                                                 <svg
                                                     xmlns="http://www.w3.org/2000/svg"
@@ -624,51 +807,68 @@
                                     </div>
                                 </div>
                                 <div
-                                    class="border-t grid grid-cols-[3fr_1fr] items-center w-full"
+                                    class="grid w-full grid-cols-[3fr_1fr] items-center border-t"
                                 >
                                     <button
-                                        class="border-r py-4 px-22 hover:cursor-pointer"
+                                        type="button"
+                                        aria-label="Add Cèdre Noir Reserve to cart"
+                                        class="min-h-11 border-r px-4 py-4 hover:cursor-pointer hover:bg-surface-container max-sm:px-2"
                                     >
                                         ADD TO CART
                                     </button>
-                                    <a href="#" class="py-4 text-center">→</a>
+                                    <a
+                                        href="#"
+                                        aria-label="View Cèdre Noir Reserve details"
+                                        class="inline-flex min-h-11 items-center justify-center py-4 text-center hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
+                                    >
                                 </div>
                             </article>
                         </li>
+
                         <li>
-                            <article class="border">
+                            <article class="flex h-full flex-col border">
                                 <div class="p-4">
                                     <span
-                                        class="bg-secondary font-sans text-xs/[14px] px-2 py-1 text-surface font-medium"
+                                        class="bg-secondary px-2 py-1 font-sans text-xs/[14px] font-medium text-surface"
                                         >LOW STOCK</span
                                     >
                                 </div>
-                                <div class="px-6 pb-6 flex gap-4.5 flex-col">
-                                    <div class="w-full flex justify-center">
+                                <div
+                                    class="flex flex-1 flex-col gap-4.5 px-6 pb-6"
+                                >
+                                    <div class="flex w-full justify-center">
                                         <img
-                                            src="./assets/Nébuleuse Botanical Eau de Parfum bottle.png"
-                                            alt="Nébuleuse Botanical Eau de Parfum bottle"
+                                            src="./assets/Fleur de Blush Eau de Parfum bottle.png"
+                                            alt=""
+                                            width="220"
+                                            height="294"
+                                            loading="lazy"
+                                            decoding="async"
+                                            class="h-auto max-w-full"
                                         />
                                     </div>
                                     <div
-                                        class="flex flex-col items-center justify-between gap-4"
+                                        class="flex flex-1 flex-col items-center justify-between gap-4"
                                     >
                                         <h3
-                                            class="font-sans font-medium text-xs/[16px] text-outline"
+                                            class="text-center font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             FLEUR DE BLUSH EAU
                                         </h3>
                                         <div
-                                            class="flex w-full relative justify-center"
+                                            class="relative flex w-full items-center justify-center"
                                         >
                                             <p
-                                                class="font-sans font-semibold text-[15px]/[22px]"
+                                                class="font-sans text-[15px]/[22px] font-semibold"
                                             >
                                                 $165
                                             </p>
                                             <button
                                                 type="button"
-                                                class="absolute right-0 hover:cursor-pointer"
+                                                aria-label="Add Fleur de Blush Eau to wishlist"
+                                                aria-pressed="false"
+                                                class="absolute -right-3.5 inline-flex size-11 items-center justify-center hover:cursor-pointer hover:text-secondary"
                                             >
                                                 <svg
                                                     xmlns="http://www.w3.org/2000/svg"
@@ -691,160 +891,201 @@
                                     </div>
                                 </div>
                                 <div
-                                    class="border-t grid grid-cols-[3fr_1fr] items-center w-full"
+                                    class="grid w-full grid-cols-[3fr_1fr] items-center border-t"
                                 >
                                     <button
-                                        class="border-r py-4 px-22 hover:cursor-pointer"
+                                        type="button"
+                                        aria-label="Add Fleur de Blush Eau to cart"
+                                        class="min-h-11 border-r px-4 py-4 hover:cursor-pointer hover:bg-surface-container max-sm:px-2"
                                     >
                                         ADD TO CART
                                     </button>
-                                    <a href="#" class="py-4 text-center">→</a>
+                                    <a
+                                        href="#"
+                                        aria-label="View Fleur de Blush Eau details"
+                                        class="inline-flex min-h-11 items-center justify-center py-4 text-center hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
+                                    >
                                 </div>
                             </article>
                         </li>
                     </ul>
                 </div>
             </section>
+
             <section
-                class="max-w-7xl px-10 pt-16 mx-auto mb-8"
                 id="collections-section"
+                aria-labelledby="collections-heading"
+                class="max-w-7xl px-10 pt-16 mx-auto mb-8 max-lg:px-8 max-lg:pt-12 max-md:px-6 max-md:pt-10 max-sm:px-4 max-sm:pt-8"
             >
                 <div class="flex flex-col gap-8">
-                    <header class="pb-6 border-b">
+                    <header class="border-b pb-6">
                         <h2
-                            class="font-medium text-outline font-serif text-[40px]/[44px]"
+                            id="collections-heading"
+                            class="font-serif font-medium text-outline text-[40px]/[44px] max-md:text-[36px]/[40px] max-sm:text-[32px]/[36px]"
                         >
                             COLLECTIONS BY OCCASION
                         </h2>
                         <div class="flex">
-                            <span
+                            <p
                                 class="font-sans text-sm/[22px] font-normal text-paragraph"
-                                >Four olfactory wardrobes tailored to attire,
-                                hour, and atmosphere.</span
                             >
+                                Four olfactory wardrobes tailored to attire,
+                                hour, and atmosphere.
+                            </p>
                         </div>
                     </header>
-                    <ul class="flex">
-                        <li>
-                            <article class="border border-r-0">
+
+                    <ul
+                        class="grid grid-cols-4 gap-px border border-outline bg-outline max-lg:grid-cols-2 max-sm:grid-cols-1"
+                    >
+                        <li class="bg-surface">
+                            <article class="flex h-full flex-col">
                                 <div>
                                     <img
                                         src="./assets/DAYWEAR-MINIMAL.png"
-                                        alt="DAYWEAR MINIMAL"
+                                        alt=""
+                                        width="299"
+                                        height="399"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="block h-auto w-full"
                                     />
                                 </div>
                                 <div
-                                    class="p-4 flex justify-between items-center"
+                                    class="flex flex-1 items-center justify-between gap-4 p-4"
                                 >
                                     <div>
-                                        <p
-                                            class="font-sans font-medium text-outline text-xs/[16px]"
+                                        <h3
+                                            class="font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             DAYWEAR MINIMAL
-                                        </p>
+                                        </h3>
                                         <p
-                                            class="font-sans font-normal text-paragraph text-xs/[18px]"
+                                            class="font-sans text-xs/[18px] font-normal text-paragraph"
                                         >
-                                            Crisp bergamot & white linen
+                                            Crisp bergamot &amp; white linen
                                         </p>
                                     </div>
                                     <a
                                         href="#"
-                                        class="p-2 text-outline text-xs/[16px] hover:cursor-pointer"
-                                        >→</a
+                                        aria-label="Explore Daywear Minimal collection"
+                                        class="inline-flex size-11 -my-1.5 shrink-0 items-center justify-center text-xs/[16px] text-outline hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
                                     >
                                 </div>
                             </article>
                         </li>
-                        <li>
-                            <article class="border border-r-0">
+
+                        <li class="bg-surface">
+                            <article class="flex h-full flex-col">
                                 <div>
                                     <img
                                         src="./assets/EVENING-NOIR.png"
-                                        alt="EVENING NOIR"
+                                        alt=""
+                                        width="299"
+                                        height="399"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="block h-auto w-full"
                                     />
                                 </div>
                                 <div
-                                    class="p-4 flex justify-between items-center"
+                                    class="flex flex-1 items-center justify-between gap-4 p-4"
                                 >
                                     <div>
-                                        <p
-                                            class="font-sans font-medium text-outline text-xs/[16px]"
+                                        <h3
+                                            class="font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             EVENING NOIR
-                                        </p>
+                                        </h3>
                                         <p
-                                            class="font-sans font-normal text-paragraph text-xs/[18px]"
+                                            class="font-sans text-xs/[18px] font-normal text-paragraph"
                                         >
-                                            Charred cedar & labdanum
+                                            Charred cedar &amp; labdanum
                                         </p>
                                     </div>
                                     <a
                                         href="#"
-                                        class="p-2 text-outline text-xs/[16px] hover:cursor-pointer"
-                                        >→</a
+                                        aria-label="Explore Evening Noir collection"
+                                        class="inline-flex size-11 -my-1.5 shrink-0 items-center justify-center text-xs/[16px] text-outline hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
                                     >
                                 </div>
                             </article>
                         </li>
-                        <li>
-                            <article class="border border-r-0">
+
+                        <li class="bg-surface">
+                            <article class="flex h-full flex-col">
                                 <div>
                                     <img
                                         src="./assets/FORMAL-RESERVE.png"
-                                        alt="FORMAL RESERVE"
+                                        alt=""
+                                        width="299"
+                                        height="399"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="block h-auto w-full"
                                     />
                                 </div>
                                 <div
-                                    class="p-4 flex justify-between items-center"
+                                    class="flex flex-1 items-center justify-between gap-4 p-4"
                                 >
                                     <div>
-                                        <p
-                                            class="font-sans font-medium text-outline text-xs/[16px]"
+                                        <h3
+                                            class="font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             FORMAL RESERVE
-                                        </p>
+                                        </h3>
                                         <p
-                                            class="font-sans font-normal text-paragraph text-xs/[18px]"
+                                            class="font-sans text-xs/[18px] font-normal text-paragraph"
                                         >
-                                            Orris butter & aged vetiver
+                                            Orris butter &amp; aged vetiver
                                         </p>
                                     </div>
                                     <a
                                         href="#"
-                                        class="p-2 text-outline text-xs/[16px] hover:cursor-pointer"
-                                        >→</a
+                                        aria-label="Explore Formal Reserve collection"
+                                        class="inline-flex size-11 -my-1.5 shrink-0 items-center justify-center text-xs/[16px] text-outline hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
                                     >
                                 </div>
                             </article>
                         </li>
-                        <li>
-                            <article class="border">
+
+                        <li class="bg-surface">
+                            <article class="flex h-full flex-col">
                                 <div>
                                     <img
                                         src="./assets/BOTANICAL-CASUAL.png"
-                                        alt="BOTANICAL CASUAL"
+                                        alt=""
+                                        width="299"
+                                        height="399"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="block h-auto w-full"
                                     />
                                 </div>
                                 <div
-                                    class="p-4 flex justify-between items-center"
+                                    class="flex flex-1 items-center justify-between gap-4 p-4"
                                 >
                                     <div>
-                                        <p
-                                            class="font-sans font-medium text-outline text-xs/[16px]"
+                                        <h3
+                                            class="font-sans text-xs/[16px] font-medium text-outline"
                                         >
                                             BOTANICAL CASUAL
-                                        </p>
+                                        </h3>
                                         <p
-                                            class="font-sans font-normal text-paragraph text-xs/[18px]"
+                                            class="font-sans text-xs/[18px] font-normal text-paragraph"
                                         >
-                                            Crushed fig leaf & oakmoss
+                                            Crushed fig leaf &amp; oakmoss
                                         </p>
                                     </div>
                                     <a
                                         href="#"
-                                        class="p-2 text-outline text-xs/[16px] hover:cursor-pointer"
-                                        >→</a
+                                        aria-label="Explore Botanical Casual collection"
+                                        class="inline-flex size-11 -my-1.5 shrink-0 items-center justify-center text-xs/[16px] text-outline hover:bg-surface-container"
+                                        ><span aria-hidden="true">→</span></a
                                     >
                                 </div>
                             </article>
@@ -853,31 +1094,80 @@
                 </div>
             </section>
         </main>
-        <footer class="w-full px-10 mx-auto mb-8 text-outline max-w-7xl">
+
+        <footer
+            class="mx-auto mb-8 w-full max-w-7xl px-10 text-outline max-lg:px-8 max-md:px-6 max-sm:px-4"
+        >
             <div
-                class="grid grid-cols-1 border border-outline md:grid-cols-3"
+                class="grid grid-cols-3 border border-outline max-md:grid-cols-1"
             >
-                <nav aria-label="Footer" class="px-10 py-10 md:min-h-69">
+                <nav
+                    aria-label="Footer"
+                    class="min-h-69 min-w-0 px-10 py-10 max-lg:px-8 max-md:min-h-0 max-md:px-6 max-md:py-8"
+                >
                     <ul
-                        class="grid grid-cols-2 gap-x-8 gap-y-4 font-sans text-sm font-medium tracking-wide"
+                        class="grid grid-cols-2 gap-x-8 gap-y-4 font-sans text-sm font-medium tracking-wide max-sm:gap-x-4"
                     >
-                        <li><a href="./index.html">HOME</a></li>
-                        <li><a href="./pages/faq.html">FAQ</a></li>
-                        <li><a href="./pages/catalog.html">SHOP CATALOG</a></li>
-                        <li><a href="./pages/contact.html">CONTACT</a></li>
-                        <li><a href="#press-section">ABOUT BRANDS</a></li>
-                        <li><a href="./pages/cart.html">TRACK ORDER</a></li>
+                        <li>
+                            <a
+                                href="./index.html"
+                                class="inline-flex items-center hover:underline max-md:min-h-11"
+                                >HOME</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="#"
+                                class="inline-flex items-center hover:underline max-md:min-h-11"
+                                >FAQ</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="./pages/shop.html"
+                                class="inline-flex items-center hover:underline max-md:min-h-11"
+                                >SHOP CATALOG</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="#"
+                                class="inline-flex items-center hover:underline max-md:min-h-11"
+                                >CONTACT</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="#press-section"
+                                class="inline-flex items-center hover:underline max-md:min-h-11"
+                                >ABOUT BRANDS</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="#"
+                                class="inline-flex items-center hover:underline max-md:min-h-11"
+                                >TRACK ORDER</a
+                            >
+                        </li>
                     </ul>
                 </nav>
+
                 <section
                     aria-label="Estoria social media and payment methods"
-                    class="flex flex-col items-center justify-center gap-8 border-y border-outline px-6 py-10 md:border-x md:border-y-0"
+                    class="flex min-w-0 flex-col items-center justify-center gap-8 border-x border-y-0 border-outline px-6 py-10 max-md:border-x-0 max-md:border-y max-md:px-4"
                 >
-                    <a href="./index.html" class="font-serif text-3xl"
+                    <a
+                        href="./index.html"
+                        class="font-serif text-3xl hover:text-primary"
                         >ESTORIA</a
                     >
-                    <div class="flex items-center gap-6">
-                        <a href="#" aria-label="Instagram">
+                    <div class="flex items-center gap-1">
+                        <a
+                            href="#"
+                            aria-label="Instagram"
+                            class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
+                        >
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="24"
@@ -907,7 +1197,11 @@
                                 />
                             </svg>
                         </a>
-                        <a href="#" aria-label="Facebook">
+                        <a
+                            href="#"
+                            aria-label="Facebook"
+                            class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
+                        >
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="24"
@@ -921,7 +1215,11 @@
                                 />
                             </svg>
                         </a>
-                        <a href="#" aria-label="X">
+                        <a
+                            href="#"
+                            aria-label="X"
+                            class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
+                        >
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="24"
@@ -952,8 +1250,15 @@
                         <li class="border border-outline px-3 py-1">PAYPAL</li>
                     </ul>
                 </section>
-                <section class="flex flex-col justify-center px-10 py-10">
-                    <h2 class="mb-6 font-serif text-5xl font-normal">
+
+                <section
+                    aria-labelledby="subscribe-heading"
+                    class="flex min-w-0 flex-col justify-center px-10 py-10 max-lg:px-4 max-md:px-6 max-md:py-8"
+                >
+                    <h2
+                        id="subscribe-heading"
+                        class="mb-6 font-serif text-5xl font-normal max-xl:text-4xl"
+                    >
                         SUBSCRIBE
                     </h2>
                     <form class="flex items-center border-b border-outline">
@@ -962,27 +1267,37 @@
                         >
                         <input
                             id="footer-email"
+                            name="email"
                             type="email"
                             autocomplete="email"
                             placeholder="your@email.com"
-                            class="min-w-0 flex-1 bg-transparent py-2 font-sans text-base outline-none placeholder:text-paragraph"
+                            class="min-w-0 flex-1 bg-transparent py-2 font-sans text-base placeholder:text-paragraph"
                         />
                         <button
                             type="button"
-                            aria-label="Subscribe"
-                            class="px-1 py-2 font-sans text-sm hover:cursor-pointer"
+                            aria-label="Subscribe to newsletter"
+                            class="inline-flex size-11 shrink-0 items-center justify-center font-sans text-sm hover:cursor-pointer hover:text-primary"
                         >
-                            →
+                            <span aria-hidden="true">→</span>
                         </button>
                     </form>
                 </section>
             </div>
+
             <nav
                 aria-label="Legal"
-                class="flex flex-wrap justify-center gap-x-10 gap-y-3 px-6 py-5 font-sans text-sm font-medium tracking-wide"
+                class="flex flex-wrap justify-center gap-x-10 gap-y-3 px-6 py-5 font-sans text-sm font-medium tracking-wide max-sm:gap-x-6"
             >
-                <a href="#">PRIVACY POLICY</a>
-                <a href="#">COOKIE POLICY</a>
+                <a
+                    href="#"
+                    class="inline-flex items-center hover:underline max-sm:min-h-11"
+                    >PRIVACY POLICY</a
+                >
+                <a
+                    href="#"
+                    class="inline-flex items-center hover:underline max-sm:min-h-11"
+                    >COOKIE POLICY</a
+                >
             </nav>
         </footer>
     </body>
