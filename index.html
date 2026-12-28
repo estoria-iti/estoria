@@ -9,7 +9,126 @@
         <script src="scripts/scripts.js" defer></script>
     </head>
     <body class="bg-surface">
-        <!-- <header></header> -->
+        <header class="border-b items-center">
+            <div
+                class="py-2 px-10 bg-primary border-b border-outline grid grid-cols-[1fr_auto_1fr] text-surface font-sans font-medium text-xs/[14px]"
+            >
+                <p class="col-start-2 text-center">
+                    COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15 FOR 15%
+                    OFF
+                </p>
+                <button
+                    type="button"
+                    class="px-4 hover:cursor-pointer col-start-3 justify-self-end"
+                >
+                    ✕
+                </button>
+            </div>
+            <div id="main-nav" class="flex px-10 justify-between py-4">
+                <h1>
+                    <a
+                        href="/index.html"
+                        class="font-medium text-3xl/[34px] font-serif"
+                        >Estoria</a
+                    >
+                </h1>
+                <nav>
+                    <ul class="flex gap-6">
+                        <li>
+                            <a
+                                href="./index.html"
+                                class="font-medium text-xs/[16px] font-sans text-outline border-b-2"
+                                >HOME</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="./pages/shop.html"
+                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                >SHOP</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="./pages//collections"
+                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                >COLLECTIONS</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="./pages/about"
+                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                >ABOUT</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="./pages/contact"
+                                class="font-medium text-xs/[16px] font-sans text-paragraph"
+                                >CONTACT</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+                <div class="flex gap-6 items-center">
+                    <button type="button" class="hover:cursor-pointer">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.35-4.35" />
+                        </svg>
+                    </button>
+                    <a href="./pages/login"
+                        ><svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="12" cy="8" r="5" />
+                            <path d="M20 21a8 8 0 0 0-16 0" />
+                        </svg>
+                    </a>
+                    <a href="./pages/cart.html"
+                        ><svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="8" cy="21" r="1" />
+                            <circle cx="19" cy="21" r="1" />
+                            <path
+                                d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5"
+                            />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </header>
         <main>
             <section
                 id="hero-section"
@@ -31,11 +150,11 @@
                         <div
                             class="max-w-138.75 p-6 flex flex-col bg-surface gap-4 rounded-2xl border border-outline-variant/60"
                         >
-                            <h1
+                            <h2
                                 class="text-4xl font-serif text-outline text-[56px] leading-15 font-medium"
                             >
                                 The Essence of Nature. The Art of Perfume.
-                            </h1>
+                            </h2>
                             <p
                                 class="text-paragraph text-sm/[22px] font-normal"
                             >
@@ -148,9 +267,10 @@
                                 >Signature botanical extraits crafted for
                                 enduring skin sillage.</span
                             >
-                            <span
+                            <a
+                                href=""
                                 class="font-sans text-xs/[16px] font-medium text-outline"
-                                >VIEW ALL BESTSELLERS →</span
+                                >VIEW ALL BESTSELLERS →</a
                             >
                         </div>
                     </header>
@@ -376,9 +496,10 @@
                                 >Winter harvest macerations bottled in numbered
                                 editions.</span
                             >
-                            <span
+                            <a
+                                href=""
                                 class="font-sans text-xs/[16px] font-medium text-outline"
-                                >EXPLORE NEW RELEASES →</span
+                                >EXPLORE NEW RELEASES →</a
                             >
                         </div>
                     </header>
