@@ -9,3 +9,8 @@
     grid-template-columns: 2fr 1fr;
   }
 }
+
+.home-page :is(a, button, input, summary):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
