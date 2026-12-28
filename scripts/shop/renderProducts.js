@@ -1,6 +1,7 @@
 const productsList = document.querySelector('#products-list');
 
 export default (products) => {
+  productsList.innerHTML = '';
   productsList.innerHTML = products
     .map((product) => {
       const badgeLabel = product.badges?.[0]?.label;
