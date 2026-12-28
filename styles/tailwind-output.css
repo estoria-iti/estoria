@@ -239,6 +239,12 @@
   .m-auto {
     margin: auto;
   }
+  .mx-10 {
+    margin-inline: calc(var(--spacing) * 10);
+  }
+  .mx-22 {
+    margin-inline: calc(var(--spacing) * 22);
+  }
   .mx-auto {
     margin-inline: auto;
   }
