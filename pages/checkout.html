@@ -7,8 +7,8 @@
         <link rel="stylesheet" href="../styles/tailwind-output.css" />
         <link rel="stylesheet" href="../styles/general.css" />
     </head>
-    <body>
-        <!-- <header class="border-b">
+    <body class="bg-surface">
+        <header class="border-b">
             <div
                 class="grid grid-cols-[1fr_auto_1fr] items-center bg-primary border-b border-outline px-10 py-2 text-surface font-sans font-medium text-xs/[14px] max-md:px-6 max-sm:flex max-sm:justify-between max-sm:gap-3 max-sm:px-4"
             >
@@ -164,9 +164,35 @@
                     </a>
                 </div>
             </div>
-        </header> -->
-        <main>
-            
+        </header>
+        <main class="max-w-7xl mx-auto px-10 py-8">
+            <div class="grid md:grid-cols-2 pb-6 border-b mb-6 grid-cols-1">
+                <h1
+                    class="font-medium text-[56px]/[60px] text-outline place-self-center sm:place-self-start"
+                >
+                    CHECKOUT
+                </h1>
+                <a
+                    href="./cart.html"
+                    class="font-medium text-xs/[16px] self-end justify-self-end"
+                    >← BACK TO BAG</a
+                >
+            </div>
+            <div
+                id="guest-section"
+                class="px-6 py-4 bg-surface-container-low border"
+            >
+                <span
+                    class="text-outline font-medium text-sm/[22px] inline-block pe-1"
+                    >Checking out as a Guest — Already have an account?
+                </span>
+                <a href="./signin.html" class="underline text-xs/[14px]"
+                    >SIGN IN</a
+                >
+                <span class="text-outline font-medium text-sm/[22px]">
+                    to use saved addresses and merge your cart.</span
+                >
+            </div>
         </main>
         <!-- <footer
             class="mx-auto mb-8 w-full max-w-7xl px-10 text-outline max-lg:px-8 max-md:px-6 max-sm:px-4"
