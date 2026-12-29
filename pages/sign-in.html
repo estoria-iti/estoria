@@ -11,11 +11,11 @@
 
 <body class="bg-surface text-outline">
      <main class="mx-auto w-full max-w-[80rem]">
-          <section aria-labelledby="sign-in-title" class="flex h-[47.3125rem] w-full items-center justify-center px-4">
+          <section class="flex h-[47.3125rem] w-full items-center justify-center px-4">
                <div
                     class="flex h-[39.3125rem] w-full max-w-[32rem] flex-col border border-outline-variant bg-surface-container-low px-8 py-8">
                     <header class="mb-6 text-center">
-                         <h1 id="sign-in-title" class="font-serif text-[3rem] leading-[1.05] uppercase">
+                         <h1 class="font-serif text-[3rem] leading-[1.05] uppercase">
                               Sign in
                          </h1>
                          <p class="mt-3 text-[0.9375rem] leading-[1.4] text-paragraph">
@@ -24,12 +24,12 @@
                          </p>
                     </header>
 
-                    <form action="#" method="post" class="flex flex-1 flex-col justify-between">
+                    <form class="flex flex-1 flex-col justify-between">
                          <div>
                               <label for="email"
                                    class="mb-1.5 block text-[0.75rem] font-medium uppercase tracking-[0.04em]">Email
                                    address</label>
-                              <input id="email" name="email" type="email" autocomplete="email"
+                              <input id="email" name="email" type="email"
                                    placeholder="claire.morel@atelier.com" required
                                    class="w-full border-0 border-b border-outline-variant bg-transparent px-0 py-1.5 text-[0.9375rem] placeholder:text-paragraph focus:border-outline focus:outline-none" />
                          </div>
@@ -38,10 +38,10 @@
                               <label for="password"
                                    class="mb-1.5 block text-[0.75rem] font-medium uppercase tracking-[0.04em]">Password</label>
                               <div class="flex items-center border-b border-outline-variant">
-                                   <input id="password" name="password" type="password" autocomplete="current-password"
+                                   <input id="password" name="password" type="password"
                                         placeholder="Enter your password" required
                                         class="w-full border-0 bg-transparent px-0 py-1.5 text-[0.9375rem] placeholder:text-paragraph focus:outline-none" />
-                                   <span class="shrink-0" aria-hidden="true">
+                                   <span class="shrink-0" >
                                         <svg viewBox="0 0 16 16" class="size-5" fill="none"
                                              xmlns="http://www.w3.org/2000/svg">
                                              <path d="M1.5 8s2.3-3.5 6.5-3.5S14.5 8 14.5 8 12.2 11.5 8 11.5 1.5 8 1.5 8Z"
@@ -68,9 +68,9 @@
 
                          <aside
                               class="flex items-center gap-3 border border-outline-variant px-4 py-4 text-[0.75rem] leading-[1.4]"
-                              aria-label="Your guest bag">
+                              >
                               <svg viewBox="0 0 16 16" class="size-5 shrink-0" fill="none"
-                                   xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                   xmlns="http://www.w3.org/2000/svg">
                                    <path d="M4.5 5.5h7l.5 8h-8l.5-8ZM6 6V4a2 2 0 0 1 4 0v2" stroke="currentColor"
                                         stroke-width="1.1" stroke-linejoin="round" />
                               </svg>
