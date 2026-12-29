@@ -1,5 +1,6 @@
 import fetchProducts from '../scripts.js';
 import renderProducts from './renderProducts.js';
+import { validateMinPrice, validateMaxPrice } from './priceFilter.js';
 
 const minPriceRangeInput = document.querySelector('#min-range');
 const maxPriceRangeInput = document.querySelector('#max-range');
@@ -14,7 +15,11 @@ let fetchedData;
 const fetchProductsHandler = async () => {
   fetchedData = await fetchProducts();
   console.log(fetchedData.products);
-  renderProducts(fetchedData.products);
+  renderProducts(
+    fetchedData.products,
+    +minPriceInput.value,
+    +maxPriceInput.value,
+  );
 };
 
 const filterProductsByCategory = (input) => {
@@ -25,7 +30,11 @@ const filterProductsByCategory = (input) => {
     );
     filterProductsArr.push(...filteredProducts);
     console.log(filterProductsArr);
-    return renderProducts(filterProductsArr);
+    return renderProducts(
+      filterProductsArr,
+      +minPriceInput.value,
+      +maxPriceInput.value,
+    );
   }
   filterProductsArr = filterProductsArr.filter(
     (product) => product.category !== input.value,
@@ -33,6 +42,8 @@ const filterProductsByCategory = (input) => {
 
   return renderProducts(
     filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
+    +minPriceInput.value,
+    +maxPriceInput.value,
   );
 };
 
@@ -43,28 +54,41 @@ categoryInputs.forEach((input) => {
 minPriceRangeInput.addEventListener('input', (e) => {
   validateMinPrice(e.target, maxPriceRangeInput);
   minPriceInput.value = e.target.value;
+  renderProducts(
+    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
+    +minPriceInput.value,
+    +maxPriceInput.value,
+  );
 });
 
 maxPriceRangeInput.addEventListener('input', (e) => {
   validateMaxPrice(e.target, minPriceRangeInput);
   maxPriceInput.value = e.target.value;
+  renderProducts(
+    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
+    +minPriceInput.value,
+    +maxPriceInput.value,
+  );
 });
 
 minPriceInput.addEventListener('input', (e) => {
-  validateMinPrice(e.target.value, maxPriceInput);
+  validateMinPrice(e.target, maxPriceInput);
   minPriceRangeInput.value = e.target.value;
+  renderProducts(
+    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
+    +minPriceInput.value,
+    +maxPriceInput.value,
+  );
 });
 
-const validateMinPrice = (minInput, maxInput) => {
-  if (+minInput.value >= +maxInput.value) {
-    minInput.value = +maxInput.value - 5;
-  }
-};
-
-const validateMaxPrice = (maxInput, minInput) => {
-  if (+maxInput.value <= +minInput.value) {
-    maxInput.value = +minInput.value + 5;
-  }
-};
+maxPriceInput.addEventListener('input', (e) => {
+  validateMaxPrice(e.target, minPriceInput);
+  maxPriceRangeInput.value = e.target.value;
+  renderProducts(
+    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
+    +minPriceInput.value,
+    +maxPriceInput.value,
+  );
+});
 
 fetchProductsHandler();
