@@ -6,108 +6,134 @@ const minPriceRangeInput = document.querySelector('#min-range');
 const maxPriceRangeInput = document.querySelector('#max-range');
 const minPriceInput = document.querySelector('#min-price-input');
 const maxPriceInput = document.querySelector('#max-price-input');
+const inputStyles = document.querySelectorAll('#styles');
 const sizeButtons = document.querySelectorAll('#size button');
-
 const categoryInputs = document.querySelectorAll('#category input');
-let olderFilterProductsArr;
-let filterProductsArr = [];
 
-let fetchedData;
+let fetchedData = null;
+
+const filterState = {
+  categories: new Set(),
+  sizes: new Set(),
+  styles: new Set(),
+  minPrice: +minPriceInput.value,
+  maxPrice: +maxPriceInput.value,
+};
+
+const applyFilters = () => {
+  if (!fetchedData) return;
+
+  const filteredProducts = fetchedData.products.filter((product) => {
+    const matchesCategory =
+      filterState.categories.size === 0 ||
+      filterState.categories.has(product.category);
+
+    const matchesSize =
+      filterState.sizes.size === 0 ||
+      product.inStockSizes.some((size) =>
+        filterState.sizes.has(size.toLowerCase()),
+      );
+
+    const matchesOccasions =
+      filterState.styles.size === 0 ||
+      product.dressStyles.some((style) =>
+        filterState.styles.has(style.toLowerCase()),
+      );
+
+    const matchesPrice =
+      product.price >= filterState.minPrice &&
+      product.price <= filterState.maxPrice;
+
+    return matchesCategory && matchesSize && matchesPrice && matchesOccasions;
+  });
+
+  renderProducts(filteredProducts);
+};
 
 const fetchProductsHandler = async () => {
   fetchedData = await fetchProducts();
-  renderProducts(
-    fetchedData.products,
-    +minPriceInput.value,
-    +maxPriceInput.value,
-  );
+  console.log(fetchedData.products);
+  applyFilters();
 };
 
 const filterProductsByCategory = (input) => {
-  if (!fetchedData) return;
   if (input.checked) {
-    const filteredProducts = fetchedData.products.filter(
-      (product) => product.category === input.value,
-    );
-    filterProductsArr.push(...filteredProducts);
-    console.log(filterProductsArr);
-    return renderProducts(
-      filterProductsArr,
-      +minPriceInput.value,
-      +maxPriceInput.value,
-    );
+    filterState.categories.add(input.value);
+  } else {
+    filterState.categories.delete(input.value);
   }
-  filterProductsArr = filterProductsArr.filter(
-    (product) => product.category !== input.value,
-  );
-
-  return renderProducts(
-    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
-    +minPriceInput.value,
-    +maxPriceInput.value,
-  );
+  applyFilters();
 };
 
-export const filterBySizeHandler = (size) => {
-  if (!fetchedData) return;
-  const products =
-    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products;
-  const filteredProducts = products.filter((product) =>
-    product.inStockSizes.includes(size),
-  );
+const filterBySizeHandler = (size) => {
+  const normalizedSize = size.trim().toLowerCase();
 
-  renderProducts(filteredProducts, +minPriceInput.value, +maxPriceInput.value);
+  if (filterState.sizes.has(normalizedSize)) {
+    filterState.sizes.delete(normalizedSize);
+  } else {
+    filterState.sizes.add(normalizedSize);
+  }
+
+  applyFilters();
+};
+
+const updatePriceFilter = () => {
+  filterState.minPrice = +minPriceInput.value;
+  filterState.maxPrice = +maxPriceInput.value;
+  applyFilters();
+};
+
+const filterStylesHandler = (input) => {
+  if (input.checked) {
+    filterState.styles.add(input.value);
+  } else {
+    filterState.styles.delete(input.value);
+  }
+
+  applyFilters();
 };
 
 categoryInputs.forEach((input) => {
-  input.addEventListener('click', filterProductsByCategory.bind(null, input));
+  input.addEventListener('click', () => {
+    filterProductsByCategory(input);
+  });
 });
 
 minPriceRangeInput.addEventListener('input', (e) => {
   validateMinPrice(e.target, maxPriceRangeInput);
   minPriceInput.value = e.target.value;
-  renderProducts(
-    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
-    +minPriceInput.value,
-    +maxPriceInput.value,
-  );
+  updatePriceFilter();
 });
 
 maxPriceRangeInput.addEventListener('input', (e) => {
   validateMaxPrice(e.target, minPriceRangeInput);
   maxPriceInput.value = e.target.value;
-  renderProducts(
-    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
-    +minPriceInput.value,
-    +maxPriceInput.value,
-  );
+  updatePriceFilter();
 });
 
 minPriceInput.addEventListener('input', (e) => {
   validateMinPrice(e.target, maxPriceInput);
   minPriceRangeInput.value = e.target.value;
-  renderProducts(
-    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
-    +minPriceInput.value,
-    +maxPriceInput.value,
-  );
+  updatePriceFilter();
 });
 
 maxPriceInput.addEventListener('input', (e) => {
   validateMaxPrice(e.target, minPriceInput);
   maxPriceRangeInput.value = e.target.value;
-  renderProducts(
-    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products,
-    +minPriceInput.value,
-    +maxPriceInput.value,
-  );
+  updatePriceFilter();
 });
 
 sizeButtons.forEach((button) => {
   button.addEventListener('click', (e) => {
     button.classList.toggle('bg-primary');
     button.classList.toggle('text-surface-container-low');
-    filterBySizeHandler(button.innerText.toLowerCase());
+    filterBySizeHandler(button.innerText);
+  });
+});
+
+inputStyles.forEach((input) => {
+  input.addEventListener('click', (e) => {
+    filterStylesHandler(e.target);
   });
 });
 
