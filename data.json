@@ -1,0 +1,3295 @@
+{
+  "store": {
+    "name": "ESTORIA",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "freeShippingThreshold": 120,
+    "standardShippingFee": 10,
+    "expressShippingFee": 15,
+    "taxRate": 0.08,
+    "announcement": {
+      "id": "promo-winter-2026",
+      "text": "COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15 FOR 15% OFF",
+      "dismissible": true
+    }
+  },
+  "promoCodes": [
+    {
+      "code": "SCENT15",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 75,
+      "description": "15% off orders of $75 or more",
+      "active": true
+    },
+    {
+      "code": "SAVE25",
+      "type": "flat",
+      "value": 25,
+      "minSpend": 150,
+      "description": "$25 off orders of $150 or more",
+      "active": true
+    },
+    {
+      "code": "FREESHIP",
+      "type": "free_shipping",
+      "value": 0,
+      "minSpend": 60,
+      "description": "Free standard shipping on orders of $60 or more",
+      "active": true
+    },
+    {
+      "code": "WELCOME10",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 0,
+      "description": "10% off your first order with no minimum spend",
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "slug": "nebuleuse-eau-de-parfum",
+      "name": "Nébuleuse",
+      "brand": "Estoria",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "daywear-minimal",
+      "collectionLabel": "Daywear Minimal",
+      "dressStyles": [
+        "casual",
+        "office"
+      ],
+      "olfactoryFamily": "Woody Moss",
+      "shortDescription": "Dewy green moss, crushed bergamot leaf, and sun-warmed white cedar.",
+      "description": "Our signature botanical composition opens with crisp Calabrian bergamot over rain-washed oakmoss and smooth cedarwood. Designed to sit close like linen in morning light.",
+      "price": 105,
+      "originalPrice": 125,
+      "minPrice": 105,
+      "maxPrice": 210,
+      "discountPercent": 16,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml"
+      ],
+      "totalStock": 17,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": true,
+      "isNew": false,
+      "soldCount": 1840,
+      "rating": 4.8,
+      "reviewCount": 4,
+      "createdAt": "2026-08-14",
+      "badges": [
+        {
+          "type": "bestseller",
+          "label": "Bestseller"
+        },
+        {
+          "type": "discount",
+          "label": "Save 16%"
+        }
+      ],
+      "thumbnail": "assets/products/nebuleuse-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/nebuleuse-eau-de-parfum-front.webp",
+          "alt": "Nébuleuse Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/nebuleuse-eau-de-parfum-cap.webp",
+          "alt": "Nébuleuse textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/nebuleuse-eau-de-parfum-botanicals.webp",
+          "alt": "Nébuleuse raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/nebuleuse-eau-de-parfum-box.webp",
+          "alt": "Nébuleuse minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Calabrian Bergamot",
+          "Crushed Fig Leaf",
+          "Dewy Angelica"
+        ],
+        "heart": [
+          "Green Oakmoss",
+          "Iris Root",
+          "Wild Thyme"
+        ],
+        "base": [
+          "White Cedarwood",
+          "Vetiver",
+          "Skin Musk"
+        ]
+      },
+      "details": {
+        "concentration": "20% Eau de Parfum",
+        "longevity": "8–10 hours",
+        "sillage": "Moderate",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Limonene, Linalool, Citral, Evernia Prunastri Extract."
+      },
+      "searchKeywords": [
+        "nébuleuse",
+        "estoria",
+        "eau-de-parfum",
+        "eau de parfum",
+        "woody moss",
+        "daywear-minimal",
+        "casual",
+        "office",
+        "calabrian bergamot",
+        "crushed fig leaf",
+        "dewy angelica",
+        "green oakmoss",
+        "iris root",
+        "wild thyme",
+        "white cedarwood",
+        "vetiver",
+        "skin musk",
+        "signature",
+        "fresh",
+        "earthy",
+        "clean",
+        "unisex"
+      ],
+      "variants": [
+        {
+          "sku": "EST-NEB-30",
+          "size": "30ml",
+          "price": 105,
+          "originalPrice": 125,
+          "stock": 14
+        },
+        {
+          "sku": "EST-NEB-50",
+          "size": "50ml",
+          "price": 145,
+          "originalPrice": 170,
+          "stock": 3
+        },
+        {
+          "sku": "EST-NEB-100",
+          "size": "100ml",
+          "price": 210,
+          "originalPrice": 245,
+          "stock": 0
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Nébuleuse unisex?",
+          "answer": "Yes. Its balance of crisp citrus leaf, oakmoss, and dry cedarwood is crafted for any wearer."
+        },
+        {
+          "question": "How long does it last on skin?",
+          "answer": "Expect 8 to 10 hours on moisturized skin, with a soft woody trail on natural fabrics."
+        },
+        {
+          "question": "Which bottle size is best for travel?",
+          "answer": "The 30ml flacon is TSA-friendly and fits cleanly into a carry-on pouch."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-01-1",
+          "author": "Elena M.",
+          "rating": 5,
+          "title": "Quiet luxury in a bottle",
+          "comment": "Smells like walking through a damp cedar grove after sunrise. Effortless for daily office wear.",
+          "date": "2026-12-12",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8104",
+          "helpfulCount": 24
+        },
+        {
+          "id": "rev-01-2",
+          "author": "Karim A.",
+          "rating": 5,
+          "title": "My new signature scent",
+          "comment": "The moss note is remarkably clean and never heavy. Got compliments within the first hour.",
+          "date": "2026-12-03",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7912",
+          "helpfulCount": 14
+        },
+        {
+          "id": "rev-01-3",
+          "author": "Claire D.",
+          "rating": 4,
+          "title": "Beautiful, slightly subtle projection",
+          "comment": "I love the green opening and cedar dry-down. Wish it projected slightly farther, though longevity is great.",
+          "date": "2026-11-21",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7408",
+          "helpfulCount": 7
+        },
+        {
+          "id": "rev-01-4",
+          "author": "Nadia R.",
+          "rating": 5,
+          "title": "Minimalist perfection",
+          "comment": "Even the textured stone cap feels sculptural on my vanity. Already waiting for the 100ml restock.",
+          "date": "2026-11-10",
+          "verifiedPurchase": false,
+          "orderId": null,
+          "helpfulCount": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-02",
+      "slug": "velours-dambre-extrait",
+      "name": "Velours d'Ambre",
+      "brand": "Estoria Reserve",
+      "category": "extrait",
+      "categoryLabel": "Extrait de Parfum",
+      "collection": "evening-noir",
+      "collectionLabel": "Evening Noir",
+      "dressStyles": [
+        "evening",
+        "formal",
+        "party"
+      ],
+      "olfactoryFamily": "Amber Resin",
+      "shortDescription": "Smoked labdanum resin, toasted cardamom, and dark benzoin warmth.",
+      "description": "Bottled at 32% Extrait concentration, Velours d'Ambre wraps golden amber resin around charred cedar and spiced vanilla pod for an unforgettable after-dark presence.",
+      "price": 165,
+      "originalPrice": null,
+      "minPrice": 165,
+      "maxPrice": 285,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 21,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": true,
+      "isNew": false,
+      "soldCount": 1490,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-09-02",
+      "badges": [
+        {
+          "type": "bestseller",
+          "label": "Bestseller"
+        }
+      ],
+      "thumbnail": "assets/products/velours-dambre-extrait-front.webp",
+      "images": [
+        {
+          "url": "assets/products/velours-dambre-extrait-front.webp",
+          "alt": "Velours d'Ambre Extrait de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/velours-dambre-extrait-cap.webp",
+          "alt": "Velours d'Ambre textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/velours-dambre-extrait-botanicals.webp",
+          "alt": "Velours d'Ambre raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/velours-dambre-extrait-box.webp",
+          "alt": "Velours d'Ambre minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Black Cardamom",
+          "Saffron Thread",
+          "Bitter Orange Peel"
+        ],
+        "heart": [
+          "Labdanum Resin",
+          "Smoked Incense",
+          "Turkish Rose"
+        ],
+        "base": [
+          "Siam Benzoin",
+          "Madagascar Vanilla Pod",
+          "Dark Sandalwood"
+        ]
+      },
+      "details": {
+        "concentration": "32% Extrait de Parfum",
+        "longevity": "12+ hours",
+        "sillage": "Strong",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Coumarin, Eugenol, Limonene, Cinnamal."
+      },
+      "searchKeywords": [
+        "velours d'ambre",
+        "estoria reserve",
+        "extrait",
+        "extrait de parfum",
+        "amber resin",
+        "evening-noir",
+        "evening",
+        "formal",
+        "party",
+        "black cardamom",
+        "saffron thread",
+        "bitter orange peel",
+        "labdanum resin",
+        "smoked incense",
+        "turkish rose",
+        "siam benzoin",
+        "madagascar vanilla pod",
+        "dark sandalwood",
+        "amber",
+        "warm",
+        "spicy",
+        "night",
+        "winter",
+        "intense"
+      ],
+      "variants": [
+        {
+          "sku": "EST-VLA-30",
+          "size": "30ml",
+          "price": 165,
+          "originalPrice": null,
+          "stock": 11
+        },
+        {
+          "sku": "EST-VLA-50",
+          "size": "50ml",
+          "price": 230,
+          "originalPrice": null,
+          "stock": 8
+        },
+        {
+          "sku": "EST-VLA-100",
+          "size": "100ml",
+          "price": 285,
+          "originalPrice": null,
+          "stock": 2
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many sprays do I need for an Extrait?",
+          "answer": "Two sprays on pulse points are enough for a full evening thanks to the 32% oil concentration."
+        },
+        {
+          "question": "Is this sweet or dry?",
+          "answer": "It leans dry and resinous—the vanilla pod balances the smoke without turning sugary."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-02-1",
+          "author": "Omar S.",
+          "rating": 5,
+          "title": "Unreal longevity",
+          "comment": "Two sprays lasted past midnight and I could still smell the amber on my coat the next afternoon.",
+          "date": "2026-12-18",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8311",
+          "helpfulCount": 19
+        },
+        {
+          "id": "rev-02-2",
+          "author": "Hannah L.",
+          "rating": 5,
+          "title": "Rich without being cloying",
+          "comment": "Cardamom and labdanum blend like velvet. Easily my favorite evening fragrance.",
+          "date": "2026-12-01",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7820",
+          "helpfulCount": 11
+        },
+        {
+          "id": "rev-02-3",
+          "author": "David K.",
+          "rating": 4,
+          "title": "Strictly for cooler evenings",
+          "comment": "Phenomenal resin quality, though definitely too potent for warm summer afternoons.",
+          "date": "2026-11-16",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7290",
+          "helpfulCount": 6
+        }
+      ]
+    },
+    {
+      "id": "prod-03",
+      "slug": "rose-sauvage-eau-de-parfum",
+      "name": "Rose Sauvage",
+      "brand": "Estoria",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "formal-reserve",
+      "collectionLabel": "Formal Reserve",
+      "dressStyles": [
+        "formal",
+        "evening",
+        "office"
+      ],
+      "olfactoryFamily": "Floral Botanical",
+      "shortDescription": "Wild Damask rose petals crushed with pink peppercorn and earthy patchouli stem.",
+      "description": "Far from a powdery floral, Rose Sauvage captures the entire briar—thorny green stem, crisp pink pepper, and cool morning petals grounded in pale patchouli.",
+      "price": 110,
+      "originalPrice": null,
+      "minPrice": 110,
+      "maxPrice": 215,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 37,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": true,
+      "soldCount": 610,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-12-18",
+      "badges": [
+        {
+          "type": "new",
+          "label": "New"
+        }
+      ],
+      "thumbnail": "assets/products/rose-sauvage-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/rose-sauvage-eau-de-parfum-front.webp",
+          "alt": "Rose Sauvage Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/rose-sauvage-eau-de-parfum-cap.webp",
+          "alt": "Rose Sauvage textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/rose-sauvage-eau-de-parfum-botanicals.webp",
+          "alt": "Rose Sauvage raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/rose-sauvage-eau-de-parfum-box.webp",
+          "alt": "Rose Sauvage minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Pink Peppercorn",
+          "Crushed Geranium Leaf",
+          "Mandarin"
+        ],
+        "heart": [
+          "Wild Damask Rose",
+          "Peony Stem",
+          "Hibiscus Seed"
+        ],
+        "base": [
+          "White Patchouli",
+          "Ambrette",
+          "Cashmere Wood"
+        ]
+      },
+      "details": {
+        "concentration": "18% Eau de Parfum",
+        "longevity": "7–9 hours",
+        "sillage": "Moderate",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Citronellol, Geraniol, Limonene."
+      },
+      "searchKeywords": [
+        "rose sauvage",
+        "estoria",
+        "eau-de-parfum",
+        "eau de parfum",
+        "floral botanical",
+        "formal-reserve",
+        "formal",
+        "evening",
+        "office",
+        "pink peppercorn",
+        "crushed geranium leaf",
+        "mandarin",
+        "wild damask rose",
+        "peony stem",
+        "hibiscus seed",
+        "white patchouli",
+        "ambrette",
+        "cashmere wood",
+        "rose",
+        "floral",
+        "pepper",
+        "modern"
+      ],
+      "variants": [
+        {
+          "sku": "EST-RSV-30",
+          "size": "30ml",
+          "price": 110,
+          "originalPrice": null,
+          "stock": 18
+        },
+        {
+          "sku": "EST-RSV-50",
+          "size": "50ml",
+          "price": 155,
+          "originalPrice": null,
+          "stock": 12
+        },
+        {
+          "sku": "EST-RSV-100",
+          "size": "100ml",
+          "price": 215,
+          "originalPrice": null,
+          "stock": 7
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does it smell like a traditional sweet rose?",
+          "answer": "No—pink peppercorn and green geranium stem keep it crisp, modern, and botanical."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-03-1",
+          "author": "Salma H.",
+          "rating": 5,
+          "title": "The rose for people who dislike florals",
+          "comment": "Peppery, green, and effortless. The minimalist glass flacon looks stunning in daylight.",
+          "date": "2026-12-23",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8450",
+          "helpfulCount": 9
+        },
+        {
+          "id": "rev-03-2",
+          "author": "Maya T.",
+          "rating": 5,
+          "title": "Fresh and refined",
+          "comment": "Wore this to a winter wedding and kept catching gentle wisps of rose and ambrette all night.",
+          "date": "2026-12-20",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8390",
+          "helpfulCount": 4
+        },
+        {
+          "id": "rev-03-3",
+          "author": "Leila N.",
+          "rating": 4,
+          "title": "Lovely crisp opening",
+          "comment": "Pepper opening is sharp for the first 10 minutes, then settles into a gorgeous skin floral.",
+          "date": "2026-12-19",
+          "verifiedPurchase": false,
+          "orderId": null,
+          "helpfulCount": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-04",
+      "slug": "brume-de-figue-body-mist",
+      "name": "Brume de Figue",
+      "brand": "Estoria Botanica",
+      "category": "body-mist",
+      "categoryLabel": "Body Mist",
+      "collection": "botanical-casual",
+      "collectionLabel": "Botanical Casual",
+      "dressStyles": [
+        "casual"
+      ],
+      "olfactoryFamily": "Green Fruit",
+      "shortDescription": "Airy Mediterranean fig milk, green leaf sap, and sheer coconut water.",
+      "description": "An alcohol-light hydrating botanical mist designed for generous layering on skin, hair, and linens. Crisp crushed fig leaf softens into creamy green sap.",
+      "price": 42,
+      "originalPrice": 52,
+      "minPrice": 42,
+      "maxPrice": 64,
+      "discountPercent": 19,
+      "availableSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 43,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": true,
+      "isNew": false,
+      "soldCount": 1320,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-07-19",
+      "badges": [
+        {
+          "type": "bestseller",
+          "label": "Bestseller"
+        },
+        {
+          "type": "discount",
+          "label": "Save 19%"
+        }
+      ],
+      "thumbnail": "assets/products/brume-de-figue-body-mist-front.webp",
+      "images": [
+        {
+          "url": "assets/products/brume-de-figue-body-mist-front.webp",
+          "alt": "Brume de Figue Body Mist bottle front studio view"
+        },
+        {
+          "url": "assets/products/brume-de-figue-body-mist-cap.webp",
+          "alt": "Brume de Figue textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/brume-de-figue-body-mist-botanicals.webp",
+          "alt": "Brume de Figue raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/brume-de-figue-body-mist-box.webp",
+          "alt": "Brume de Figue minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Green Fig Leaf",
+          "Italian Lemon Zest"
+        ],
+        "heart": [
+          "Wild Fig Pulp",
+          "White Tea",
+          "Coconut Water"
+        ],
+        "base": [
+          "Blonde Woods",
+          "Soft Cedar",
+          "Tonka Milk"
+        ]
+      },
+      "details": {
+        "concentration": "6% Botanical Body Mist",
+        "longevity": "3–5 hours",
+        "sillage": "Intimate",
+        "origin": "Provence, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Aqua (Water), Alcohol Denat., Glycerin, Parfum (Fragrance), Ficus Carica Extract, Limonene."
+      },
+      "searchKeywords": [
+        "brume de figue",
+        "estoria botanica",
+        "body-mist",
+        "body mist",
+        "green fruit",
+        "botanical-casual",
+        "casual",
+        "green fig leaf",
+        "italian lemon zest",
+        "wild fig pulp",
+        "white tea",
+        "coconut water",
+        "blonde woods",
+        "soft cedar",
+        "tonka milk",
+        "fig",
+        "light",
+        "summer",
+        "layering",
+        "hair mist",
+        "fresh"
+      ],
+      "variants": [
+        {
+          "sku": "EST-BDF-50",
+          "size": "50ml",
+          "price": 42,
+          "originalPrice": 52,
+          "stock": 24
+        },
+        {
+          "sku": "EST-BDF-100",
+          "size": "100ml",
+          "price": 64,
+          "originalPrice": 80,
+          "stock": 19
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I spray Brume de Figue on my hair?",
+          "answer": "Yes, its glycerin-enriched low-alcohol base is gentle enough for hair and natural fabrics."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-04-1",
+          "author": "Yasmine F.",
+          "rating": 5,
+          "title": "Best layering mist",
+          "comment": "I layer this under Nébuleuse every morning and the green fig + moss combo is heavenly.",
+          "date": "2026-12-14",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8199",
+          "helpfulCount": 13
+        },
+        {
+          "id": "rev-04-2",
+          "author": "Sofia G.",
+          "rating": 4,
+          "title": "Refreshing post-gym spray",
+          "comment": "Super clean and not overly sweet. Needs a midday refresh as expected for a body mist.",
+          "date": "2026-11-28",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7604",
+          "helpfulCount": 5
+        },
+        {
+          "id": "rev-04-3",
+          "author": "Rami E.",
+          "rating": 5,
+          "title": "Smells like a fig tree in August",
+          "comment": "Zero synthetic sweetness—just pure snapped fig stem and cool air.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-6981",
+          "helpfulCount": 8
+        }
+      ]
+    },
+    {
+      "id": "prod-05",
+      "slug": "oud-botanique-extrait",
+      "name": "Oud Botanique",
+      "brand": "Estoria Reserve",
+      "category": "extrait",
+      "categoryLabel": "Extrait de Parfum",
+      "collection": "evening-noir",
+      "collectionLabel": "Evening Noir",
+      "dressStyles": [
+        "formal",
+        "evening",
+        "party"
+      ],
+      "olfactoryFamily": "Spicy Oud",
+      "shortDescription": "Sustainably cultivated heartwood oud softened by cypress needle and black tea.",
+      "description": "A sculptural modern oud stripped of harshness. Smoked Assam black tea and silver cypress open the way for deep resinous agarwood and dry leather.",
+      "price": 180,
+      "originalPrice": null,
+      "minPrice": 180,
+      "maxPrice": 280,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml"
+      ],
+      "totalStock": 4,
+      "inStock": true,
+      "isLowStock": true,
+      "isBestseller": false,
+      "isNew": false,
+      "soldCount": 890,
+      "rating": 4.3,
+      "reviewCount": 3,
+      "createdAt": "2026-10-05",
+      "badges": [
+        {
+          "type": "low-stock",
+          "label": "Low Stock"
+        }
+      ],
+      "thumbnail": "assets/products/oud-botanique-extrait-front.webp",
+      "images": [
+        {
+          "url": "assets/products/oud-botanique-extrait-front.webp",
+          "alt": "Oud Botanique Extrait de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/oud-botanique-extrait-cap.webp",
+          "alt": "Oud Botanique textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/oud-botanique-extrait-botanicals.webp",
+          "alt": "Oud Botanique raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/oud-botanique-extrait-box.webp",
+          "alt": "Oud Botanique minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Silver Cypress",
+          "Smoked Black Tea",
+          "Juniper Berry"
+        ],
+        "heart": [
+          "Cultivated Agarwood (Oud)",
+          "Cypriol",
+          "Clove Bud"
+        ],
+        "base": [
+          "Birch Tar",
+          "Atlas Cedar",
+          "Mineral Ambergris"
+        ]
+      },
+      "details": {
+        "concentration": "30% Extrait de Parfum",
+        "longevity": "12+ hours",
+        "sillage": "Strong",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Eugenol, Isoeugenol, Limonene."
+      },
+      "searchKeywords": [
+        "oud botanique",
+        "estoria reserve",
+        "extrait",
+        "extrait de parfum",
+        "spicy oud",
+        "evening-noir",
+        "formal",
+        "evening",
+        "party",
+        "silver cypress",
+        "smoked black tea",
+        "juniper berry",
+        "cultivated agarwood (oud)",
+        "cypriol",
+        "clove bud",
+        "birch tar",
+        "atlas cedar",
+        "mineral ambergris",
+        "oud",
+        "woody",
+        "smoky",
+        "luxury",
+        "dark",
+        "tea"
+      ],
+      "variants": [
+        {
+          "sku": "EST-OUD-30",
+          "size": "30ml",
+          "price": 180,
+          "originalPrice": null,
+          "stock": 2
+        },
+        {
+          "sku": "EST-OUD-50",
+          "size": "50ml",
+          "price": 245,
+          "originalPrice": null,
+          "stock": 2
+        },
+        {
+          "sku": "EST-OUD-100",
+          "size": "100ml",
+          "price": 280,
+          "originalPrice": null,
+          "stock": 0
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the oud ethically sourced?",
+          "answer": "Yes, we exclusively partner with CITES-certified sustainably cultivated agarwood plantations."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-05-1",
+          "author": "Tarek B.",
+          "rating": 5,
+          "title": "Masterpiece smoky tea & oud",
+          "comment": "The cypress and black tea opening keeps this refined and wearable even in formal boardrooms.",
+          "date": "2026-12-15",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8240",
+          "helpfulCount": 16
+        },
+        {
+          "id": "rev-05-2",
+          "author": "Julian W.",
+          "rating": 5,
+          "title": "Dark, smooth, architectural",
+          "comment": "Not barn-yardy at all. Just smooth dark wood and incense smoke.",
+          "date": "2026-11-29",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7688",
+          "helpfulCount": 9
+        },
+        {
+          "id": "rev-05-3",
+          "author": "Mona Z.",
+          "rating": 3,
+          "title": "Too smoky for my personal taste",
+          "comment": "Quality is undeniable and lasts forever, just much drier and smokier than I anticipated.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7112",
+          "helpfulCount": 4
+        }
+      ]
+    },
+    {
+      "id": "prod-06",
+      "slug": "sel-de-sauge-eau-de-parfum",
+      "name": "Sel de Sauge",
+      "brand": "Estoria",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "daywear-minimal",
+      "collectionLabel": "Daywear Minimal",
+      "dressStyles": [
+        "casual",
+        "office"
+      ],
+      "olfactoryFamily": "Citrus Aromatic",
+      "shortDescription": "Mediterranean sea salt, wild clary sage, and sun-bleached driftwood.",
+      "description": "Inspired by coastal cliffs at dusk, Sel de Sauge pairs mineral sea spray with aromatic sagebrush and crisp white grapefruit rind.",
+      "price": 98,
+      "originalPrice": null,
+      "minPrice": 98,
+      "maxPrice": 195,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 50,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": true,
+      "isNew": false,
+      "soldCount": 1210,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-06-28",
+      "badges": [
+        {
+          "type": "bestseller",
+          "label": "Bestseller"
+        }
+      ],
+      "thumbnail": "assets/products/sel-de-sauge-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/sel-de-sauge-eau-de-parfum-front.webp",
+          "alt": "Sel de Sauge Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/sel-de-sauge-eau-de-parfum-cap.webp",
+          "alt": "Sel de Sauge textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/sel-de-sauge-eau-de-parfum-botanicals.webp",
+          "alt": "Sel de Sauge raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/sel-de-sauge-eau-de-parfum-box.webp",
+          "alt": "Sel de Sauge minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "White Grapefruit",
+          "Fleur de Sel",
+          "Crushed Rosemary"
+        ],
+        "heart": [
+          "Clary Sage",
+          "Sea Fennel",
+          "Neroli"
+        ],
+        "base": [
+          "Driftwood",
+          "Ambroxan",
+          "White Moss"
+        ]
+      },
+      "details": {
+        "concentration": "18% Eau de Parfum",
+        "longevity": "7–8 hours",
+        "sillage": "Moderate",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Limonene, Linalool, Geraniol."
+      },
+      "searchKeywords": [
+        "sel de sauge",
+        "estoria",
+        "eau-de-parfum",
+        "eau de parfum",
+        "citrus aromatic",
+        "daywear-minimal",
+        "casual",
+        "office",
+        "white grapefruit",
+        "fleur de sel",
+        "crushed rosemary",
+        "clary sage",
+        "sea fennel",
+        "neroli",
+        "driftwood",
+        "ambroxan",
+        "white moss",
+        "salt",
+        "sage",
+        "marine",
+        "coastal",
+        "fresh",
+        "summer",
+        "clean"
+      ],
+      "variants": [
+        {
+          "sku": "EST-SDS-30",
+          "size": "30ml",
+          "price": 98,
+          "originalPrice": null,
+          "stock": 22
+        },
+        {
+          "sku": "EST-SDS-50",
+          "size": "50ml",
+          "price": 138,
+          "originalPrice": null,
+          "stock": 17
+        },
+        {
+          "sku": "EST-SDS-100",
+          "size": "100ml",
+          "price": 195,
+          "originalPrice": null,
+          "stock": 11
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does Sel de Sauge smell aquatic or herbal?",
+          "answer": "It leans crisp, mineral, and herbal—more windswept coastal sage than classic aquatic cologne."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-06-1",
+          "author": "Amira K.",
+          "rating": 5,
+          "title": "Instant calm",
+          "comment": "Clean salty sage that never smells generic. My everyday staple.",
+          "date": "2026-12-09",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8051",
+          "helpfulCount": 12
+        },
+        {
+          "id": "rev-06-2",
+          "author": "Lucas P.",
+          "rating": 5,
+          "title": "Great office fragrance",
+          "comment": "Crisp, tailored, and completely non-offensive while still smelling expensive.",
+          "date": "2026-11-24",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7519",
+          "helpfulCount": 6
+        },
+        {
+          "id": "rev-06-3",
+          "author": "Dina M.",
+          "rating": 4,
+          "title": "Lovely dry-down",
+          "comment": "The rosemary and grapefruit open briskly and dry down into soft warm driftwood.",
+          "date": "2026-10-30",
+          "verifiedPurchase": false,
+          "orderId": null,
+          "helpfulCount": 3
+        }
+      ]
+    },
+    {
+      "id": "prod-07",
+      "slug": "atelier-discovery-wardrobe",
+      "name": "Atelier Discovery Wardrobe",
+      "brand": "Estoria",
+      "category": "discovery-set",
+      "categoryLabel": "Discovery Set",
+      "collection": "daywear-minimal",
+      "collectionLabel": "Daywear Minimal",
+      "dressStyles": [
+        "casual",
+        "office",
+        "evening",
+        "formal"
+      ],
+      "olfactoryFamily": "Curated Wardrobe",
+      "shortDescription": "Five 10ml travel atomizers showcasing Estoria's core botanical compositions.",
+      "description": "Experience five signature Estoria fragrances before committing to a full flacon. Includes Nébuleuse, Velours d'Ambre, Rose Sauvage, Sel de Sauge, and Vétiver Fumé in refillable glass vials.",
+      "price": 58,
+      "originalPrice": 68,
+      "minPrice": 58,
+      "maxPrice": 58,
+      "discountPercent": 15,
+      "availableSizes": [
+        "10ml"
+      ],
+      "inStockSizes": [
+        "10ml"
+      ],
+      "totalStock": 30,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": true,
+      "isNew": false,
+      "soldCount": 1650,
+      "rating": 5.0,
+      "reviewCount": 3,
+      "createdAt": "2026-09-18",
+      "badges": [
+        {
+          "type": "bestseller",
+          "label": "Bestseller"
+        },
+        {
+          "type": "discount",
+          "label": "Save 15%"
+        }
+      ],
+      "thumbnail": "assets/products/atelier-discovery-wardrobe-front.webp",
+      "images": [
+        {
+          "url": "assets/products/atelier-discovery-wardrobe-front.webp",
+          "alt": "Atelier Discovery Wardrobe Discovery Set bottle front studio view"
+        },
+        {
+          "url": "assets/products/atelier-discovery-wardrobe-cap.webp",
+          "alt": "Atelier Discovery Wardrobe textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/atelier-discovery-wardrobe-botanicals.webp",
+          "alt": "Atelier Discovery Wardrobe raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/atelier-discovery-wardrobe-box.webp",
+          "alt": "Atelier Discovery Wardrobe minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Cardamom",
+          "Pink Pepper",
+          "Sea Salt",
+          "Yuzu"
+        ],
+        "heart": [
+          "Oakmoss",
+          "Labdanum",
+          "Damask Rose",
+          "Clary Sage",
+          "Haitian Vetiver"
+        ],
+        "base": [
+          "White Cedar",
+          "Benzoin",
+          "Patchouli",
+          "Driftwood",
+          "Smoked Guaiac"
+        ]
+      },
+      "details": {
+        "concentration": "5 × 10ml (EDP & Extrait)",
+        "longevity": "7–12 hours",
+        "sillage": "Varies by scent",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Includes 5 × 10ml glass spray vials housed in an embossed archival box with scent blotter strips."
+      },
+      "searchKeywords": [
+        "atelier discovery wardrobe",
+        "estoria",
+        "discovery-set",
+        "discovery set",
+        "curated wardrobe",
+        "daywear-minimal",
+        "casual",
+        "office",
+        "evening",
+        "formal",
+        "bergamot",
+        "cardamom",
+        "pink pepper",
+        "sea salt",
+        "yuzu",
+        "oakmoss",
+        "labdanum",
+        "damask rose",
+        "clary sage",
+        "haitian vetiver",
+        "white cedar",
+        "benzoin",
+        "patchouli",
+        "driftwood",
+        "smoked guaiac",
+        "sample",
+        "gift",
+        "travel",
+        "set",
+        "discovery",
+        "starter"
+      ],
+      "variants": [
+        {
+          "sku": "EST-DSC-10",
+          "size": "10ml",
+          "price": 58,
+          "originalPrice": 68,
+          "stock": 30
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are the 10ml vials spray atomizers?",
+          "answer": "Yes, all five glass vials feature fine-mist metal sprayers and yield roughly 140 sprays each."
+        },
+        {
+          "question": "Is this suitable as a gift?",
+          "answer": "Yes, it arrives in a heavy linen-textured presentation box with blank tasting blotters."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-07-1",
+          "author": "Nour E.",
+          "rating": 5,
+          "title": "Best way to explore the house",
+          "comment": "Generous 10ml sizes let me wear each scent for a full week. Ended up buying full bottles of two.",
+          "date": "2026-12-19",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8355",
+          "helpfulCount": 21
+        },
+        {
+          "id": "rev-07-2",
+          "author": "Ben C.",
+          "rating": 5,
+          "title": "Ideal travel companion",
+          "comment": "The travel sleeve keeps the glass vials secure in a carry-on. Zero leaks.",
+          "date": "2026-12-04",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7950",
+          "helpfulCount": 10
+        },
+        {
+          "id": "rev-07-3",
+          "author": "Heba W.",
+          "rating": 5,
+          "title": "Packaging feels museum-grade",
+          "comment": "Gifted this to my sister and she loved the blotter cards and scent guide inside.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7341",
+          "helpfulCount": 7
+        }
+      ]
+    },
+    {
+      "id": "prod-08",
+      "slug": "vetiver-fume-eau-de-parfum",
+      "name": "Vétiver Fumé",
+      "brand": "Maison Verte",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "formal-reserve",
+      "collectionLabel": "Formal Reserve",
+      "dressStyles": [
+        "formal",
+        "office",
+        "evening"
+      ],
+      "olfactoryFamily": "Woody Moss",
+      "shortDescription": "Earthy Haitian vetiver root toasted over charred guaiac wood and yuzu peel.",
+      "description": "Sharp Japanese yuzu cuts through dry, smoky vetiver roots and warm nutmeg, creating a tailored woody scent built for crisp tailoring and late-autumn evenings.",
+      "price": 112,
+      "originalPrice": null,
+      "minPrice": 112,
+      "maxPrice": 218,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 27,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": false,
+      "soldCount": 740,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-08-30",
+      "badges": [],
+      "thumbnail": "assets/products/vetiver-fume-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/vetiver-fume-eau-de-parfum-front.webp",
+          "alt": "Vétiver Fumé Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/vetiver-fume-eau-de-parfum-cap.webp",
+          "alt": "Vétiver Fumé textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/vetiver-fume-eau-de-parfum-botanicals.webp",
+          "alt": "Vétiver Fumé raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/vetiver-fume-eau-de-parfum-box.webp",
+          "alt": "Vétiver Fumé minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Japanese Yuzu",
+          "Black Pepper",
+          "Elemi Resin"
+        ],
+        "heart": [
+          "Haitian Vetiver",
+          "Nutmeg",
+          "Cypress Bark"
+        ],
+        "base": [
+          "Smoked Guaiac Wood",
+          "Virginia Cedar",
+          "Oakmoss"
+        ]
+      },
+      "details": {
+        "concentration": "20% Eau de Parfum",
+        "longevity": "9–10 hours",
+        "sillage": "Moderate",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Limonene, Eugenol, Linalool."
+      },
+      "searchKeywords": [
+        "vétiver fumé",
+        "maison verte",
+        "eau-de-parfum",
+        "eau de parfum",
+        "woody moss",
+        "formal-reserve",
+        "formal",
+        "office",
+        "evening",
+        "japanese yuzu",
+        "black pepper",
+        "elemi resin",
+        "haitian vetiver",
+        "nutmeg",
+        "cypress bark",
+        "smoked guaiac wood",
+        "virginia cedar",
+        "oakmoss",
+        "vetiver",
+        "woody",
+        "tailored",
+        "smoky",
+        "yuzu",
+        "earthy"
+      ],
+      "variants": [
+        {
+          "sku": "EST-VTF-30",
+          "size": "30ml",
+          "price": 112,
+          "originalPrice": null,
+          "stock": 13
+        },
+        {
+          "sku": "EST-VTF-50",
+          "size": "50ml",
+          "price": 152,
+          "originalPrice": null,
+          "stock": 9
+        },
+        {
+          "sku": "EST-VTF-100",
+          "size": "100ml",
+          "price": 218,
+          "originalPrice": null,
+          "stock": 5
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How smoky is Vétiver Fumé?",
+          "answer": "It offers a dry wood-ember warmth rather than heavy campfire smoke, balanced by bright yuzu."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-08-1",
+          "author": "Mostafa A.",
+          "rating": 5,
+          "title": "Crisp, earthy, executive",
+          "comment": "My go-to for client meetings. Dry vetiver with just a whisper of charred guaiac.",
+          "date": "2026-12-11",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8092",
+          "helpfulCount": 11
+        },
+        {
+          "id": "rev-08-2",
+          "author": "Arthur V.",
+          "rating": 4,
+          "title": "Superb vetiver purity",
+          "comment": "Natural rooty character without any soapy cliché.",
+          "date": "2026-11-22",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7452",
+          "helpfulCount": 5
+        },
+        {
+          "id": "rev-08-3",
+          "author": "Samira Y.",
+          "rating": 5,
+          "title": "Unexpected favorite",
+          "comment": "Bought it for my husband and ended up stealing half the 50ml bottle myself.",
+          "date": "2026-11-05",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7022",
+          "helpfulCount": 8
+        }
+      ]
+    },
+    {
+      "id": "prod-09",
+      "slug": "iris-poudre-extrait",
+      "name": "Iris Poudré",
+      "brand": "Estoria Reserve",
+      "category": "extrait",
+      "categoryLabel": "Extrait de Parfum",
+      "collection": "formal-reserve",
+      "collectionLabel": "Formal Reserve",
+      "dressStyles": [
+        "formal",
+        "office",
+        "evening"
+      ],
+      "olfactoryFamily": "Floral Botanical",
+      "shortDescription": "Aged Florentine orris butter, violet leaf, and luminous white suede.",
+      "description": "Macerated for six months using rare Florentine iris rhizomes, Iris Poudré unfolds like cool alabaster marble—buttery, poised, and quietly enveloping.",
+      "price": 235,
+      "originalPrice": null,
+      "minPrice": 170,
+      "maxPrice": 235,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml"
+      ],
+      "inStockSizes": [
+        "50ml"
+      ],
+      "totalStock": 4,
+      "inStock": true,
+      "isLowStock": true,
+      "isBestseller": false,
+      "isNew": true,
+      "soldCount": 420,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-12-21",
+      "badges": [
+        {
+          "type": "new",
+          "label": "New"
+        },
+        {
+          "type": "low-stock",
+          "label": "Low Stock"
+        }
+      ],
+      "thumbnail": "assets/products/iris-poudre-extrait-front.webp",
+      "images": [
+        {
+          "url": "assets/products/iris-poudre-extrait-front.webp",
+          "alt": "Iris Poudré Extrait de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/iris-poudre-extrait-cap.webp",
+          "alt": "Iris Poudré textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/iris-poudre-extrait-botanicals.webp",
+          "alt": "Iris Poudré raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/iris-poudre-extrait-box.webp",
+          "alt": "Iris Poudré minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Violet Leaf",
+          "Angelica Seed",
+          "White Pear"
+        ],
+        "heart": [
+          "Florentine Orris Butter",
+          "Mimosa Blossom",
+          "Carrot Seed"
+        ],
+        "base": [
+          "White Suede",
+          "Ambrette Musk",
+          "Pale Sandalwood"
+        ]
+      },
+      "details": {
+        "concentration": "28% Extrait de Parfum",
+        "longevity": "10–12 hours",
+        "sillage": "Moderate",
+        "origin": "Florence & Grasse",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Alpha-Isomethyl Ionone, Linalool."
+      },
+      "searchKeywords": [
+        "iris poudré",
+        "estoria reserve",
+        "extrait",
+        "extrait de parfum",
+        "floral botanical",
+        "formal-reserve",
+        "formal",
+        "office",
+        "evening",
+        "violet leaf",
+        "angelica seed",
+        "white pear",
+        "florentine orris butter",
+        "mimosa blossom",
+        "carrot seed",
+        "white suede",
+        "ambrette musk",
+        "pale sandalwood",
+        "iris",
+        "orris",
+        "suede",
+        "powdery",
+        "luxury",
+        "elegant"
+      ],
+      "variants": [
+        {
+          "sku": "EST-IRP-30",
+          "size": "30ml",
+          "price": 170,
+          "originalPrice": null,
+          "stock": 0
+        },
+        {
+          "sku": "EST-IRP-50",
+          "size": "50ml",
+          "price": 235,
+          "originalPrice": null,
+          "stock": 4
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is Iris Poudré produced in small batches?",
+          "answer": "Natural Florentine orris rhizomes require three years of drying before distillation, limiting annual batch volume."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-09-1",
+          "author": "Camille B.",
+          "rating": 5,
+          "title": "Pure velvety iris butter",
+          "comment": "Cool, suede-soft, and utterly refined. Feels like cashmere against the skin.",
+          "date": "2026-12-25",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8481",
+          "helpfulCount": 7
+        },
+        {
+          "id": "rev-09-2",
+          "author": "Farida M.",
+          "rating": 5,
+          "title": "Worth every penny",
+          "comment": "Never turns dusty or old-fashioned—the angelica seed keeps it airy and architectural.",
+          "date": "2026-12-22",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8410",
+          "helpfulCount": 4
+        },
+        {
+          "id": "rev-09-3",
+          "author": "Rachel S.",
+          "rating": 4,
+          "title": "Intimate and calming",
+          "comment": "Sits close to the skin all day. Perfect for quiet dinners or formal events.",
+          "date": "2026-12-22",
+          "verifiedPurchase": false,
+          "orderId": null,
+          "helpfulCount": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "slug": "neroli-solaire-body-mist",
+      "name": "Néroli Solaire",
+      "brand": "Estoria Botanica",
+      "category": "body-mist",
+      "categoryLabel": "Body Mist",
+      "collection": "botanical-casual",
+      "collectionLabel": "Botanical Casual",
+      "dressStyles": [
+        "casual",
+        "party"
+      ],
+      "olfactoryFamily": "Citrus Aromatic",
+      "shortDescription": "Sunlit Tunisian orange blossom, petitgrain twig, and golden honeyed neroli.",
+      "description": "Captured at peak bloom, Néroli Solaire delivers a bright burst of bitter orange blossom and crushed citrus leaf with a clean sunlit musk veil.",
+      "price": 38,
+      "originalPrice": null,
+      "minPrice": 38,
+      "maxPrice": 58,
+      "discountPercent": 0,
+      "availableSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 43,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": true,
+      "soldCount": 530,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-12-10",
+      "badges": [
+        {
+          "type": "new",
+          "label": "New"
+        }
+      ],
+      "thumbnail": "assets/products/neroli-solaire-body-mist-front.webp",
+      "images": [
+        {
+          "url": "assets/products/neroli-solaire-body-mist-front.webp",
+          "alt": "Néroli Solaire Body Mist bottle front studio view"
+        },
+        {
+          "url": "assets/products/neroli-solaire-body-mist-cap.webp",
+          "alt": "Néroli Solaire textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/neroli-solaire-body-mist-botanicals.webp",
+          "alt": "Néroli Solaire raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/neroli-solaire-body-mist-box.webp",
+          "alt": "Néroli Solaire minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Blood Orange",
+          "Petitgrain",
+          "Bergamot Rind"
+        ],
+        "heart": [
+          "Tunisian Neroli",
+          "Orange Blossom Water",
+          "Jasmine Petal"
+        ],
+        "base": [
+          "White Musk",
+          "Blonde Cedar",
+          "Beeswax Accord (Vegan)"
+        ]
+      },
+      "details": {
+        "concentration": "6% Botanical Body Mist",
+        "longevity": "4–5 hours",
+        "sillage": "Light to Moderate",
+        "origin": "Provence, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Aqua (Water), Alcohol Denat., Glycerin, Parfum (Fragrance), Citrus Aurantium Flower Water, Limonene."
+      },
+      "searchKeywords": [
+        "néroli solaire",
+        "estoria botanica",
+        "body-mist",
+        "body mist",
+        "citrus aromatic",
+        "botanical-casual",
+        "casual",
+        "party",
+        "blood orange",
+        "petitgrain",
+        "bergamot rind",
+        "tunisian neroli",
+        "orange blossom water",
+        "jasmine petal",
+        "white musk",
+        "blonde cedar",
+        "beeswax accord (vegan)",
+        "neroli",
+        "orange blossom",
+        "citrus",
+        "bright",
+        "sunny",
+        "mist"
+      ],
+      "variants": [
+        {
+          "sku": "EST-NSL-50",
+          "size": "50ml",
+          "price": 38,
+          "originalPrice": null,
+          "stock": 25
+        },
+        {
+          "sku": "EST-NSL-100",
+          "size": "100ml",
+          "price": 58,
+          "originalPrice": null,
+          "stock": 18
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does it stain light clothing?",
+          "answer": "No, the mist formula is clear and dries cleanly on cotton and linen."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-10-1",
+          "author": "Lina T.",
+          "rating": 5,
+          "title": "Bottled Mediterranean morning",
+          "comment": "Instant mood lift. Love spraying this right out of the shower.",
+          "date": "2026-12-21",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8402",
+          "helpfulCount": 8
+        },
+        {
+          "id": "rev-10-2",
+          "author": "Chloe R.",
+          "rating": 4,
+          "title": "Authentic neroli",
+          "comment": "Very crisp bitter-green neroli rather than candy orange. Super fresh.",
+          "date": "2026-12-16",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8275",
+          "helpfulCount": 3
+        },
+        {
+          "id": "rev-10-3",
+          "author": "Ziad H.",
+          "rating": 5,
+          "title": "Great linen & skin mist",
+          "comment": "Even bought a second bottle for my apartment linens.",
+          "date": "2026-12-12",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8122",
+          "helpfulCount": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-11",
+      "slug": "nuit-de-santal-eau-de-parfum",
+      "name": "Nuit de Santal",
+      "brand": "Estoria",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "evening-noir",
+      "collectionLabel": "Evening Noir",
+      "dressStyles": [
+        "evening",
+        "party",
+        "casual"
+      ],
+      "olfactoryFamily": "Woody Moss",
+      "shortDescription": "Creamy Australian sandalwood, roasted sesame, and smoky papyrus reed.",
+      "description": "An addictive, meditative wood fragrance built around velvety sandalwood shavings, nutty toasted sesame, and cool green cardamom.",
+      "price": 102,
+      "originalPrice": 120,
+      "minPrice": 102,
+      "maxPrice": 195,
+      "discountPercent": 15,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 28,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": true,
+      "isNew": false,
+      "soldCount": 1150,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-07-04",
+      "badges": [
+        {
+          "type": "bestseller",
+          "label": "Bestseller"
+        },
+        {
+          "type": "discount",
+          "label": "Save 15%"
+        }
+      ],
+      "thumbnail": "assets/products/nuit-de-santal-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/nuit-de-santal-eau-de-parfum-front.webp",
+          "alt": "Nuit de Santal Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/nuit-de-santal-eau-de-parfum-cap.webp",
+          "alt": "Nuit de Santal textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/nuit-de-santal-eau-de-parfum-botanicals.webp",
+          "alt": "Nuit de Santal raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/nuit-de-santal-eau-de-parfum-box.webp",
+          "alt": "Nuit de Santal minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Green Cardamom",
+          "Roasted Sesame",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Australian Sandalwood",
+          "Papyrus Reed",
+          "Iris"
+        ],
+        "base": [
+          "Creamy Amyris",
+          "Cedarwood",
+          "Warm Skin Musk"
+        ]
+      },
+      "details": {
+        "concentration": "22% Eau de Parfum",
+        "longevity": "9–11 hours",
+        "sillage": "Moderate to Strong",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Santalum Spicatum Oil, Limonene, Linalool."
+      },
+      "searchKeywords": [
+        "nuit de santal",
+        "estoria",
+        "eau-de-parfum",
+        "eau de parfum",
+        "woody moss",
+        "evening-noir",
+        "evening",
+        "party",
+        "casual",
+        "green cardamom",
+        "roasted sesame",
+        "pink pepper",
+        "australian sandalwood",
+        "papyrus reed",
+        "iris",
+        "creamy amyris",
+        "cedarwood",
+        "warm skin musk",
+        "sandalwood",
+        "santal",
+        "creamy",
+        "woody",
+        "cozy",
+        "night"
+      ],
+      "variants": [
+        {
+          "sku": "EST-NDS-30",
+          "size": "30ml",
+          "price": 102,
+          "originalPrice": 120,
+          "stock": 12
+        },
+        {
+          "sku": "EST-NDS-50",
+          "size": "50ml",
+          "price": 136,
+          "originalPrice": 160,
+          "stock": 10
+        },
+        {
+          "sku": "EST-NDS-100",
+          "size": "100ml",
+          "price": 195,
+          "originalPrice": 230,
+          "stock": 6
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does Nuit de Santal lean sharp or creamy?",
+          "answer": "It leans smooth and creamy thanks to Australian sandalwood and roasted sesame, with papyrus adding subtle dry structure."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-11-1",
+          "author": "Youssef N.",
+          "rating": 5,
+          "title": "Smoothest santal I own",
+          "comment": "No dill/pickle undertone at all—just creamy sandalwood and roasted sesame warmth.",
+          "date": "2026-12-17",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8290",
+          "helpfulCount": 18
+        },
+        {
+          "id": "rev-11-2",
+          "author": "Mia K.",
+          "rating": 5,
+          "title": "Cozy yet polished",
+          "comment": "Feels like wrapping up in an oversized wool coat at a candlelit bar.",
+          "date": "2026-12-02",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7870",
+          "helpfulCount": 9
+        },
+        {
+          "id": "rev-11-3",
+          "author": "Hassan D.",
+          "rating": 4,
+          "title": "Great discount value",
+          "comment": "Picked up the 100ml bottle on sale. Projection is solid for 8+ hours.",
+          "date": "2026-11-19",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7365",
+          "helpfulCount": 4
+        }
+      ]
+    },
+    {
+      "id": "prod-12",
+      "slug": "encens-mineral-extrait",
+      "name": "Encens Minéral",
+      "brand": "Maison Verte",
+      "category": "extrait",
+      "categoryLabel": "Extrait de Parfum",
+      "collection": "evening-noir",
+      "collectionLabel": "Evening Noir",
+      "dressStyles": [
+        "formal",
+        "evening"
+      ],
+      "olfactoryFamily": "Amber Resin",
+      "shortDescription": "Omani silver frankincense, wet slate stone, and cold juniper wood.",
+      "description": "A contemplative architectural Extrait contrasting cool mineral stone and crisp pine needles with radiant sacred frankincense tears.",
+      "price": 175,
+      "originalPrice": null,
+      "minPrice": 175,
+      "maxPrice": 275,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [],
+      "totalStock": 0,
+      "inStock": false,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": false,
+      "soldCount": 680,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-09-25",
+      "badges": [
+        {
+          "type": "sold-out",
+          "label": "Sold Out"
+        }
+      ],
+      "thumbnail": "assets/products/encens-mineral-extrait-front.webp",
+      "images": [
+        {
+          "url": "assets/products/encens-mineral-extrait-front.webp",
+          "alt": "Encens Minéral Extrait de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/encens-mineral-extrait-cap.webp",
+          "alt": "Encens Minéral textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/encens-mineral-extrait-botanicals.webp",
+          "alt": "Encens Minéral raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/encens-mineral-extrait-box.webp",
+          "alt": "Encens Minéral minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Juniper Needle",
+          "Cold Aldehydes",
+          "Black Pepper"
+        ],
+        "heart": [
+          "Omani Silver Frankincense",
+          "Wet Slate Accord",
+          "Myrrh"
+        ],
+        "base": [
+          "Hinoki Wood",
+          "Ambergris Accord",
+          "Dry Cedar"
+        ]
+      },
+      "details": {
+        "concentration": "28% Extrait de Parfum",
+        "longevity": "10–12 hours",
+        "sillage": "Moderate",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Boswellia Sacra Resin Oil, Limonene."
+      },
+      "searchKeywords": [
+        "encens minéral",
+        "maison verte",
+        "extrait",
+        "extrait de parfum",
+        "amber resin",
+        "evening-noir",
+        "formal",
+        "evening",
+        "juniper needle",
+        "cold aldehydes",
+        "black pepper",
+        "omani silver frankincense",
+        "wet slate accord",
+        "myrrh",
+        "hinoki wood",
+        "ambergris accord",
+        "dry cedar",
+        "incense",
+        "frankincense",
+        "mineral",
+        "stone",
+        "hinoki",
+        "artistic"
+      ],
+      "variants": [
+        {
+          "sku": "EST-ENM-30",
+          "size": "30ml",
+          "price": 175,
+          "originalPrice": null,
+          "stock": 0
+        },
+        {
+          "sku": "EST-ENM-50",
+          "size": "50ml",
+          "price": 240,
+          "originalPrice": null,
+          "stock": 0
+        },
+        {
+          "sku": "EST-ENM-100",
+          "size": "100ml",
+          "price": 275,
+          "originalPrice": null,
+          "stock": 0
+        }
+      ],
+      "faqs": [
+        {
+          "question": "When will Encens Minéral be restocked?",
+          "answer": "Our next macerated batch completes aging in late January. Join the newsletter for early restock access."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-12-1",
+          "author": "Sami G.",
+          "rating": 5,
+          "title": "Gallery-worthy scent",
+          "comment": "Cool stone and sparkling silver frankincense. Completely unlike anything else in my collection.",
+          "date": "2026-11-30",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7750",
+          "helpfulCount": 15
+        },
+        {
+          "id": "rev-12-2",
+          "author": "Eva M.",
+          "rating": 5,
+          "title": "Waiting eagerly for restock",
+          "comment": "Finished my 30ml bottle and immediately regretted not buying the 100ml.",
+          "date": "2026-11-15",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7220",
+          "helpfulCount": 12
+        },
+        {
+          "id": "rev-12-3",
+          "author": "Noah B.",
+          "rating": 4,
+          "title": "Meditative and cold",
+          "comment": "Very niche and tranquil—less warm than typical incense perfumes.",
+          "date": "2026-10-27",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-6810",
+          "helpfulCount": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-13",
+      "slug": "the-blanc-jasmin-eau-de-parfum",
+      "name": "Thé Blanc & Jasmin",
+      "brand": "Estoria",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "daywear-minimal",
+      "collectionLabel": "Daywear Minimal",
+      "dressStyles": [
+        "office",
+        "casual",
+        "formal"
+      ],
+      "olfactoryFamily": "Floral Botanical",
+      "shortDescription": "Steeped silver needle white tea, night-blooming jasmine sambac, and steamed rice.",
+      "description": "Serene and translucent, Thé Blanc & Jasmin weaves delicate white tea leaves with crisp jasmine buds over a comforting steamed rice and cedar musk base.",
+      "price": 90,
+      "originalPrice": 112,
+      "minPrice": 90,
+      "maxPrice": 168,
+      "discountPercent": 20,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 36,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": false,
+      "soldCount": 820,
+      "rating": 4.3,
+      "reviewCount": 3,
+      "createdAt": "2026-08-05",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "Save 20%"
+        }
+      ],
+      "thumbnail": "assets/products/the-blanc-jasmin-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/the-blanc-jasmin-eau-de-parfum-front.webp",
+          "alt": "Thé Blanc & Jasmin Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/the-blanc-jasmin-eau-de-parfum-cap.webp",
+          "alt": "Thé Blanc & Jasmin textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/the-blanc-jasmin-eau-de-parfum-botanicals.webp",
+          "alt": "Thé Blanc & Jasmin raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/the-blanc-jasmin-eau-de-parfum-box.webp",
+          "alt": "Thé Blanc & Jasmin minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Silver Needle White Tea",
+          "Mandarin Leaf",
+          "Cardamom Mist"
+        ],
+        "heart": [
+          "Jasmine Sambac",
+          "Steamed Rice Accord",
+          "Magnolia"
+        ],
+        "base": [
+          "White Musk",
+          "Blonde Cedar",
+          "Ambrette"
+        ]
+      },
+      "details": {
+        "concentration": "18% Eau de Parfum",
+        "longevity": "7–8 hours",
+        "sillage": "Light to Moderate",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Linalool, Benzyl Benzoate, Limonene."
+      },
+      "searchKeywords": [
+        "thé blanc & jasmin",
+        "estoria",
+        "eau-de-parfum",
+        "eau de parfum",
+        "floral botanical",
+        "daywear-minimal",
+        "office",
+        "casual",
+        "formal",
+        "silver needle white tea",
+        "mandarin leaf",
+        "cardamom mist",
+        "jasmine sambac",
+        "steamed rice accord",
+        "magnolia",
+        "white musk",
+        "blonde cedar",
+        "ambrette",
+        "tea",
+        "jasmine",
+        "clean",
+        "rice",
+        "soft",
+        "minimalist"
+      ],
+      "variants": [
+        {
+          "sku": "EST-TBJ-30",
+          "size": "30ml",
+          "price": 90,
+          "originalPrice": 112,
+          "stock": 16
+        },
+        {
+          "sku": "EST-TBJ-50",
+          "size": "50ml",
+          "price": 120,
+          "originalPrice": 150,
+          "stock": 12
+        },
+        {
+          "sku": "EST-TBJ-100",
+          "size": "100ml",
+          "price": 168,
+          "originalPrice": 210,
+          "stock": 8
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the jasmine note overpowering?",
+          "answer": "Not at all—white tea and steamed rice soften the jasmine into an airy, spa-like veil."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-13-1",
+          "author": "Mariam A.",
+          "rating": 5,
+          "title": "So serene and wearable",
+          "comment": "Like sipping hot white tea in a sunlit porcelain room. Zero headache trigger.",
+          "date": "2026-12-13",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8160",
+          "helpfulCount": 10
+        },
+        {
+          "id": "rev-13-2",
+          "author": "Grace H.",
+          "rating": 5,
+          "title": "Rice & tea accord is genius",
+          "comment": "Subtle, clean, and quietly addictive. Gets noticed whenever someone leans in.",
+          "date": "2026-11-26",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7577",
+          "helpfulCount": 6
+        },
+        {
+          "id": "rev-13-3",
+          "author": "Aya S.",
+          "rating": 3,
+          "title": "Very light on my skin",
+          "comment": "Smells gorgeous for the first 3 hours, then becomes purely a skin scent.",
+          "date": "2026-11-08",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7065",
+          "helpfulCount": 3
+        }
+      ]
+    },
+    {
+      "id": "prod-14",
+      "slug": "cuir-botanique-eau-de-parfum",
+      "name": "Cuir Botanique",
+      "brand": "Maison Verte",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "evening-noir",
+      "collectionLabel": "Evening Noir",
+      "dressStyles": [
+        "party",
+        "evening",
+        "formal"
+      ],
+      "olfactoryFamily": "Spicy Oud",
+      "shortDescription": "Supple botanical suede, crushed black plum, and smoky cade juniper.",
+      "description": "A cruelty-free botanical suede accord infused with dark orchard plum, saffron, and resinous juniper wood—bold, tactile, and effortlessly magnetic.",
+      "price": 118,
+      "originalPrice": null,
+      "minPrice": 118,
+      "maxPrice": 225,
+      "discountPercent": 0,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 21,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": true,
+      "soldCount": 470,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-12-15",
+      "badges": [
+        {
+          "type": "new",
+          "label": "New"
+        }
+      ],
+      "thumbnail": "assets/products/cuir-botanique-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/cuir-botanique-eau-de-parfum-front.webp",
+          "alt": "Cuir Botanique Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/cuir-botanique-eau-de-parfum-cap.webp",
+          "alt": "Cuir Botanique textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/cuir-botanique-eau-de-parfum-botanicals.webp",
+          "alt": "Cuir Botanique raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/cuir-botanique-eau-de-parfum-box.webp",
+          "alt": "Cuir Botanique minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Black Plum",
+          "Saffron",
+          "Davana"
+        ],
+        "heart": [
+          "Botanical Suede Accord",
+          "Osmanthus",
+          "Cade Wood"
+        ],
+        "base": [
+          "Patchouli Leaf",
+          "Tonka Bean",
+          "Amber Wood"
+        ]
+      },
+      "details": {
+        "concentration": "22% Eau de Parfum",
+        "longevity": "9–11 hours",
+        "sillage": "Strong",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Coumarin, Limonene, Linalool."
+      },
+      "searchKeywords": [
+        "cuir botanique",
+        "maison verte",
+        "eau-de-parfum",
+        "eau de parfum",
+        "spicy oud",
+        "evening-noir",
+        "party",
+        "evening",
+        "formal",
+        "black plum",
+        "saffron",
+        "davana",
+        "botanical suede accord",
+        "osmanthus",
+        "cade wood",
+        "patchouli leaf",
+        "tonka bean",
+        "amber wood",
+        "leather",
+        "suede",
+        "plum",
+        "bold",
+        "night out"
+      ],
+      "variants": [
+        {
+          "sku": "EST-CRB-30",
+          "size": "30ml",
+          "price": 118,
+          "originalPrice": null,
+          "stock": 10
+        },
+        {
+          "sku": "EST-CRB-50",
+          "size": "50ml",
+          "price": 162,
+          "originalPrice": null,
+          "stock": 7
+        },
+        {
+          "sku": "EST-CRB-100",
+          "size": "100ml",
+          "price": 225,
+          "originalPrice": null,
+          "stock": 4
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Cuir Botanique vegan?",
+          "answer": "Yes—our suede accord is reconstructed purely from cade wood, osmanthus apricot-leather facets, and botanical resins."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-14-1",
+          "author": "Adam R.",
+          "rating": 5,
+          "title": "Instant head-turner",
+          "comment": "Dark plum + soft suede is a lethal evening combination. Wore it to a gallery opening and got asked three times.",
+          "date": "2026-12-24",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8465",
+          "helpfulCount": 8
+        },
+        {
+          "id": "rev-14-2",
+          "author": "Nadine L.",
+          "rating": 5,
+          "title": "Smooth modern leather",
+          "comment": "Not harsh or gasoline-like at all—osmanthus gives it an apricot-suede suppleness.",
+          "date": "2026-12-19",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8348",
+          "helpfulCount": 5
+        },
+        {
+          "id": "rev-14-3",
+          "author": "Leo M.",
+          "rating": 4,
+          "title": "Bold and lasting",
+          "comment": "Two sprays easily carry through a full night out.",
+          "date": "2026-12-17",
+          "verifiedPurchase": false,
+          "orderId": null,
+          "helpfulCount": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-15",
+      "slug": "brume-de-cedre-body-mist",
+      "name": "Brume de Cèdre",
+      "brand": "Estoria Botanica",
+      "category": "body-mist",
+      "categoryLabel": "Body Mist",
+      "collection": "botanical-casual",
+      "collectionLabel": "Botanical Casual",
+      "dressStyles": [
+        "casual",
+        "office"
+      ],
+      "olfactoryFamily": "Woody Moss",
+      "shortDescription": "Crisp Atlas cedar shavings, crushed eucalyptus leaf, and cool pine mist.",
+      "description": "A grounding daily mist built for clarity and calm. Sparkling eucalyptus and green pine settle swiftly into clean dry cedarwood.",
+      "price": 32,
+      "originalPrice": 42,
+      "minPrice": 32,
+      "maxPrice": 48,
+      "discountPercent": 24,
+      "availableSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 34,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": false,
+      "soldCount": 690,
+      "rating": 4.3,
+      "reviewCount": 3,
+      "createdAt": "2026-06-15",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "Save 24%"
+        }
+      ],
+      "thumbnail": "assets/products/brume-de-cedre-body-mist-front.webp",
+      "images": [
+        {
+          "url": "assets/products/brume-de-cedre-body-mist-front.webp",
+          "alt": "Brume de Cèdre Body Mist bottle front studio view"
+        },
+        {
+          "url": "assets/products/brume-de-cedre-body-mist-cap.webp",
+          "alt": "Brume de Cèdre textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/brume-de-cedre-body-mist-botanicals.webp",
+          "alt": "Brume de Cèdre raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/brume-de-cedre-body-mist-box.webp",
+          "alt": "Brume de Cèdre minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Eucalyptus Leaf",
+          "Bergamot",
+          "Green Pine"
+        ],
+        "heart": [
+          "Atlas Cedarwood",
+          "Lavender Spike",
+          "Sage"
+        ],
+        "base": [
+          "White Vetiver",
+          "Clean Musk"
+        ]
+      },
+      "details": {
+        "concentration": "6% Botanical Body Mist",
+        "longevity": "3–5 hours",
+        "sillage": "Intimate",
+        "origin": "Provence, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Aqua (Water), Alcohol Denat., Glycerin, Parfum (Fragrance), Cedrus Atlantica Bark Oil, Limonene."
+      },
+      "searchKeywords": [
+        "brume de cèdre",
+        "estoria botanica",
+        "body-mist",
+        "body mist",
+        "woody moss",
+        "botanical-casual",
+        "casual",
+        "office",
+        "eucalyptus leaf",
+        "bergamot",
+        "green pine",
+        "atlas cedarwood",
+        "lavender spike",
+        "sage",
+        "white vetiver",
+        "clean musk",
+        "cedar",
+        "eucalyptus",
+        "spa",
+        "fresh",
+        "grounding",
+        "mist"
+      ],
+      "variants": [
+        {
+          "sku": "EST-BDC-50",
+          "size": "50ml",
+          "price": 32,
+          "originalPrice": 42,
+          "stock": 20
+        },
+        {
+          "sku": "EST-BDC-100",
+          "size": "100ml",
+          "price": 48,
+          "originalPrice": 64,
+          "stock": 14
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I layer Brume de Cèdre with other Estoria perfumes?",
+          "answer": "Yes—it pairs effortlessly beneath Nébuleuse, Vétiver Fumé, or Sel de Sauge to amplify crisp woods."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-15-1",
+          "author": "Khaled M.",
+          "rating": 5,
+          "title": "Spa in a spray",
+          "comment": "The eucalyptus + cedar opening wakes me right up after a late-afternoon workout.",
+          "date": "2026-12-08",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8025",
+          "helpfulCount": 9
+        },
+        {
+          "id": "rev-15-2",
+          "author": "Hana E.",
+          "rating": 4,
+          "title": "Clean and woodsy",
+          "comment": "Really pleasant crisp dry-down and great value at 24% off.",
+          "date": "2026-11-17",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7315",
+          "helpfulCount": 4
+        },
+        {
+          "id": "rev-15-3",
+          "author": "Mark T.",
+          "rating": 4,
+          "title": "Subtle everyday refresh",
+          "comment": "Not loud at all—ideal for throwing in a backpack.",
+          "date": "2026-10-21",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-6640",
+          "helpfulCount": 3
+        }
+      ]
+    },
+    {
+      "id": "prod-16",
+      "slug": "pivoine-de-pluie-body-mist",
+      "name": "Pivoine de Pluie",
+      "brand": "Estoria Botanica",
+      "category": "body-mist",
+      "categoryLabel": "Body Mist",
+      "collection": "botanical-casual",
+      "collectionLabel": "Botanical Casual",
+      "dressStyles": [
+        "casual",
+        "party"
+      ],
+      "olfactoryFamily": "Floral Botanical",
+      "shortDescription": "Rain-kissed blush peony, crisp lychee skin, and soft pink musk.",
+      "description": "Delicate pink peony petals drenched in cool spring rain, brightened with translucent lychee and grounded by sheer cotton musk.",
+      "price": 39,
+      "originalPrice": null,
+      "minPrice": 39,
+      "maxPrice": 59,
+      "discountPercent": 0,
+      "availableSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 30,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": true,
+      "soldCount": 390,
+      "rating": 4.0,
+      "reviewCount": 3,
+      "createdAt": "2026-12-06",
+      "badges": [
+        {
+          "type": "new",
+          "label": "New"
+        }
+      ],
+      "thumbnail": "assets/products/pivoine-de-pluie-body-mist-front.webp",
+      "images": [
+        {
+          "url": "assets/products/pivoine-de-pluie-body-mist-front.webp",
+          "alt": "Pivoine de Pluie Body Mist bottle front studio view"
+        },
+        {
+          "url": "assets/products/pivoine-de-pluie-body-mist-cap.webp",
+          "alt": "Pivoine de Pluie textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/pivoine-de-pluie-body-mist-botanicals.webp",
+          "alt": "Pivoine de Pluie raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/pivoine-de-pluie-body-mist-box.webp",
+          "alt": "Pivoine de Pluie minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Dewy Lychee",
+          "Pink Grapefruit",
+          "Rain Accord"
+        ],
+        "heart": [
+          "Blush Peony",
+          "Rosewater",
+          "Lotus"
+        ],
+        "base": [
+          "Sheer Cotton Musk",
+          "Blonde Woods"
+        ]
+      },
+      "details": {
+        "concentration": "6% Botanical Body Mist",
+        "longevity": "4–5 hours",
+        "sillage": "Light",
+        "origin": "Provence, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Aqua (Water), Alcohol Denat., Glycerin, Parfum (Fragrance), Rosa Damascena Flower Water, Citronellol."
+      },
+      "searchKeywords": [
+        "pivoine de pluie",
+        "estoria botanica",
+        "body-mist",
+        "body mist",
+        "floral botanical",
+        "botanical-casual",
+        "casual",
+        "party",
+        "dewy lychee",
+        "pink grapefruit",
+        "rain accord",
+        "blush peony",
+        "rosewater",
+        "lotus",
+        "sheer cotton musk",
+        "blonde woods",
+        "peony",
+        "floral",
+        "lychee",
+        "soft",
+        "mist"
+      ],
+      "variants": [
+        {
+          "sku": "EST-PDP-50",
+          "size": "50ml",
+          "price": 39,
+          "originalPrice": null,
+          "stock": 19
+        },
+        {
+          "sku": "EST-PDP-100",
+          "size": "100ml",
+          "price": 59,
+          "originalPrice": null,
+          "stock": 11
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Pivoine de Pluie sweet?",
+          "answer": "Only gently fruity from fresh lychee—overall it reads watery, airy, and dewy."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-16-1",
+          "author": "Sara W.",
+          "rating": 5,
+          "title": "Airy and feminine",
+          "comment": "Smells like fresh peonies after rain without feeling sugary.",
+          "date": "2026-12-20",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8380",
+          "helpfulCount": 6
+        },
+        {
+          "id": "rev-16-2",
+          "author": "Jana A.",
+          "rating": 5,
+          "title": "Prettiest bottle & mist",
+          "comment": "The fine atomizer disperses like cloud mist.",
+          "date": "2026-12-14",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8188",
+          "helpfulCount": 3
+        },
+        {
+          "id": "rev-16-3",
+          "author": "Olivia D.",
+          "rating": 2,
+          "title": "Fades quickly on me",
+          "comment": "Gorgeous scent for the first hour, but fades faster than Brume de Figue on my skin.",
+          "date": "2026-12-10",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8070",
+          "helpfulCount": 4
+        }
+      ]
+    },
+    {
+      "id": "prod-17",
+      "slug": "nocturne-extrait-discovery-set",
+      "name": "Nocturne Extrait Coffret",
+      "brand": "Estoria Reserve",
+      "category": "discovery-set",
+      "categoryLabel": "Discovery Set",
+      "collection": "evening-noir",
+      "collectionLabel": "Evening Noir",
+      "dressStyles": [
+        "evening",
+        "formal",
+        "party"
+      ],
+      "olfactoryFamily": "Amber Resin",
+      "shortDescription": "Three 10ml high-concentration Extraits curated for twilight and formal occasions.",
+      "description": "An archival black-ribboned coffret uniting Velours d'Ambre, Oud Botanique, and Iris Poudré in 10ml travel flacons—crafted for evening layering and gifting.",
+      "price": 76,
+      "originalPrice": 85,
+      "minPrice": 76,
+      "maxPrice": 76,
+      "discountPercent": 11,
+      "availableSizes": [
+        "10ml"
+      ],
+      "inStockSizes": [
+        "10ml"
+      ],
+      "totalStock": 3,
+      "inStock": true,
+      "isLowStock": true,
+      "isBestseller": false,
+      "isNew": true,
+      "soldCount": 510,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-12-22",
+      "badges": [
+        {
+          "type": "new",
+          "label": "New"
+        },
+        {
+          "type": "discount",
+          "label": "Save 11%"
+        },
+        {
+          "type": "low-stock",
+          "label": "Low Stock"
+        }
+      ],
+      "thumbnail": "assets/products/nocturne-extrait-discovery-set-front.webp",
+      "images": [
+        {
+          "url": "assets/products/nocturne-extrait-discovery-set-front.webp",
+          "alt": "Nocturne Extrait Coffret Discovery Set bottle front studio view"
+        },
+        {
+          "url": "assets/products/nocturne-extrait-discovery-set-cap.webp",
+          "alt": "Nocturne Extrait Coffret textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/nocturne-extrait-discovery-set-botanicals.webp",
+          "alt": "Nocturne Extrait Coffret raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/nocturne-extrait-discovery-set-box.webp",
+          "alt": "Nocturne Extrait Coffret minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Black Cardamom",
+          "Silver Cypress",
+          "Violet Leaf"
+        ],
+        "heart": [
+          "Labdanum Resin",
+          "Cultivated Oud",
+          "Florentine Orris"
+        ],
+        "base": [
+          "Benzoin",
+          "Atlas Cedar",
+          "White Suede"
+        ]
+      },
+      "details": {
+        "concentration": "3 × 10ml (28–32% Extrait)",
+        "longevity": "10–12+ hours",
+        "sillage": "Moderate to Strong",
+        "origin": "Grasse, France",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Includes 3 × 10ml Extrait de Parfum glass spray vials in a structured archival box."
+      },
+      "searchKeywords": [
+        "nocturne extrait coffret",
+        "estoria reserve",
+        "discovery-set",
+        "discovery set",
+        "amber resin",
+        "evening-noir",
+        "evening",
+        "formal",
+        "party",
+        "black cardamom",
+        "silver cypress",
+        "violet leaf",
+        "labdanum resin",
+        "cultivated oud",
+        "florentine orris",
+        "benzoin",
+        "atlas cedar",
+        "white suede",
+        "coffret",
+        "gift",
+        "extrait",
+        "set",
+        "travel",
+        "luxury"
+      ],
+      "variants": [
+        {
+          "sku": "EST-NOC-10",
+          "size": "10ml",
+          "price": 76,
+          "originalPrice": 85,
+          "stock": 3
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does the coffret include full-strength Extraits?",
+          "answer": "Yes—identical 28–32% Extrait concentrations to our full 50ml and 100ml reserve bottles."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-17-1",
+          "author": "Sherif H.",
+          "rating": 5,
+          "title": "Heavy hitters in travel size",
+          "comment": "All three Extraits perform like beasts. Amazing way to rotate evening scents.",
+          "date": "2026-12-26",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8490",
+          "helpfulCount": 7
+        },
+        {
+          "id": "rev-17-2",
+          "author": "Isabelle C.",
+          "rating": 5,
+          "title": "Ultimate luxury gift",
+          "comment": "The glass travel vials look sleek and feel substantial in hand.",
+          "date": "2026-12-24",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8461",
+          "helpfulCount": 5
+        },
+        {
+          "id": "rev-17-3",
+          "author": "Tariq N.",
+          "rating": 4,
+          "title": "Wish Encens Minéral was in here too",
+          "comment": "Loved all three scents—just wish it were a 4-piece set!",
+          "date": "2026-12-23",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-8432",
+          "helpfulCount": 3
+        }
+      ]
+    },
+    {
+      "id": "prod-18",
+      "slug": "bergamote-verte-eau-de-parfum",
+      "name": "Bergamote Verte",
+      "brand": "Maison Verte",
+      "category": "eau-de-parfum",
+      "categoryLabel": "Eau de Parfum",
+      "collection": "botanical-casual",
+      "collectionLabel": "Botanical Casual",
+      "dressStyles": [
+        "casual",
+        "office"
+      ],
+      "olfactoryFamily": "Citrus Aromatic",
+      "shortDescription": "Sparkling green bergamot peel, crushed basil stem, and crisp white vetiver.",
+      "description": "Harvested early in the season for maximum verdant zest, Bergamote Verte balances juicy citrus oil with aromatic garden basil and sheer woody musk.",
+      "price": 85,
+      "originalPrice": 100,
+      "minPrice": 85,
+      "maxPrice": 165,
+      "discountPercent": 15,
+      "availableSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "inStockSizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "totalStock": 35,
+      "inStock": true,
+      "isLowStock": false,
+      "isBestseller": false,
+      "isNew": false,
+      "soldCount": 930,
+      "rating": 4.7,
+      "reviewCount": 3,
+      "createdAt": "2026-07-29",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "Save 15%"
+        }
+      ],
+      "thumbnail": "assets/products/bergamote-verte-eau-de-parfum-front.webp",
+      "images": [
+        {
+          "url": "assets/products/bergamote-verte-eau-de-parfum-front.webp",
+          "alt": "Bergamote Verte Eau de Parfum bottle front studio view"
+        },
+        {
+          "url": "assets/products/bergamote-verte-eau-de-parfum-cap.webp",
+          "alt": "Bergamote Verte textured stone cap and glass neck detail"
+        },
+        {
+          "url": "assets/products/bergamote-verte-eau-de-parfum-botanicals.webp",
+          "alt": "Bergamote Verte raw botanical ingredients flat-lay"
+        },
+        {
+          "url": "assets/products/bergamote-verte-eau-de-parfum-box.webp",
+          "alt": "Bergamote Verte minimalist linen-textured gift box"
+        }
+      ],
+      "notes": {
+        "top": [
+          "Green Bergamot",
+          "Crushed Basil",
+          "Bitter Lemon"
+        ],
+        "heart": [
+          "Neroli Bud",
+          "Green Tea",
+          "Petitgrain"
+        ],
+        "base": [
+          "White Vetiver",
+          "Clean Cedar",
+          "Ambrette"
+        ]
+      },
+      "details": {
+        "concentration": "18% Eau de Parfum",
+        "longevity": "6–8 hours",
+        "sillage": "Moderate",
+        "origin": "Calabria & Grasse",
+        "vegan": true,
+        "crueltyFree": true,
+        "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Citrus Bergamia Oil, Limonene, Citral."
+      },
+      "searchKeywords": [
+        "bergamote verte",
+        "maison verte",
+        "eau-de-parfum",
+        "eau de parfum",
+        "citrus aromatic",
+        "botanical-casual",
+        "casual",
+        "office",
+        "green bergamot",
+        "crushed basil",
+        "bitter lemon",
+        "neroli bud",
+        "green tea",
+        "petitgrain",
+        "white vetiver",
+        "clean cedar",
+        "ambrette",
+        "bergamot",
+        "basil",
+        "citrus",
+        "green",
+        "zesty",
+        "summer",
+        "clean"
+      ],
+      "variants": [
+        {
+          "sku": "EST-BGV-30",
+          "size": "30ml",
+          "price": 85,
+          "originalPrice": 100,
+          "stock": 15
+        },
+        {
+          "sku": "EST-BGV-50",
+          "size": "50ml",
+          "price": 119,
+          "originalPrice": 140,
+          "stock": 11
+        },
+        {
+          "sku": "EST-BGV-100",
+          "size": "100ml",
+          "price": 165,
+          "originalPrice": 195,
+          "stock": 9
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does Bergamote Verte last longer than standard citrus colognes?",
+          "answer": "Yes—anchoring green bergamot over white vetiver and ambrette extends wear to 6–8 hours."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev-18-1",
+          "author": "Yara M.",
+          "rating": 5,
+          "title": "Crisp basil & citrus perfection",
+          "comment": "Never smells like household cleaner—pure crushed garden basil and bitter bergamot rind.",
+          "date": "2026-12-06",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7991",
+          "helpfulCount": 11
+        },
+        {
+          "id": "rev-18-2",
+          "author": "Daniel F.",
+          "rating": 4,
+          "title": "Refreshing daily driver",
+          "comment": "Super clean for warm weather and lasts far longer than my old cologne.",
+          "date": "2026-11-20",
+          "verifiedPurchase": true,
+          "orderId": "EST-2026-7392",
+          "helpfulCount": 5
+        },
+        {
+          "id": "rev-18-3",
+          "author": "Merna S.",
+          "rating": 5,
+          "title": "Architectural bottle design",
+          "comment": "The heavy glass flacon looks gorgeous on my desk and sprays a fine mist.",
+          "date": "2026-11-01",
+          "verifiedPurchase": false,
+          "orderId": null,
+          "helpfulCount": 4
+        }
+      ]
+    }
+  ]
+}

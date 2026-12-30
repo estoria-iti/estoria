@@ -1,26 +1,83 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-@import 'tailwindcss';
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
 
 @theme {
-  --color-primary: #38402a;
-  --color-primary-container: #dde6c7;
-  --color-secondary: #9e4a36;
-  --color-error: #9e4a36;
-  --color-surface: #f1eee8;
-  --color-surface-container: #e5e2dc;
-  --color-surface-container-low: #fefcf9;
-  --color-outline: #1f1f1f;
-  --color-outline-variant: #8c857b;
-  --color-botanical-olive-hover: #2b331e;
+    --font-sans: "Inter", sans-serif;
+    --font-serif: "Cormorant Garamond", serif;
+
+    --color-primary: #38402a;
+    --color-primary-container: #dde6c7;
+    --color-secondary: #9e4a36;
+    --color-error: #9e4a36;
+    --color-surface: #f1eee8;
+    --color-surface-container: #e5e2dc;
+    --color-surface-container-low: #fefcf9;
+    --color-outline: #1f1f1f;
+    --color-outline-variant: #8c857b;
+    --color-botanical-olive-hover: #2b331e;
+    --color-paragraph: #5f5e5a;
 }
 
 @layer base {
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    font-family: var(--font-serif);
-  }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: var(--font-serif);
+    }
+}
+
+.dual-range:focus {
+    outline: none;
+}
+
+.dual-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: auto;
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    background-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-surface);
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        transform 0.15s ease;
+}
+
+.dual-range::-webkit-slider-thumb:hover {
+    background-color: var(--color-botanical-olive-hover);
+    transform: scale(1.1);
+}
+
+.dual-range::-moz-range-thumb {
+    pointer-events: auto;
+    width: 14px;
+    height: 14px;
+    border: none;
+    border-radius: 9999px;
+    background-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-surface);
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        transform 0.15s ease;
+}
+
+.dual-range::-moz-range-thumb:hover {
+    background-color: var(--color-botanical-olive-hover);
+    transform: scale(1.1);
+}
+
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.no-spinner {
+    -moz-appearance: textfield;
 }
