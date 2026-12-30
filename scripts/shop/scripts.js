@@ -6,15 +6,16 @@ const minPriceRangeInput = document.querySelector('#min-range');
 const maxPriceRangeInput = document.querySelector('#max-range');
 const minPriceInput = document.querySelector('#min-price-input');
 const maxPriceInput = document.querySelector('#max-price-input');
+const sizeButtons = document.querySelectorAll('#size button');
 
 const categoryInputs = document.querySelectorAll('#category input');
+let olderFilterProductsArr;
 let filterProductsArr = [];
 
 let fetchedData;
 
 const fetchProductsHandler = async () => {
   fetchedData = await fetchProducts();
-  console.log(fetchedData.products);
   renderProducts(
     fetchedData.products,
     +minPriceInput.value,
@@ -45,6 +46,17 @@ const filterProductsByCategory = (input) => {
     +minPriceInput.value,
     +maxPriceInput.value,
   );
+};
+
+export const filterBySizeHandler = (size) => {
+  if (!fetchedData) return;
+  const products =
+    filterProductsArr.length > 0 ? filterProductsArr : fetchedData.products;
+  const filteredProducts = products.filter((product) =>
+    product.inStockSizes.includes(size),
+  );
+
+  renderProducts(filteredProducts, +minPriceInput.value, +maxPriceInput.value);
 };
 
 categoryInputs.forEach((input) => {
@@ -89,6 +101,14 @@ maxPriceInput.addEventListener('input', (e) => {
     +minPriceInput.value,
     +maxPriceInput.value,
   );
+});
+
+sizeButtons.forEach((button) => {
+  button.addEventListener('click', (e) => {
+    button.classList.toggle('bg-primary');
+    button.classList.toggle('text-surface-container-low');
+    filterBySizeHandler(button.innerText.toLowerCase());
+  });
 });
 
 fetchProductsHandler();
