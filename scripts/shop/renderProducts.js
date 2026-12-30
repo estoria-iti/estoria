@@ -1,8 +1,15 @@
 const productsList = document.querySelector('#products-list');
 
-export default (products) => {
+// here we get the min price and the max price
+// and filter the price according to those prices
+// then render the products
+
+export default (products, minPrice, maxPrice) => {
   productsList.innerHTML = '';
-  productsList.innerHTML = products
+  const filteredProducts = products.filter(
+    (product) => product.price > minPrice && product.price < maxPrice,
+  );
+  productsList.innerHTML = filteredProducts
     .map((product) => {
       const badgeLabel = product.badges?.[0]?.label;
       const badgeHTML = badgeLabel
