@@ -88,6 +88,5 @@
 }
 
 .home-page form:has(#footer-email:focus-visible) {
-    border-color: var(--color-primary);
-    border-bottom-width: 2px;
+    border-color: var(--color-outline);
 }
