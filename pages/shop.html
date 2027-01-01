@@ -165,45 +165,50 @@
 
       <section id="catalog" class="py-6">
         <div class="max-w-7xl m-auto">
-          <header class="pb-6 border-b px-10">
+          <header class="pb-6 border-b" id="catalog-header">
             <h2 class="text-6xl mb-6">CATALOG</h2>
             <div class="flex justify-between items-center mb-6 flex-wrap gap-6">
-              <nav>
+              <nav id="category-nav">
                 <ul class="flex gap-4 flex-wrap max-md:gap-2 max-md:gap-y-0">
                   <li>
-                    <a
-                      href="#"
-                      class="text-xs font-medium text-outline border-b border-outline"
-                      >ALL</a
+                    <button
+                      data-category="all"
+                      class="text-xs font-medium text-outline border-b border-outline cursor-pointer"
                     >
+                      ALL
+                    </button>
                   </li>
                   <li>
-                    <a
-                      href="#"
-                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
-                      >EAU DE PARFUM</a
+                    <button
+                      data-category="eau-de-parfum"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all cursor-pointer"
                     >
+                      EAU DE PARFUM
+                    </button>
                   </li>
                   <li>
-                    <a
-                      href="#"
-                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
-                      >EXTRAIT</a
+                    <button
+                      data-category="extrait"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all cursor-pointer"
                     >
+                      EXTRAIT
+                    </button>
                   </li>
                   <li>
-                    <a
-                      href="#"
-                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
-                      >BODY MIST</a
+                    <button
+                      data-category="body-mist"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all cursor-pointer"
                     >
+                      BODY MIST
+                    </button>
                   </li>
                   <li>
-                    <a
-                      href="#"
-                      class="text-xs font-medium text-paragraph hover:text-outline transition-all"
-                      >DISCOVERY SETS</a
+                    <button
+                      data-category="discovery-set"
+                      class="text-xs font-medium text-paragraph hover:text-outline transition-all cursor-pointer"
                     >
+                      DISCOVERY SETS
+                    </button>
                   </li>
                 </ul>
               </nav>
@@ -225,37 +230,13 @@
               </div>
             </div>
 
-            <div class="flex items-center gap-4 flex-wrap gap-y-1">
-              <p class="text-xs font-medium text-paragraph">ACTIVE FILTERS:</p>
-              <ul class="flex gap-2 flex-wrap">
-                <li>
-                  <button
-                    class="py-1 px-2 border border-outline cursor-pointer text-xs text-outline hover:bg-outline hover:text-surface-container-low transition-all"
-                  >
-                    <span>50ML</span>
-                    &ThickSpace;&ThickSpace;
-                    <span>x</span>
-                  </button>
-                </li>
-                <li>
-                  <button
-                    class="py-1 px-2 border border-outline cursor-pointer text-xs text-outline hover:bg-outline hover:text-surface-container-low transition-all"
-                  >
-                    <span>EVENING</span>
-                    &ThickSpace;&ThickSpace;
-                    <span>x</span>
-                  </button>
-                </li>
-              </ul>
-              <button
-                class="text-xs font-medium text-outline underline cursor-pointer"
-              >
-                CLEAR ALL
-              </button>
-            </div>
+            <div
+              class="flex items-center gap-4 flex-wrap gap-y-1"
+              id="active-filters-wrapper"
+            ></div>
           </header>
 
-          <div class="px-10 py-8 grid shop-container gap-9 items-start">
+          <div class="py-8 grid shop-container gap-9 items-start">
             <aside
               class="border flex flex-col max-lg:flex-row w-full min-w-0 max-lg:overflow-x-auto"
             >
@@ -467,7 +448,7 @@
                 </ul>
               </section>
 
-              <section class="p-6 max-lg:shrink-0 max-lg:w-64">
+              <section class="p-6 max-lg:shrink-0 max-lg:w-64" id="styles">
                 <p class="text-xs font-medium text-outline mb-4">OCCASION</p>
                 <ul>
                   <li class="flex items-center mb-2 gap-2">
@@ -553,7 +534,10 @@
                 id="products-list"
               ></ul>
 
-              <ul class="flex gap-6 items-center justify-center">
+              <ul
+                class="flex gap-6 items-center justify-center"
+                id="pagination-list"
+              >
                 <li>
                   <button class="text-sm font-semibold text-outline underline">
                     1
