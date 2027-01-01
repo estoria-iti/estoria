@@ -62,6 +62,7 @@ const applyFilters = () => {
 const fetchProductsHandler = async () => {
   fetchedData = await fetchProducts();
   applyFilters();
+  return fetchedData;
 };
 
 const filterProductsByCategory = (input) => {
@@ -244,4 +245,4 @@ categoryNav.addEventListener('click', (e) => {
   }
 });
 
-fetchProductsHandler();
+export default fetchProductsHandler();

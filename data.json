@@ -57,10 +57,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "daywear-minimal",
       "collectionLabel": "Daywear Minimal",
-      "dressStyles": [
-        "casual",
-        "office"
-      ],
+      "dressStyles": ["casual", "office"],
       "olfactoryFamily": "Woody Moss",
       "shortDescription": "Dewy green moss, crushed bergamot leaf, and sun-warmed white cedar.",
       "description": "Our signature botanical composition opens with crisp Calabrian bergamot over rain-washed oakmoss and smooth cedarwood. Designed to sit close like linen in morning light.",
@@ -69,15 +66,8 @@
       "minPrice": 105,
       "maxPrice": 210,
       "discountPercent": 16,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml"],
       "totalStock": 17,
       "inStock": true,
       "isLowStock": false,
@@ -117,21 +107,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Calabrian Bergamot",
-          "Crushed Fig Leaf",
-          "Dewy Angelica"
-        ],
-        "heart": [
-          "Green Oakmoss",
-          "Iris Root",
-          "Wild Thyme"
-        ],
-        "base": [
-          "White Cedarwood",
-          "Vetiver",
-          "Skin Musk"
-        ]
+        "top": ["Calabrian Bergamot", "Crushed Fig Leaf", "Dewy Angelica"],
+        "heart": ["Green Oakmoss", "Iris Root", "Wild Thyme"],
+        "base": ["White Cedarwood", "Vetiver", "Skin Musk"]
       },
       "details": {
         "concentration": "20% Eau de Parfum",
@@ -143,7 +121,7 @@
         "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Limonene, Linalool, Citral, Evernia Prunastri Extract."
       },
       "searchKeywords": [
-        "nébuleuse",
+        "nebuleuse",
         "estoria",
         "eau-de-parfum",
         "eau de parfum",
@@ -259,11 +237,7 @@
       "categoryLabel": "Extrait de Parfum",
       "collection": "evening-noir",
       "collectionLabel": "Evening Noir",
-      "dressStyles": [
-        "evening",
-        "formal",
-        "party"
-      ],
+      "dressStyles": ["evening", "formal", "party"],
       "olfactoryFamily": "Amber Resin",
       "shortDescription": "Smoked labdanum resin, toasted cardamom, and dark benzoin warmth.",
       "description": "Bottled at 32% Extrait concentration, Velours d'Ambre wraps golden amber resin around charred cedar and spiced vanilla pod for an unforgettable after-dark presence.",
@@ -272,16 +246,8 @@
       "minPrice": 165,
       "maxPrice": 285,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 21,
       "inStock": true,
       "isLowStock": false,
@@ -317,21 +283,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Black Cardamom",
-          "Saffron Thread",
-          "Bitter Orange Peel"
-        ],
-        "heart": [
-          "Labdanum Resin",
-          "Smoked Incense",
-          "Turkish Rose"
-        ],
-        "base": [
-          "Siam Benzoin",
-          "Madagascar Vanilla Pod",
-          "Dark Sandalwood"
-        ]
+        "top": ["Black Cardamom", "Saffron Thread", "Bitter Orange Peel"],
+        "heart": ["Labdanum Resin", "Smoked Incense", "Turkish Rose"],
+        "base": ["Siam Benzoin", "Madagascar Vanilla Pod", "Dark Sandalwood"]
       },
       "details": {
         "concentration": "32% Extrait de Parfum",
@@ -446,11 +400,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "formal-reserve",
       "collectionLabel": "Formal Reserve",
-      "dressStyles": [
-        "formal",
-        "evening",
-        "office"
-      ],
+      "dressStyles": ["formal", "evening", "office"],
       "olfactoryFamily": "Floral Botanical",
       "shortDescription": "Wild Damask rose petals crushed with pink peppercorn and earthy patchouli stem.",
       "description": "Far from a powdery floral, Rose Sauvage captures the entire briar—thorny green stem, crisp pink pepper, and cool morning petals grounded in pale patchouli.",
@@ -459,16 +409,8 @@
       "minPrice": 110,
       "maxPrice": 215,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 37,
       "inStock": true,
       "isLowStock": false,
@@ -504,21 +446,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Pink Peppercorn",
-          "Crushed Geranium Leaf",
-          "Mandarin"
-        ],
-        "heart": [
-          "Wild Damask Rose",
-          "Peony Stem",
-          "Hibiscus Seed"
-        ],
-        "base": [
-          "White Patchouli",
-          "Ambrette",
-          "Cashmere Wood"
-        ]
+        "top": ["Pink Peppercorn", "Crushed Geranium Leaf", "Mandarin"],
+        "heart": ["Wild Damask Rose", "Peony Stem", "Hibiscus Seed"],
+        "base": ["White Patchouli", "Ambrette", "Cashmere Wood"]
       },
       "details": {
         "concentration": "18% Eau de Parfum",
@@ -627,9 +557,7 @@
       "categoryLabel": "Body Mist",
       "collection": "botanical-casual",
       "collectionLabel": "Botanical Casual",
-      "dressStyles": [
-        "casual"
-      ],
+      "dressStyles": ["casual"],
       "olfactoryFamily": "Green Fruit",
       "shortDescription": "Airy Mediterranean fig milk, green leaf sap, and sheer coconut water.",
       "description": "An alcohol-light hydrating botanical mist designed for generous layering on skin, hair, and linens. Crisp crushed fig leaf softens into creamy green sap.",
@@ -638,14 +566,8 @@
       "minPrice": 42,
       "maxPrice": 64,
       "discountPercent": 19,
-      "availableSizes": [
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["50ml", "100ml"],
+      "inStockSizes": ["50ml", "100ml"],
       "totalStock": 43,
       "inStock": true,
       "isLowStock": false,
@@ -685,20 +607,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Green Fig Leaf",
-          "Italian Lemon Zest"
-        ],
-        "heart": [
-          "Wild Fig Pulp",
-          "White Tea",
-          "Coconut Water"
-        ],
-        "base": [
-          "Blonde Woods",
-          "Soft Cedar",
-          "Tonka Milk"
-        ]
+        "top": ["Green Fig Leaf", "Italian Lemon Zest"],
+        "heart": ["Wild Fig Pulp", "White Tea", "Coconut Water"],
+        "base": ["Blonde Woods", "Soft Cedar", "Tonka Milk"]
       },
       "details": {
         "concentration": "6% Botanical Body Mist",
@@ -799,11 +710,7 @@
       "categoryLabel": "Extrait de Parfum",
       "collection": "evening-noir",
       "collectionLabel": "Evening Noir",
-      "dressStyles": [
-        "formal",
-        "evening",
-        "party"
-      ],
+      "dressStyles": ["formal", "evening", "party"],
       "olfactoryFamily": "Spicy Oud",
       "shortDescription": "Sustainably cultivated heartwood oud softened by cypress needle and black tea.",
       "description": "A sculptural modern oud stripped of harshness. Smoked Assam black tea and silver cypress open the way for deep resinous agarwood and dry leather.",
@@ -812,15 +719,8 @@
       "minPrice": 180,
       "maxPrice": 280,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml"],
       "totalStock": 4,
       "inStock": true,
       "isLowStock": true,
@@ -856,21 +756,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Silver Cypress",
-          "Smoked Black Tea",
-          "Juniper Berry"
-        ],
-        "heart": [
-          "Cultivated Agarwood (Oud)",
-          "Cypriol",
-          "Clove Bud"
-        ],
-        "base": [
-          "Birch Tar",
-          "Atlas Cedar",
-          "Mineral Ambergris"
-        ]
+        "top": ["Silver Cypress", "Smoked Black Tea", "Juniper Berry"],
+        "heart": ["Cultivated Agarwood (Oud)", "Cypriol", "Clove Bud"],
+        "base": ["Birch Tar", "Atlas Cedar", "Mineral Ambergris"]
       },
       "details": {
         "concentration": "30% Extrait de Parfum",
@@ -981,10 +869,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "daywear-minimal",
       "collectionLabel": "Daywear Minimal",
-      "dressStyles": [
-        "casual",
-        "office"
-      ],
+      "dressStyles": ["casual", "office"],
       "olfactoryFamily": "Citrus Aromatic",
       "shortDescription": "Mediterranean sea salt, wild clary sage, and sun-bleached driftwood.",
       "description": "Inspired by coastal cliffs at dusk, Sel de Sauge pairs mineral sea spray with aromatic sagebrush and crisp white grapefruit rind.",
@@ -993,16 +878,8 @@
       "minPrice": 98,
       "maxPrice": 195,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 50,
       "inStock": true,
       "isLowStock": false,
@@ -1038,21 +915,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "White Grapefruit",
-          "Fleur de Sel",
-          "Crushed Rosemary"
-        ],
-        "heart": [
-          "Clary Sage",
-          "Sea Fennel",
-          "Neroli"
-        ],
-        "base": [
-          "Driftwood",
-          "Ambroxan",
-          "White Moss"
-        ]
+        "top": ["White Grapefruit", "Fleur de Sel", "Crushed Rosemary"],
+        "heart": ["Clary Sage", "Sea Fennel", "Neroli"],
+        "base": ["Driftwood", "Ambroxan", "White Moss"]
       },
       "details": {
         "concentration": "18% Eau de Parfum",
@@ -1163,12 +1028,7 @@
       "categoryLabel": "Discovery Set",
       "collection": "daywear-minimal",
       "collectionLabel": "Daywear Minimal",
-      "dressStyles": [
-        "casual",
-        "office",
-        "evening",
-        "formal"
-      ],
+      "dressStyles": ["casual", "office", "evening", "formal"],
       "olfactoryFamily": "Curated Wardrobe",
       "shortDescription": "Five 10ml travel atomizers showcasing Estoria's core botanical compositions.",
       "description": "Experience five signature Estoria fragrances before committing to a full flacon. Includes Nébuleuse, Velours d'Ambre, Rose Sauvage, Sel de Sauge, and Vétiver Fumé in refillable glass vials.",
@@ -1177,12 +1037,8 @@
       "minPrice": 58,
       "maxPrice": 58,
       "discountPercent": 15,
-      "availableSizes": [
-        "10ml"
-      ],
-      "inStockSizes": [
-        "10ml"
-      ],
+      "availableSizes": ["10ml"],
+      "inStockSizes": ["10ml"],
       "totalStock": 30,
       "inStock": true,
       "isLowStock": false,
@@ -1222,13 +1078,7 @@
         }
       ],
       "notes": {
-        "top": [
-          "Bergamot",
-          "Cardamom",
-          "Pink Pepper",
-          "Sea Salt",
-          "Yuzu"
-        ],
+        "top": ["Bergamot", "Cardamom", "Pink Pepper", "Sea Salt", "Yuzu"],
         "heart": [
           "Oakmoss",
           "Labdanum",
@@ -1350,11 +1200,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "formal-reserve",
       "collectionLabel": "Formal Reserve",
-      "dressStyles": [
-        "formal",
-        "office",
-        "evening"
-      ],
+      "dressStyles": ["formal", "office", "evening"],
       "olfactoryFamily": "Woody Moss",
       "shortDescription": "Earthy Haitian vetiver root toasted over charred guaiac wood and yuzu peel.",
       "description": "Sharp Japanese yuzu cuts through dry, smoky vetiver roots and warm nutmeg, creating a tailored woody scent built for crisp tailoring and late-autumn evenings.",
@@ -1363,16 +1209,8 @@
       "minPrice": 112,
       "maxPrice": 218,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 27,
       "inStock": true,
       "isLowStock": false,
@@ -1403,21 +1241,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Japanese Yuzu",
-          "Black Pepper",
-          "Elemi Resin"
-        ],
-        "heart": [
-          "Haitian Vetiver",
-          "Nutmeg",
-          "Cypress Bark"
-        ],
-        "base": [
-          "Smoked Guaiac Wood",
-          "Virginia Cedar",
-          "Oakmoss"
-        ]
+        "top": ["Japanese Yuzu", "Black Pepper", "Elemi Resin"],
+        "heart": ["Haitian Vetiver", "Nutmeg", "Cypress Bark"],
+        "base": ["Smoked Guaiac Wood", "Virginia Cedar", "Oakmoss"]
       },
       "details": {
         "concentration": "20% Eau de Parfum",
@@ -1429,7 +1255,7 @@
         "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Limonene, Eugenol, Linalool."
       },
       "searchKeywords": [
-        "vétiver fumé",
+        "vetiver fume",
         "maison verte",
         "eau-de-parfum",
         "eau de parfum",
@@ -1528,11 +1354,7 @@
       "categoryLabel": "Extrait de Parfum",
       "collection": "formal-reserve",
       "collectionLabel": "Formal Reserve",
-      "dressStyles": [
-        "formal",
-        "office",
-        "evening"
-      ],
+      "dressStyles": ["formal", "office", "evening"],
       "olfactoryFamily": "Floral Botanical",
       "shortDescription": "Aged Florentine orris butter, violet leaf, and luminous white suede.",
       "description": "Macerated for six months using rare Florentine iris rhizomes, Iris Poudré unfolds like cool alabaster marble—buttery, poised, and quietly enveloping.",
@@ -1541,13 +1363,8 @@
       "minPrice": 170,
       "maxPrice": 235,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml"
-      ],
-      "inStockSizes": [
-        "50ml"
-      ],
+      "availableSizes": ["30ml", "50ml"],
+      "inStockSizes": ["50ml"],
       "totalStock": 4,
       "inStock": true,
       "isLowStock": true,
@@ -1587,21 +1404,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Violet Leaf",
-          "Angelica Seed",
-          "White Pear"
-        ],
-        "heart": [
-          "Florentine Orris Butter",
-          "Mimosa Blossom",
-          "Carrot Seed"
-        ],
-        "base": [
-          "White Suede",
-          "Ambrette Musk",
-          "Pale Sandalwood"
-        ]
+        "top": ["Violet Leaf", "Angelica Seed", "White Pear"],
+        "heart": ["Florentine Orris Butter", "Mimosa Blossom", "Carrot Seed"],
+        "base": ["White Suede", "Ambrette Musk", "Pale Sandalwood"]
       },
       "details": {
         "concentration": "28% Extrait de Parfum",
@@ -1613,7 +1418,7 @@
         "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Alpha-Isomethyl Ionone, Linalool."
       },
       "searchKeywords": [
-        "iris poudré",
+        "iris poudre",
         "estoria reserve",
         "extrait",
         "extrait de parfum",
@@ -1705,10 +1510,7 @@
       "categoryLabel": "Body Mist",
       "collection": "botanical-casual",
       "collectionLabel": "Botanical Casual",
-      "dressStyles": [
-        "casual",
-        "party"
-      ],
+      "dressStyles": ["casual", "party"],
       "olfactoryFamily": "Citrus Aromatic",
       "shortDescription": "Sunlit Tunisian orange blossom, petitgrain twig, and golden honeyed neroli.",
       "description": "Captured at peak bloom, Néroli Solaire delivers a bright burst of bitter orange blossom and crushed citrus leaf with a clean sunlit musk veil.",
@@ -1717,14 +1519,8 @@
       "minPrice": 38,
       "maxPrice": 58,
       "discountPercent": 0,
-      "availableSizes": [
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["50ml", "100ml"],
+      "inStockSizes": ["50ml", "100ml"],
       "totalStock": 43,
       "inStock": true,
       "isLowStock": false,
@@ -1760,21 +1556,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Blood Orange",
-          "Petitgrain",
-          "Bergamot Rind"
-        ],
-        "heart": [
-          "Tunisian Neroli",
-          "Orange Blossom Water",
-          "Jasmine Petal"
-        ],
-        "base": [
-          "White Musk",
-          "Blonde Cedar",
-          "Beeswax Accord (Vegan)"
-        ]
+        "top": ["Blood Orange", "Petitgrain", "Bergamot Rind"],
+        "heart": ["Tunisian Neroli", "Orange Blossom Water", "Jasmine Petal"],
+        "base": ["White Musk", "Blonde Cedar", "Beeswax Accord (Vegan)"]
       },
       "details": {
         "concentration": "6% Botanical Body Mist",
@@ -1786,7 +1570,7 @@
         "ingredients": "Aqua (Water), Alcohol Denat., Glycerin, Parfum (Fragrance), Citrus Aurantium Flower Water, Limonene."
       },
       "searchKeywords": [
-        "néroli solaire",
+        "neroli solaire",
         "estoria botanica",
         "body-mist",
         "body mist",
@@ -1877,11 +1661,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "evening-noir",
       "collectionLabel": "Evening Noir",
-      "dressStyles": [
-        "evening",
-        "party",
-        "casual"
-      ],
+      "dressStyles": ["evening", "party", "casual"],
       "olfactoryFamily": "Woody Moss",
       "shortDescription": "Creamy Australian sandalwood, roasted sesame, and smoky papyrus reed.",
       "description": "An addictive, meditative wood fragrance built around velvety sandalwood shavings, nutty toasted sesame, and cool green cardamom.",
@@ -1890,16 +1670,8 @@
       "minPrice": 102,
       "maxPrice": 195,
       "discountPercent": 15,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 28,
       "inStock": true,
       "isLowStock": false,
@@ -1939,21 +1711,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Green Cardamom",
-          "Roasted Sesame",
-          "Pink Pepper"
-        ],
-        "heart": [
-          "Australian Sandalwood",
-          "Papyrus Reed",
-          "Iris"
-        ],
-        "base": [
-          "Creamy Amyris",
-          "Cedarwood",
-          "Warm Skin Musk"
-        ]
+        "top": ["Green Cardamom", "Roasted Sesame", "Pink Pepper"],
+        "heart": ["Australian Sandalwood", "Papyrus Reed", "Iris"],
+        "base": ["Creamy Amyris", "Cedarwood", "Warm Skin Musk"]
       },
       "details": {
         "concentration": "22% Eau de Parfum",
@@ -2064,10 +1824,7 @@
       "categoryLabel": "Extrait de Parfum",
       "collection": "evening-noir",
       "collectionLabel": "Evening Noir",
-      "dressStyles": [
-        "formal",
-        "evening"
-      ],
+      "dressStyles": ["formal", "evening"],
       "olfactoryFamily": "Amber Resin",
       "shortDescription": "Omani silver frankincense, wet slate stone, and cold juniper wood.",
       "description": "A contemplative architectural Extrait contrasting cool mineral stone and crisp pine needles with radiant sacred frankincense tears.",
@@ -2076,11 +1833,7 @@
       "minPrice": 175,
       "maxPrice": 275,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
       "inStockSizes": [],
       "totalStock": 0,
       "inStock": false,
@@ -2117,21 +1870,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Juniper Needle",
-          "Cold Aldehydes",
-          "Black Pepper"
-        ],
-        "heart": [
-          "Omani Silver Frankincense",
-          "Wet Slate Accord",
-          "Myrrh"
-        ],
-        "base": [
-          "Hinoki Wood",
-          "Ambergris Accord",
-          "Dry Cedar"
-        ]
+        "top": ["Juniper Needle", "Cold Aldehydes", "Black Pepper"],
+        "heart": ["Omani Silver Frankincense", "Wet Slate Accord", "Myrrh"],
+        "base": ["Hinoki Wood", "Ambergris Accord", "Dry Cedar"]
       },
       "details": {
         "concentration": "28% Extrait de Parfum",
@@ -2143,7 +1884,7 @@
         "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Boswellia Sacra Resin Oil, Limonene."
       },
       "searchKeywords": [
-        "encens minéral",
+        "encens mineral",
         "maison verte",
         "extrait",
         "extrait de parfum",
@@ -2241,11 +1982,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "daywear-minimal",
       "collectionLabel": "Daywear Minimal",
-      "dressStyles": [
-        "office",
-        "casual",
-        "formal"
-      ],
+      "dressStyles": ["office", "casual", "formal"],
       "olfactoryFamily": "Floral Botanical",
       "shortDescription": "Steeped silver needle white tea, night-blooming jasmine sambac, and steamed rice.",
       "description": "Serene and translucent, Thé Blanc & Jasmin weaves delicate white tea leaves with crisp jasmine buds over a comforting steamed rice and cedar musk base.",
@@ -2254,16 +1991,8 @@
       "minPrice": 90,
       "maxPrice": 168,
       "discountPercent": 20,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 36,
       "inStock": true,
       "isLowStock": false,
@@ -2299,21 +2028,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Silver Needle White Tea",
-          "Mandarin Leaf",
-          "Cardamom Mist"
-        ],
-        "heart": [
-          "Jasmine Sambac",
-          "Steamed Rice Accord",
-          "Magnolia"
-        ],
-        "base": [
-          "White Musk",
-          "Blonde Cedar",
-          "Ambrette"
-        ]
+        "top": ["Silver Needle White Tea", "Mandarin Leaf", "Cardamom Mist"],
+        "heart": ["Jasmine Sambac", "Steamed Rice Accord", "Magnolia"],
+        "base": ["White Musk", "Blonde Cedar", "Ambrette"]
       },
       "details": {
         "concentration": "18% Eau de Parfum",
@@ -2325,7 +2042,7 @@
         "ingredients": "Alcohol Denat., Parfum (Fragrance), Aqua (Water), Linalool, Benzyl Benzoate, Limonene."
       },
       "searchKeywords": [
-        "thé blanc & jasmin",
+        "the blanc & jasmin",
         "estoria",
         "eau-de-parfum",
         "eau de parfum",
@@ -2424,11 +2141,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "evening-noir",
       "collectionLabel": "Evening Noir",
-      "dressStyles": [
-        "party",
-        "evening",
-        "formal"
-      ],
+      "dressStyles": ["party", "evening", "formal"],
       "olfactoryFamily": "Spicy Oud",
       "shortDescription": "Supple botanical suede, crushed black plum, and smoky cade juniper.",
       "description": "A cruelty-free botanical suede accord infused with dark orchard plum, saffron, and resinous juniper wood—bold, tactile, and effortlessly magnetic.",
@@ -2437,16 +2150,8 @@
       "minPrice": 118,
       "maxPrice": 225,
       "discountPercent": 0,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 21,
       "inStock": true,
       "isLowStock": false,
@@ -2482,21 +2187,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Black Plum",
-          "Saffron",
-          "Davana"
-        ],
-        "heart": [
-          "Botanical Suede Accord",
-          "Osmanthus",
-          "Cade Wood"
-        ],
-        "base": [
-          "Patchouli Leaf",
-          "Tonka Bean",
-          "Amber Wood"
-        ]
+        "top": ["Black Plum", "Saffron", "Davana"],
+        "heart": ["Botanical Suede Accord", "Osmanthus", "Cade Wood"],
+        "base": ["Patchouli Leaf", "Tonka Bean", "Amber Wood"]
       },
       "details": {
         "concentration": "22% Eau de Parfum",
@@ -2606,10 +2299,7 @@
       "categoryLabel": "Body Mist",
       "collection": "botanical-casual",
       "collectionLabel": "Botanical Casual",
-      "dressStyles": [
-        "casual",
-        "office"
-      ],
+      "dressStyles": ["casual", "office"],
       "olfactoryFamily": "Woody Moss",
       "shortDescription": "Crisp Atlas cedar shavings, crushed eucalyptus leaf, and cool pine mist.",
       "description": "A grounding daily mist built for clarity and calm. Sparkling eucalyptus and green pine settle swiftly into clean dry cedarwood.",
@@ -2618,14 +2308,8 @@
       "minPrice": 32,
       "maxPrice": 48,
       "discountPercent": 24,
-      "availableSizes": [
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["50ml", "100ml"],
+      "inStockSizes": ["50ml", "100ml"],
       "totalStock": 34,
       "inStock": true,
       "isLowStock": false,
@@ -2661,20 +2345,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Eucalyptus Leaf",
-          "Bergamot",
-          "Green Pine"
-        ],
-        "heart": [
-          "Atlas Cedarwood",
-          "Lavender Spike",
-          "Sage"
-        ],
-        "base": [
-          "White Vetiver",
-          "Clean Musk"
-        ]
+        "top": ["Eucalyptus Leaf", "Bergamot", "Green Pine"],
+        "heart": ["Atlas Cedarwood", "Lavender Spike", "Sage"],
+        "base": ["White Vetiver", "Clean Musk"]
       },
       "details": {
         "concentration": "6% Botanical Body Mist",
@@ -2686,7 +2359,7 @@
         "ingredients": "Aqua (Water), Alcohol Denat., Glycerin, Parfum (Fragrance), Cedrus Atlantica Bark Oil, Limonene."
       },
       "searchKeywords": [
-        "brume de cèdre",
+        "brume de cedre",
         "estoria botanica",
         "body-mist",
         "body mist",
@@ -2776,10 +2449,7 @@
       "categoryLabel": "Body Mist",
       "collection": "botanical-casual",
       "collectionLabel": "Botanical Casual",
-      "dressStyles": [
-        "casual",
-        "party"
-      ],
+      "dressStyles": ["casual", "party"],
       "olfactoryFamily": "Floral Botanical",
       "shortDescription": "Rain-kissed blush peony, crisp lychee skin, and soft pink musk.",
       "description": "Delicate pink peony petals drenched in cool spring rain, brightened with translucent lychee and grounded by sheer cotton musk.",
@@ -2788,14 +2458,8 @@
       "minPrice": 39,
       "maxPrice": 59,
       "discountPercent": 0,
-      "availableSizes": [
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["50ml", "100ml"],
+      "inStockSizes": ["50ml", "100ml"],
       "totalStock": 30,
       "inStock": true,
       "isLowStock": false,
@@ -2831,20 +2495,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Dewy Lychee",
-          "Pink Grapefruit",
-          "Rain Accord"
-        ],
-        "heart": [
-          "Blush Peony",
-          "Rosewater",
-          "Lotus"
-        ],
-        "base": [
-          "Sheer Cotton Musk",
-          "Blonde Woods"
-        ]
+        "top": ["Dewy Lychee", "Pink Grapefruit", "Rain Accord"],
+        "heart": ["Blush Peony", "Rosewater", "Lotus"],
+        "base": ["Sheer Cotton Musk", "Blonde Woods"]
       },
       "details": {
         "concentration": "6% Botanical Body Mist",
@@ -2945,11 +2598,7 @@
       "categoryLabel": "Discovery Set",
       "collection": "evening-noir",
       "collectionLabel": "Evening Noir",
-      "dressStyles": [
-        "evening",
-        "formal",
-        "party"
-      ],
+      "dressStyles": ["evening", "formal", "party"],
       "olfactoryFamily": "Amber Resin",
       "shortDescription": "Three 10ml high-concentration Extraits curated for twilight and formal occasions.",
       "description": "An archival black-ribboned coffret uniting Velours d'Ambre, Oud Botanique, and Iris Poudré in 10ml travel flacons—crafted for evening layering and gifting.",
@@ -2958,12 +2607,8 @@
       "minPrice": 76,
       "maxPrice": 76,
       "discountPercent": 11,
-      "availableSizes": [
-        "10ml"
-      ],
-      "inStockSizes": [
-        "10ml"
-      ],
+      "availableSizes": ["10ml"],
+      "inStockSizes": ["10ml"],
       "totalStock": 3,
       "inStock": true,
       "isLowStock": true,
@@ -3007,21 +2652,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Black Cardamom",
-          "Silver Cypress",
-          "Violet Leaf"
-        ],
-        "heart": [
-          "Labdanum Resin",
-          "Cultivated Oud",
-          "Florentine Orris"
-        ],
-        "base": [
-          "Benzoin",
-          "Atlas Cedar",
-          "White Suede"
-        ]
+        "top": ["Black Cardamom", "Silver Cypress", "Violet Leaf"],
+        "heart": ["Labdanum Resin", "Cultivated Oud", "Florentine Orris"],
+        "base": ["Benzoin", "Atlas Cedar", "White Suede"]
       },
       "details": {
         "concentration": "3 × 10ml (28–32% Extrait)",
@@ -3118,10 +2751,7 @@
       "categoryLabel": "Eau de Parfum",
       "collection": "botanical-casual",
       "collectionLabel": "Botanical Casual",
-      "dressStyles": [
-        "casual",
-        "office"
-      ],
+      "dressStyles": ["casual", "office"],
       "olfactoryFamily": "Citrus Aromatic",
       "shortDescription": "Sparkling green bergamot peel, crushed basil stem, and crisp white vetiver.",
       "description": "Harvested early in the season for maximum verdant zest, Bergamote Verte balances juicy citrus oil with aromatic garden basil and sheer woody musk.",
@@ -3130,16 +2760,8 @@
       "minPrice": 85,
       "maxPrice": 165,
       "discountPercent": 15,
-      "availableSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
-      "inStockSizes": [
-        "30ml",
-        "50ml",
-        "100ml"
-      ],
+      "availableSizes": ["30ml", "50ml", "100ml"],
+      "inStockSizes": ["30ml", "50ml", "100ml"],
       "totalStock": 35,
       "inStock": true,
       "isLowStock": false,
@@ -3175,21 +2797,9 @@
         }
       ],
       "notes": {
-        "top": [
-          "Green Bergamot",
-          "Crushed Basil",
-          "Bitter Lemon"
-        ],
-        "heart": [
-          "Neroli Bud",
-          "Green Tea",
-          "Petitgrain"
-        ],
-        "base": [
-          "White Vetiver",
-          "Clean Cedar",
-          "Ambrette"
-        ]
+        "top": ["Green Bergamot", "Crushed Basil", "Bitter Lemon"],
+        "heart": ["Neroli Bud", "Green Tea", "Petitgrain"],
+        "base": ["White Vetiver", "Clean Cedar", "Ambrette"]
       },
       "details": {
         "concentration": "18% Eau de Parfum",
