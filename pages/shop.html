@@ -36,129 +36,19 @@
               placeholder="search for perfume"
               class="block w-full py-2 px-4 outline-0 focus:inset-ring-7 focus:inset-ring-primary/50"
             />
-            <button class="text-outline/50 cursor-pointer">close</button>
+            <button
+              type="button"
+              class="text-outline/50 cursor-pointer"
+              id="close-btn"
+            >
+              close
+            </button>
           </form>
 
           <section class="pt-6 gap-8 grid grid-cols-2 max-md:grid-cols-1">
-            <div id="recent-searches" class="w-full">
-              <div class="flex justify-between items-center mb-4">
-                <p class="text-xs text-paragraph font-medium">
-                  RECENT SEARCHES
-                </p>
-                <button class="text-outline underline text-xs font-medium">
-                  CLEAR
-                </button>
-              </div>
-              <ul class="flex items-center gap-2 flex-wrap">
-                <li
-                  class="border border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
-                >
-                  <button class="py-1 px-4 cursor-pointer">OUD</button>
-                </li>
-                <li
-                  class="border border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
-                >
-                  <button class="py-1 px-4 cursor-pointer">BERGAMOT</button>
-                </li>
-                <li
-                  class="border border-outline text-xs text-outline font-medium hover:bg-outline hover:text-surface-container-low transition-all"
-                >
-                  <button class="py-1 px-4 cursor-pointer">50ML</button>
-                </li>
-              </ul>
-            </div>
+            <div id="recent-searches" class="w-full"></div>
 
-            <div id="search-results" class="w-full">
-              <p class="text-xs font-medium text-paragraph mb-2">
-                MATCHING COMPOSITIONS (3)
-              </p>
-              <ul class="border-t border-r border-l border-outline">
-                <li class="border-b border-outline">
-                  <article>
-                    <a
-                      href="#"
-                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
-                    >
-                      <div class="flex items-center gap-3">
-                        <figure>
-                          <img
-                            src="../assets/oud-image.png"
-                            alt="perfume image"
-                          />
-                        </figure>
-                        <div>
-                          <p class="text-xs font-medium text-outline mb-1">
-                            OUD VELOURS NOIR
-                          </p>
-                          <p class="text-xs text-paragraph">
-                            50ml • Extrait de Parfum
-                          </p>
-                        </div>
-                      </div>
-                      <div>
-                        <p class="text-sm font-semibold text-outline">$200</p>
-                      </div>
-                    </a>
-                  </article>
-                </li>
-                <li class="border-b border-outline">
-                  <article>
-                    <a
-                      href="#"
-                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
-                    >
-                      <div class="flex items-center gap-3">
-                        <figure>
-                          <img
-                            src="../assets/cedre-image.png"
-                            alt="perfume image"
-                          />
-                        </figure>
-                        <div>
-                          <p class="text-xs font-medium text-outline mb-1">
-                            CÈDRE NOIR RESERVE
-                          </p>
-                          <p class="text-xs text-paragraph">
-                            50ml • Eau de Parfum
-                          </p>
-                        </div>
-                      </div>
-                      <div>
-                        <p class="text-sm font-semibold text-outline">$220</p>
-                      </div>
-                    </a>
-                  </article>
-                </li>
-                <li class="border-b border-outline">
-                  <article>
-                    <a
-                      href="#"
-                      class="flex items-center justify-between hover:bg-surface-container-low p-2 transition-all"
-                    >
-                      <div class="flex items-center gap-3">
-                        <figure>
-                          <img
-                            src="../assets/sylva-image.png"
-                            alt="perfume image"
-                          />
-                        </figure>
-                        <div>
-                          <p class="text-xs font-medium text-outline mb-1">
-                            SYLVA MOSS EXTRAIT
-                          </p>
-                          <p class="text-xs text-paragraph">
-                            50ml • Extrait de Parfum
-                          </p>
-                        </div>
-                      </div>
-                      <div>
-                        <p class="text-sm font-semibold text-outline">$210</p>
-                      </div>
-                    </a>
-                  </article>
-                </li>
-              </ul>
-            </div>
+            <div id="search-results" class="w-full"></div>
           </section>
         </div>
       </section>
@@ -561,5 +451,6 @@
     </main>
 
     <script type="module" src="../scripts/shop/scripts.js"></script>
+    <script type="module" src="../scripts/search.js"></script>
   </body>
 </html>
