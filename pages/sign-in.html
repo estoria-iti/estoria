@@ -24,12 +24,12 @@
                          </p>
                     </header>
 
-                    <form class="flex flex-1 flex-col justify-between">
+                    <form class="flex flex-1 flex-col justify-between" data-sign-in-form>
                          <div>
                               <label for="email"
                                    class="mb-1.5 block text-[0.75rem] font-medium uppercase tracking-[0.04em]">Email
                                    address</label>
-                              <input id="email" name="email" type="email"
+                              <input id="email" name="email" type="email" maxlength="254" autocomplete="email"
                                    placeholder="claire.morel@atelier.com" required
                                    class="w-full border-0 border-b border-outline-variant bg-transparent px-0 py-1.5 text-[0.9375rem] placeholder:text-paragraph focus:border-outline focus:outline-none" />
                          </div>
@@ -38,7 +38,7 @@
                               <label for="password"
                                    class="mb-1.5 block text-[0.75rem] font-medium uppercase tracking-[0.04em]">Password</label>
                               <div class="flex items-center border-b border-outline-variant">
-                                   <input id="password" name="password" type="password"
+                                   <input id="password" name="password" type="password" maxlength="128" autocomplete="current-password"
                                         placeholder="Enter your password" required
                                         class="w-full border-0 bg-transparent px-0 py-1.5 text-[0.9375rem] placeholder:text-paragraph focus:outline-none" />
                                    <span class="shrink-0" >
@@ -60,6 +60,8 @@
                               </label>
                               <a href="#" class="text-outline underline underline-offset-2">Forgot password?</a>
                          </div>
+
+                         <p data-auth-status role="status" aria-live="polite" class="text-sm"></p>
 
                          <button type="submit"
                               class="w-full bg-primary py-4 text-[0.75rem] font-medium uppercase leading-[1.5] tracking-[0.08em] text-surface-container-low transition-colors hover:bg-botanical-olive-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
@@ -95,6 +97,7 @@
                </div>
           </section>
      </main>
+     <script src="../scripts/auth/auth.js"></script>
 </body>
 
 </html>
