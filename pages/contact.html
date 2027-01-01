@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact us | Estoria</title>
+    <link rel="stylesheet" href="../styles/tailwind-output.css" />
+  </head>
+  <body class="bg-surface text-outline">
+    <!-- header -->
+
+    <main
+      class="mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 py-8 md:px-10"
+    >
+      <header class="flex flex-col gap-2 border-b border-outline pb-6">
+        <h1 class="text-4xl font-medium tracking-tight uppercase md:text-6xl">
+          Contact us
+        </h1>
+        <p class="text-sm text-paragraph">
+          Questions about an order or a scent? Write to us.
+        </p>
+      </header>
+      <form
+        class="flex flex-col gap-6 border border-outline bg-surface-container-low p-6"
+      >
+        <label class="flex flex-col gap-1">
+          <span class="text-xs font-medium tracking-wider uppercase"
+            >Full name</span
+          >
+          <input
+            type="text"
+            name="name"
+            placeholder="Your name"
+            required
+            class="w-full border-b border-outline py-2 text-sm outline-0 focus:border-b-2 focus:border-primary"
+          />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-xs font-medium tracking-wider uppercase"
+            >Email address</span
+          >
+          <input
+            type="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+            class="w-full border-b border-outline py-2 text-sm outline-0 focus:border-b-2 focus:border-primary"
+          />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-xs font-medium tracking-wider uppercase"
+            >Message</span
+          >
+          <textarea
+            name="message"
+            rows="4"
+            placeholder="How can we help?"
+            required
+            class="w-full border-b border-outline py-2 text-sm outline-0 focus:border-b-2 focus:border-primary"
+          ></textarea>
+        </label>
+        <button
+          type="submit"
+          class="cursor-pointer self-start border border-outline bg-surface px-6 py-4 text-xs font-medium tracking-wider uppercase transition-all hover:bg-outline hover:text-surface-container-low"
+        >
+          Send message
+        </button>
+        <p role="status" class="text-sm text-secondary"></p>
+      </form>
+      <script>
+        // need to change later == = = testing some shi
+        document.querySelector("form").addEventListener("submit", (event) => {
+          event.preventDefault();
+          event.target.querySelector('[role="status"]').textContent =
+            "Message not sent: this form is not connected yet.";
+        });
+      </script>
+    </main>
+
+    <!-- footer -->
+  </body>
+</html>
