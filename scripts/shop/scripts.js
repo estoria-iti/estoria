@@ -1,16 +1,20 @@
 import fetchProducts from '../scripts.js';
-import renderProducts from './renderProducts.js';
+import renderProducts, { renderActiveFilters } from './renderProducts.js';
 import { validateMinPrice, validateMaxPrice } from './priceFilter.js';
 
 const minPriceRangeInput = document.querySelector('#min-range');
 const maxPriceRangeInput = document.querySelector('#max-range');
 const minPriceInput = document.querySelector('#min-price-input');
 const maxPriceInput = document.querySelector('#max-price-input');
-const inputStyles = document.querySelectorAll('#styles');
+const inputStyles = document.querySelectorAll('#styles input');
 const sizeButtons = document.querySelectorAll('#size button');
 const categoryInputs = document.querySelectorAll('#category input');
+const categoryNav = document.querySelector('#category-nav');
+const navButtons = categoryNav.querySelectorAll('button');
+const sortSelect = document.querySelector('#options');
 
 let fetchedData = null;
+const activeFilters = [];
 
 const filterState = {
   categories: new Set(),
@@ -18,6 +22,7 @@ const filterState = {
   styles: new Set(),
   minPrice: +minPriceInput.value,
   maxPrice: +maxPriceInput.value,
+  sortBy: sortSelect.value,
 };
 
 const applyFilters = () => {
@@ -47,31 +52,44 @@ const applyFilters = () => {
     return matchesCategory && matchesSize && matchesPrice && matchesOccasions;
   });
 
-  renderProducts(filteredProducts);
+  const sortedProducts = sortProducts(filteredProducts, filterState.sortBy);
+
+  syncNavWithCategoryState();
+  renderActiveFilters(activeFilters);
+  renderProducts(sortedProducts);
 };
 
 const fetchProductsHandler = async () => {
   fetchedData = await fetchProducts();
-  console.log(fetchedData.products);
   applyFilters();
 };
 
 const filterProductsByCategory = (input) => {
   if (input.checked) {
     filterState.categories.add(input.value);
+    activeFilters.push({ value: input.value, input });
   } else {
     filterState.categories.delete(input.value);
+    const filterIndex = activeFilters.findIndex(
+      (item) => item.value === input.value,
+    );
+    if (filterIndex !== -1) activeFilters.splice(filterIndex, 1);
   }
   applyFilters();
 };
 
-const filterBySizeHandler = (size) => {
-  const normalizedSize = size.trim().toLowerCase();
+const filterBySizeHandler = (button) => {
+  const normalizedSize = button.innerText.trim().toLowerCase();
 
   if (filterState.sizes.has(normalizedSize)) {
     filterState.sizes.delete(normalizedSize);
+    const filterIndex = activeFilters.findIndex(
+      (item) => item.value === normalizedSize,
+    );
+    if (filterIndex !== -1) activeFilters.splice(filterIndex, 1);
   } else {
     filterState.sizes.add(normalizedSize);
+    activeFilters.push({ input: button, value: normalizedSize });
   }
 
   applyFilters();
@@ -86,11 +104,74 @@ const updatePriceFilter = () => {
 const filterStylesHandler = (input) => {
   if (input.checked) {
     filterState.styles.add(input.value);
+    activeFilters.push({ value: input.value, input });
   } else {
     filterState.styles.delete(input.value);
+    const filterIndex = activeFilters.findIndex(
+      (item) => item.value === input.value,
+    );
+    if (filterIndex !== -1) activeFilters.splice(filterIndex, 1);
   }
 
   applyFilters();
+};
+
+const setActiveNavButton = (activeBtn) => {
+  navButtons.forEach((btn) => {
+    btn.classList.remove('text-outline', 'border-b', 'border-outline');
+    btn.classList.add('text-paragraph', 'hover:text-outline');
+  });
+
+  if (activeBtn) {
+    activeBtn.classList.remove('text-paragraph', 'hover:text-outline');
+    activeBtn.classList.add('text-outline', 'border-b', 'border-outline');
+  }
+};
+
+const syncNavWithCategoryState = () => {
+  if (filterState.categories.size === 0) {
+    setActiveNavButton(categoryNav.querySelector('[data-category="all"]'));
+  } else if (filterState.categories.size === 1) {
+    const [onlyCategory] = filterState.categories;
+    const matchingBtn = [...navButtons].find(
+      (btn) =>
+        btn.dataset.category.toLowerCase() === onlyCategory.toLowerCase(),
+    );
+    setActiveNavButton(matchingBtn);
+  } else {
+    setActiveNavButton(null);
+  }
+};
+
+const sortProducts = (products, sortBy) => {
+  const sorted = [...products];
+
+  switch (sortBy) {
+    case 'best-selling':
+      return sorted.sort((a, b) => (b.salesCount ?? 0) - (a.salesCount ?? 0));
+
+    case 'highest-rated':
+      return sorted.sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0));
+
+    case 'biggest-discount':
+      return sorted.sort((a, b) => {
+        const discountA = a.originalPrice
+          ? (a.originalPrice - a.price) / a.originalPrice
+          : (a.discount ?? 0);
+        const discountB = b.originalPrice
+          ? (b.originalPrice - b.price) / b.originalPrice
+          : (b.discount ?? 0);
+        return discountB - discountA;
+      });
+
+    case 'newest-arrival':
+      return sorted.sort(
+        (a, b) => new Date(b.createdAt ?? 0) - new Date(a.createdAt ?? 0),
+      );
+
+    default:
+      return sorted;
+  }
 };
 
 categoryInputs.forEach((input) => {
@@ -127,14 +208,40 @@ sizeButtons.forEach((button) => {
   button.addEventListener('click', (e) => {
     button.classList.toggle('bg-primary');
     button.classList.toggle('text-surface-container-low');
-    filterBySizeHandler(button.innerText);
+    filterBySizeHandler(button);
   });
 });
 
 inputStyles.forEach((input) => {
   input.addEventListener('click', (e) => {
-    filterStylesHandler(e.target);
+    filterStylesHandler(input);
   });
+});
+
+sortSelect.addEventListener('change', (e) => {
+  filterState.sortBy = e.target.value;
+  applyFilters();
+});
+
+categoryNav.addEventListener('click', (e) => {
+  const clickedButton = e.target.closest('button');
+  if (!clickedButton) return;
+
+  const targetCategory = clickedButton.dataset.category.toLowerCase();
+
+  const targetInput = [...categoryInputs].find(
+    (input) => input.value.toLowerCase() === targetCategory,
+  );
+
+  categoryInputs.forEach((input) => {
+    if (input.checked && input !== targetInput) {
+      input.click();
+    }
+  });
+
+  if (targetInput && !targetInput.checked) {
+    targetInput.click();
+  }
 });
 
 fetchProductsHandler();
