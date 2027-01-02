@@ -1,8 +1,10 @@
 const productsList = document.querySelector('#products-list');
+import addToCart from '../cart/add-to-cart.js';
 const activeFiltersContainer = document.querySelector(
   '#active-filters-wrapper',
 );
 const paginationList = document.querySelector('#pagination-list');
+export const productAddToCartButtons = [];
 
 const ITEMS_PER_PAGE = 6;
 let paginatedProducts = [];
@@ -85,6 +87,7 @@ const renderPage = (pageIndex) => {
           <div class="mt-6 flex items-center border-t">
             <button
               class="cursor-pointer py-4 w-full hover:bg-outline hover:text-surface-container-low transition-all"
+              data-product="${product.id}"
             >
               ADD TO CART
             </button>
@@ -99,6 +102,16 @@ const renderPage = (pageIndex) => {
     `;
     })
     .join('');
+
+  const addToCartButtons = productsList.querySelectorAll(
+    'button[data-product]',
+  );
+
+  addToCartButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      addToCart(pageProducts, button.dataset.product);
+    });
+  });
 };
 
 paginationList.addEventListener('click', (e) => {

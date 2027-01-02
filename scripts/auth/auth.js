@@ -1,8 +1,8 @@
-const databaseKey = "estoria";
-const sessionKey = "estoria.session";
+const databaseKey = 'estoria';
+const sessionKey = 'estoria.session';
 const passwordIterations = 600000;
 
-// Read the saved Estoria data without replacing the existing users.
+// Read the saved Estoria data wihttps://www.gravatar.com/avatar/8a6d314feeca19ab7b7b212d35b07741?s=64&d=robohashthout replacing the existing users.
 function getDatabase() {
   const savedData = localStorage.getItem(databaseKey);
 
@@ -14,11 +14,11 @@ function getDatabase() {
   try {
     database = JSON.parse(savedData);
   } catch {
-    throw new Error("Saved account data is invalid.");
+    throw new Error('Saved account data is invalid.');
   }
 
-  if (!database || typeof database !== "object") {
-    throw new Error("Saved account data has an unexpected format.");
+  if (!database || typeof database !== 'object') {
+    throw new Error('Saved account data has an unexpected format.');
   }
 
   if (!Array.isArray(database.users)) {
@@ -26,8 +26,8 @@ function getDatabase() {
   }
 
   for (let i = 0; i < database.users.length; i++) {
-    if (!database.users[i] || typeof database.users[i] !== "object") {
-      throw new Error("Saved account data has an unexpected format.");
+    if (!database.users[i] || typeof database.users[i] !== 'object') {
+      throw new Error('Saved account data has an unexpected format.');
     }
   }
 
@@ -43,7 +43,7 @@ function normalizeEmail(email) {
 }
 
 function showMessage(form, message) {
-  form.querySelector("[data-auth-status]").textContent = message;
+  form.querySelector('[data-auth-status]').textContent = message;
 }
 
 function makeUniqueId(users) {
@@ -66,10 +66,10 @@ function makeUniqueId(users) {
 }
 
 function bytesToHex(bytes) {
-  let hex = "";
+  let hex = '';
 
   for (let i = 0; i < bytes.length; i++) {
-    hex += bytes[i].toString(16).padStart(2, "0");
+    hex += bytes[i].toString(16).padStart(2, '0');
   }
 
   return hex;
@@ -88,21 +88,21 @@ function hexToBytes(hex) {
 // PBKDF2 makes the saved password value harder to use if the data is copied.
 async function hashPassword(password, salt) {
   if (!window.crypto || !window.crypto.subtle) {
-    throw new Error("Please open the site using HTTPS or localhost.");
+    throw new Error('Please open the site using HTTPS or localhost.');
   }
 
   const passwordBytes = new TextEncoder().encode(password);
   const key = await window.crypto.subtle.importKey(
-    "raw",
+    'raw',
     passwordBytes,
-    "PBKDF2",
+    'PBKDF2',
     false,
-    ["deriveBits"],
+    ['deriveBits'],
   );
   const hashBytes = await window.crypto.subtle.deriveBits(
     {
-      name: "PBKDF2",
-      hash: "SHA-256",
+      name: 'PBKDF2',
+      hash: 'SHA-256',
       salt: hexToBytes(salt),
       iterations: passwordIterations,
     },
@@ -139,40 +139,47 @@ function findUserByEmail(users, email) {
   return null;
 }
 
-const signUpForm = document.querySelector("[data-sign-up-form]");
-const signInForm = document.querySelector("[data-sign-in-form]");
+const signUpForm = document.querySelector('[data-sign-up-form]');
+const signInForm = document.querySelector('[data-sign-in-form]');
 
 if (signUpForm) {
-  signUpForm.addEventListener("submit", async function (event) {
+  signUpForm.addEventListener('submit', async function (event) {
     event.preventDefault();
 
     if (!signUpForm.reportValidity()) {
       return;
     }
 
-    const firstName = signUpForm.elements["first-name"].value.trim();
-    const lastName = signUpForm.elements["last-name"].value.trim();
+    const firstName = signUpForm.elements['first-name'].value.trim();
+    const lastName = signUpForm.elements['last-name'].value.trim();
     const email = normalizeEmail(signUpForm.elements.email.value);
     const password = signUpForm.elements.password.value;
-    const confirmPassword = signUpForm.elements["confirm-password"].value;
+    const confirmPassword = signUpForm.elements['confirm-password'].value;
 
-    if (firstName === "" || lastName === "") {
-      showMessage(signUpForm, "Please enter your first and last name.");
+    if (firstName === '' || lastName === '') {
+      showMessage(signUpForm, 'Please enter your first and last name.');
       return;
     }
 
     if (password.length < 8 || password.length > 128) {
-      showMessage(signUpForm, "Password must be between 8 and 128 characters.");
+      showMessage(signUpForm, 'Password must be between 8 and 128 characters.');
       return;
     }
 
-    if (!/[a-z]/.test(password) || !/[A-Z]/.test(password) || !/[0-9]/.test(password)) {
-      showMessage(signUpForm, "Use a lowercase letter, an uppercase letter, and a number.");
+    if (
+      !/[a-z]/.test(password) ||
+      !/[A-Z]/.test(password) ||
+      !/[0-9]/.test(password)
+    ) {
+      showMessage(
+        signUpForm,
+        'Use a lowercase letter, an uppercase letter, and a number.',
+      );
       return;
     }
 
     if (password !== confirmPassword) {
-      showMessage(signUpForm, "Passwords do not match.");
+      showMessage(signUpForm, 'Passwords do not match.');
       return;
     }
 
@@ -180,7 +187,7 @@ if (signUpForm) {
       const database = getDatabase();
 
       if (findUserByEmail(database.users, email)) {
-        showMessage(signUpForm, "An account with this email already exists.");
+        showMessage(signUpForm, 'An account with this email already exists.');
         return;
       }
 
@@ -192,7 +199,7 @@ if (signUpForm) {
         lastName: lastName,
         email: email,
         password: {
-          algorithm: "PBKDF2-SHA-256",
+          algorithm: 'PBKDF2-SHA-256',
           iterations: passwordIterations,
           salt: salt,
           hash: passwordHash,
@@ -204,7 +211,7 @@ if (signUpForm) {
       database.users.push(newUser);
       saveDatabase(database);
       startSession(newUser.id, true);
-      window.location.href = "./profile.html";
+      window.location.href = './profile.html';
     } catch (error) {
       showMessage(signUpForm, error.message);
     }
@@ -212,7 +219,7 @@ if (signUpForm) {
 }
 
 if (signInForm) {
-  signInForm.addEventListener("submit", async function (event) {
+  signInForm.addEventListener('submit', async function (event) {
     event.preventDefault();
 
     if (!signInForm.reportValidity()) {
@@ -226,28 +233,33 @@ if (signInForm) {
       const database = getDatabase();
       const user = findUserByEmail(database.users, email);
 
-      if (!user || !user.password || !user.password.salt || !user.password.hash) {
-        showMessage(signInForm, "Email or password is incorrect.");
+      if (
+        !user ||
+        !user.password ||
+        !user.password.salt ||
+        !user.password.hash
+      ) {
+        showMessage(signInForm, 'Email or password is incorrect.');
         return;
       }
 
       const passwordHash = await hashPassword(password, user.password.salt);
 
       if (passwordHash !== user.password.hash) {
-        showMessage(signInForm, "Email or password is incorrect.");
+        showMessage(signInForm, 'Email or password is incorrect.');
         return;
       }
 
-      const rememberMe = signInForm.elements["remember-me"].checked;
+      const rememberMe = signInForm.elements['remember-me'].checked;
       startSession(user.id, rememberMe);
-      window.location.href = "./profile.html";
+      window.location.href = './profile.html';
     } catch (error) {
       showMessage(signInForm, error.message);
     }
   });
 }
 
-const accountName = document.querySelector("[data-account-name]");
+const accountName = document.querySelector('[data-account-name]');
 if (accountName) {
   let sessionUserId = localStorage.getItem(sessionKey);
 
@@ -268,24 +280,25 @@ if (accountName) {
       }
 
       if (currentUser) {
-        accountName.textContent = "Hello, " + currentUser.firstName;
-        document.querySelector("[data-account-email]").textContent = currentUser.email;
+        accountName.textContent = 'Hello, ' + currentUser.firstName;
+        document.querySelector('[data-account-email]').textContent =
+          currentUser.email;
       } else {
-        window.location.href = "./sign-in.html";
+        window.location.href = './sign-in.html';
       }
     } catch {
-      window.location.href = "./sign-in.html";
+      window.location.href = './sign-in.html';
     }
   } else {
-    window.location.href = "./sign-in.html";
+    window.location.href = './sign-in.html';
   }
 }
 
-const signOutButton = document.querySelector("[data-sign-out]");
+const signOutButton = document.querySelector('[data-sign-out]');
 if (signOutButton) {
-  signOutButton.addEventListener("click", function () {
+  signOutButton.addEventListener('click', function () {
     localStorage.removeItem(sessionKey);
     sessionStorage.removeItem(sessionKey);
-    window.location.href = "./sign-in.html";
+    window.location.href = './sign-in.html';
   });
 }
