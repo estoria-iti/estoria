@@ -1,7 +1,5 @@
-import addToCart from '../cart/add-to-cart.js';
-import addProductToSession from '../add-product-to-session.js';
-
 const productsList = document.querySelector('#products-list');
+import addToCart from '../cart/add-to-cart.js';
 const activeFiltersContainer = document.querySelector(
   '#active-filters-wrapper',
 );
@@ -94,9 +92,7 @@ const renderPage = (pageIndex) => {
               ADD TO CART
             </button>
             <button
-              class="py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all text-center"
-              href="/pages/product-details.html"
-              data-product-navigation="${product.id}"
+              class="cursor-pointer py-4 w-13.75 border-l hover:bg-outline hover:text-surface-container-low transition-all"
             >
               →
             </button>
@@ -110,15 +106,6 @@ const renderPage = (pageIndex) => {
   const addToCartButtons = productsList.querySelectorAll(
     'button[data-product]',
   );
-  const goToProductsPageButtons = productsList.querySelectorAll(
-    'button[data-product-navigation]',
-  );
-
-  goToProductsPageButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      addProductToSession(button.dataset.productNavigation);
-    });
-  });
 
   addToCartButtons.forEach((button) => {
     button.addEventListener('click', () => {
