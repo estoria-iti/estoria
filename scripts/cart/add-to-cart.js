@@ -1,18 +1,10 @@
+import getCart from './get-cart.js';
+
 export default function (pageProducts, productId) {
   const product = pageProducts.find((product) => product.id === productId);
   if (!product) throw new Error('Product not found');
 
-  const user = JSON.parse(localStorage.getItem('user'));
-
-  let cart;
-  if (user) {
-    cart = user.cart;
-  } else {
-    cart = JSON.parse(localStorage.getItem('guest-cart')) || {
-      cartItems: [],
-      totalPrice: 0,
-    };
-  }
+  const { cart, user } = getCart();
 
   const cartItem = { ...product };
 
