@@ -16,19 +16,55 @@
 
         <div
             class="announcement-bar grid items-center bg-primary border-b border-outline px-10 py-2 text-surface font-sans font-medium text-xs/[14px] max-md:px-6 max-sm:px-4"
+            role="region"
+            aria-label="Announcement"
         >
             <p
-                class="announcement-message col-start-2 min-w-0 text-center max-sm:text-left"
+                class="announcement-message min-w-0 text-center max-sm:text-left"
             >
                 <span class="announcement-marquee-track">
-                    <span class="announcement-marquee-item"
-                        >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15 FOR
-                        15% OFF</span
-                    >
-                    <span class="announcement-marquee-item" aria-hidden="true"
-                        >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15 FOR
-                        15% OFF</span
-                    >
+                    <span class="announcement-marquee-group">
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span
+                            class="announcement-marquee-item"
+                            aria-hidden="true"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span
+                            class="announcement-marquee-item"
+                            aria-hidden="true"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span
+                            class="announcement-marquee-item"
+                            aria-hidden="true"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                    </span>
+                    <span class="announcement-marquee-group" aria-hidden="true">
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                    </span>
                 </span>
             </p>
             <button
@@ -413,7 +449,7 @@
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans text-md font-semibold text-outline text-center pb-1"
+                                    class="font-sans font-semibold text-outline text-center pb-1"
                                 >
                                     <data value="185">$185</data>
                                 </p>
@@ -470,7 +506,7 @@
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans text-md font-semibold text-outline text-center pb-1"
+                                    class="font-sans font-semibold text-outline text-center pb-1"
                                 >
                                     <data value="210">$210</data>
                                 </p>
@@ -527,7 +563,7 @@
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans text-md font-semibold text-outline text-center pb-1"
+                                    class="font-sans font-semibold text-outline text-center pb-1"
                                 >
                                     <data value="165">$165</data>
                                 </p>
@@ -621,7 +657,7 @@
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans text-md font-semibold text-outline text-center pb-1"
+                                    class="font-sans font-semibold text-outline text-center pb-1"
                                 >
                                     <data value="220">$220</data>
                                 </p>
@@ -678,7 +714,7 @@
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans text-md font-semibold text-outline text-center pb-1"
+                                    class="font-sans font-semibold text-outline text-center pb-1"
                                 >
                                     <data value="195">$195</data>
                                 </p>
@@ -735,7 +771,7 @@
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans text-md font-semibold text-outline text-center pb-1"
+                                    class="font-sans font-semibold text-outline text-center pb-1"
                                 >
                                     <data value="165">$165</data>
                                 </p>
@@ -1126,7 +1162,9 @@
                     >
                         SUBSCRIBE
                     </h2>
-                    <form class="flex items-center border-b border-outline">
+                    <form
+                        class="flex items-center border-b-2 border-outline-variant"
+                    >
                         <label for="footer-email" class="sr-only"
                             >Email address</label
                         >
