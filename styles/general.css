@@ -94,10 +94,10 @@
     outline-offset: 3px;
 }
 
-.home-page #footer-email:focus-visible {
+#footer-email:focus-visible {
     outline: none;
 }
 
-.home-page form:has(#footer-email:focus-visible) {
+form:has(#footer-email:focus-visible) {
     border-color: var(--color-outline);
 }
