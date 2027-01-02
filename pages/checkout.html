@@ -8,35 +8,87 @@
         <link rel="stylesheet" href="../styles/general.css" />
     </head>
     <body class="bg-surface">
-        <header class="border-b">
-            <div
-                class="grid grid-cols-[1fr_auto_1fr] items-center bg-primary border-b border-outline px-10 py-2 text-surface font-sans font-medium text-xs/[14px] max-md:px-6 max-sm:flex max-sm:justify-between max-sm:gap-3 max-sm:px-4"
-            >
-                <p class="col-start-2 min-w-0 text-center max-sm:text-left">
-                    COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15 FOR 15%
-                    OFF
-                </p>
-                <button
-                    type="button"
-                    aria-label="Dismiss announcement"
-                    class="col-start-3 grid size-8 -my-2 place-items-center justify-self-end hover:cursor-pointer hover:bg-surface/10 max-sm:my-0 max-sm:size-11"
-                >
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        aria-hidden="true"
-                    >
-                        <path d="M6 6l12 12M18 6 6 18" />
-                    </svg>
-                </button>
-            </div>
+        <a
+            href="#main-content"
+            class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-surface"
+            >Skip to main content</a
+        >
 
+        <div
+            class="announcement-bar grid items-center bg-primary border-b border-outline px-10 py-2 text-surface font-sans font-medium text-xs/[14px] max-md:px-6 max-sm:px-4"
+            role="region"
+            aria-label="Announcement"
+        >
+            <p
+                class="announcement-message min-w-0 text-center max-sm:text-left"
+            >
+                <span class="announcement-marquee-track">
+                    <span class="announcement-marquee-group">
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span
+                            class="announcement-marquee-item"
+                            aria-hidden="true"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span
+                            class="announcement-marquee-item"
+                            aria-hidden="true"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span
+                            class="announcement-marquee-item"
+                            aria-hidden="true"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                    </span>
+                    <span class="announcement-marquee-group" aria-hidden="true">
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                        <span class="announcement-marquee-item"
+                            >COMPLIMENTARY SHIPPING OVER $120 • USE CODE SCENT15
+                            FOR 15% OFF</span
+                        >
+                    </span>
+                </span>
+            </p>
+            <button
+                type="button"
+                aria-label="Dismiss announcement"
+                class="col-start-3 grid size-8 -my-2 place-items-center justify-self-end hover:cursor-pointer hover:bg-surface/10 max-sm:my-0 max-sm:size-11"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path d="M6 6l12 12M18 6 6 18" />
+                </svg>
+            </button>
+        </div>
+
+        <header class="site-header border-b">
             <div
                 id="main-nav"
                 class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-10 py-4 max-lg:px-8 max-md:px-6 max-sm:px-4"
@@ -57,11 +109,8 @@
                         <li>
                             <a
                                 href="../index.html"
-                                aria-current="page"
                                 class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-outline hover:text-primary min-[400px]:max-lg:min-h-11 max-lg:px-1"
-                                ><span class="border-b-2 border-outline"
-                                    >HOME</span
-                                ></a
+                                >HOME</a
                             >
                         </li>
                         <li>
@@ -73,21 +122,21 @@
                         </li>
                         <li>
                             <a
-                                href="#"
+                                href="../index.html#collections-section"
                                 class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >COLLECTIONS</a
                             >
                         </li>
                         <li>
                             <a
-                                href="#"
+                                href="./about.html"
                                 class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >ABOUT</a
                             >
                         </li>
                         <li>
                             <a
-                                href="#"
+                                href="./contact.html"
                                 class="inline-flex min-h-8 items-center py-2 font-medium text-xs/[16px] font-sans text-paragraph hover:text-outline min-[400px]:max-lg:min-h-11 max-lg:px-1"
                                 >CONTACT</a
                             >
@@ -165,7 +214,11 @@
                 </div>
             </div>
         </header>
-        <main class="mx-auto max-w-7xl px-10 py-8 max-md:px-6 max-sm:px-4">
+        <main
+            id="main-content"
+            tabindex="-1"
+            class="mx-auto max-w-7xl px-10 py-8 max-md:px-6 max-sm:px-4"
+        >
             <section
                 class="mb-6 grid grid-cols-1 gap-3 border-b pb-6 sm:grid-cols-2"
             >
@@ -775,37 +828,37 @@
                         </li>
                         <li>
                             <a
-                                href="#"
+                                href="./faq.html"
                                 class="inline-flex items-center hover:underline max-md:min-h-11"
                                 >FAQ</a
                             >
                         </li>
                         <li>
                             <a
-                                href="./pages/shop.html"
+                                href="./shop.html"
                                 class="inline-flex items-center hover:underline max-md:min-h-11"
                                 >SHOP CATALOG</a
                             >
                         </li>
                         <li>
                             <a
-                                href="#"
+                                href="./contact.html"
                                 class="inline-flex items-center hover:underline max-md:min-h-11"
                                 >CONTACT</a
                             >
                         </li>
                         <li>
                             <a
-                                href="#press-section"
+                                href="./about.html"
                                 class="inline-flex items-center hover:underline max-md:min-h-11"
-                                >ABOUT BRANDS</a
+                                >ABOUT US</a
                             >
                         </li>
                         <li>
                             <a
-                                href="#"
+                                href="./privacy.html"
                                 class="inline-flex items-center hover:underline max-md:min-h-11"
-                                >TRACK ORDER</a
+                                >PRIVACY POLICY</a
                             >
                         </li>
                     </ul>
@@ -822,7 +875,8 @@
                     >
                     <div class="flex items-center gap-1">
                         <a
-                            href="#"
+                            href="https://www.instagram.com/"
+                            target="_blank"
                             aria-label="Instagram"
                             class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
                         >
@@ -856,7 +910,8 @@
                             </svg>
                         </a>
                         <a
-                            href="#"
+                            href="https://www.facebook.com/"
+                            target="_blank"
                             aria-label="Facebook"
                             class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
                         >
@@ -874,7 +929,8 @@
                             </svg>
                         </a>
                         <a
-                            href="#"
+                            href="https://x.com/"
+                            target="_blank"
                             aria-label="X"
                             class="inline-flex size-11 -my-2.5 items-center justify-center hover:text-primary"
                         >
@@ -901,11 +957,6 @@
                         <li class="border border-outline px-3 py-1">
                             MASTERCARD
                         </li>
-                        <li class="border border-outline px-3 py-1">AMEX</li>
-                        <li class="border border-outline px-3 py-1">
-                            APPLE PAY
-                        </li>
-                        <li class="border border-outline px-3 py-1">PAYPAL</li>
                     </ul>
                 </section>
 
@@ -919,7 +970,9 @@
                     >
                         SUBSCRIBE
                     </h2>
-                    <form class="flex items-center border-b border-outline">
+                    <form
+                        class="flex items-center border-b-2 border-outline-variant"
+                    >
                         <label for="footer-email" class="sr-only"
                             >Email address</label
                         >
@@ -941,22 +994,6 @@
                     </form>
                 </section>
             </div>
-
-            <nav
-                aria-label="Legal"
-                class="flex flex-wrap justify-center gap-x-10 gap-y-3 px-6 py-5 font-sans text-sm font-medium tracking-wide max-sm:gap-x-6"
-            >
-                <a
-                    href="#"
-                    class="inline-flex items-center hover:underline max-sm:min-h-11"
-                    >PRIVACY POLICY</a
-                >
-                <a
-                    href="#"
-                    class="inline-flex items-center hover:underline max-sm:min-h-11"
-                    >COOKIE POLICY</a
-                >
-            </nav>
         </footer>
     </body>
 </html>
