@@ -233,23 +233,6 @@
                     >← BACK TO BAG</a
                 >
             </section>
-            <section
-                id="guest-section"
-                class="mb-6 border border-outline bg-surface-container-low px-4 py-3"
-            >
-                <span
-                    class="inline-block pe-1 font-sans text-sm/[22px] font-medium text-outline"
-                    >Checking out as a Guest — Already have an account?
-                </span>
-                <a
-                    href="./signin.html"
-                    class="font-sans text-xs/[14px] font-medium underline"
-                    >SIGN IN</a
-                >
-                <span class="font-sans text-sm/[22px] font-medium text-outline">
-                    to use saved addresses and merge your cart.</span
-                >
-            </section>
             <form
                 class="grid grid-cols-1 items-start gap-8 lg:grid-cols-3"
                 aria-label="Checkout"
@@ -491,76 +474,6 @@
                             </div>
                         </div>
                     </section>
-
-                    <section
-                        aria-labelledby="shipping-method-heading"
-                        class="grid gap-4 border-b pb-6"
-                    >
-                        <h2
-                            id="shipping-method-heading"
-                            class="font-serif text-2xl/[30px] font-medium"
-                        >
-                            SHIPPING METHOD
-                        </h2>
-                        <fieldset class="grid">
-                            <legend class="sr-only">
-                                Choose a shipping method
-                            </legend>
-                            <label
-                                class="flex cursor-pointer items-center gap-3 border border-outline p-3 has-checked:border-primary has-checked:bg-surface-container-low"
-                            >
-                                <input
-                                    type="radio"
-                                    name="shipping-method"
-                                    value="standard"
-                                    checked
-                                    class="size-4 shrink-0 accent-primary"
-                                />
-                                <span
-                                    class="min-w-0 flex-1 font-sans text-[10px]/[15px]"
-                                >
-                                    <span
-                                        class="block font-medium tracking-wide"
-                                        >STANDARD BOTANICAL COURIER (3–5
-                                        DAYS)</span
-                                    >
-                                    <span class="text-paragraph"
-                                        >Climate-controlled ground delivery in
-                                        recyclable linen wrap</span
-                                    >
-                                </span>
-                                <span class="font-sans text-xs font-medium"
-                                    >FREE</span
-                                >
-                            </label>
-                            <label
-                                class="flex cursor-pointer items-center gap-3 border-x border-b border-outline p-3 has-checked:border-primary has-checked:bg-surface-container-low"
-                            >
-                                <input
-                                    type="radio"
-                                    name="shipping-method"
-                                    value="express"
-                                    class="size-4 shrink-0 accent-primary"
-                                />
-                                <span
-                                    class="min-w-0 flex-1 font-sans text-[10px]/[15px]"
-                                >
-                                    <span
-                                        class="block font-medium tracking-wide"
-                                        >EXPRESS AIR (1–2 DAYS)</span
-                                    >
-                                    <span class="text-paragraph"
-                                        >Priority overnight air courier with
-                                        signature required</span
-                                    >
-                                </span>
-                                <span class="font-sans text-xs font-medium"
-                                    >$15.00</span
-                                >
-                            </label>
-                        </fieldset>
-                    </section>
-
                     <section
                         aria-labelledby="payment-heading"
                         class="grid gap-4"
@@ -615,6 +528,7 @@
                                 <input
                                     id="card-number"
                                     name="card-number"
+                                    disabled
                                     inputmode="numeric"
                                     autocomplete="cc-number"
                                     placeholder="4242 •••• •••• 4242"
@@ -630,6 +544,7 @@
                                 <input
                                     id="card-expiry"
                                     name="card-expiry"
+                                    disabled
                                     autocomplete="cc-exp"
                                     placeholder="MM / YY"
                                     class="border-b border-outline bg-transparent py-1 font-sans text-sm/[22px] outline-none focus:border-primary"
@@ -644,6 +559,7 @@
                                 <input
                                     id="card-cvc"
                                     name="card-cvc"
+                                    disabled
                                     inputmode="numeric"
                                     autocomplete="cc-csc"
                                     placeholder="123"
@@ -659,6 +575,7 @@
                                 <input
                                     id="card-name"
                                     name="card-name"
+                                    disabled
                                     autocomplete="cc-name"
                                     placeholder="Claire Morel"
                                     class="border-b border-outline bg-transparent py-1 font-sans text-sm/[22px] outline-none focus:border-primary"
@@ -764,17 +681,13 @@
                             <dt class="text-paragraph">Shipping</dt>
                             <dd class="font-medium">FREE</dd>
                         </div>
-                        <div class="flex justify-between gap-4">
-                            <dt class="text-paragraph">Estimated Tax</dt>
-                            <dd class="font-medium">$32.64</dd>
-                        </div>
                     </dl>
                     <div class="flex items-center justify-between gap-4">
                         <span
                             class="font-sans text-[10px]/[14px] font-medium tracking-wide"
                             >GRAND TOTAL</span
                         >
-                        <span class="font-serif text-xl">$440.64</span>
+                        <span class="font-serif text-xl">$408.00</span>
                     </div>
                     <button
                         type="button"
